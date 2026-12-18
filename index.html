@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+
+<html lang="hi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gramkendra Computers | Header Menu</title>
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#edf4f9;
+ color:#17365d;
+}
+
+/* HEADER */
+header{
+ background:linear-gradient(110deg,#102b55,#205b91);
+ color:white;
+ padding:10px 2%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:10px;
+ border-bottom:3px solid #e9bd57;
+}
+
+
+/* CSC TAGLINE - AFTER BRAND NAME */
+.csc-tagline{
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ flex-shrink:0;
+ min-width:150px;
+ margin-left:32px;
+ text-align:center;
+ line-height:1.25;
+}
+.csc-tagline .csc-title{
+ color:#ffffff;
+ font-size:12px;
+ font-weight:800;
+ letter-spacing:.4px;
+ white-space:nowrap;
+}
+.csc-tagline .csc-slogan{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:5px;
+ margin-top:4px;
+ color:#ff5b5b;
+ font-size:11px;
+ font-weight:800;
+ white-space:nowrap;
+}
+.csc-tagline .csc-slogan::before,
+.csc-tagline .csc-slogan::after{
+ content:"";
+ display:block;
+ width:17px;
+ height:2px;
+ background:#ff4b4b;
+ flex-shrink:0;
+}
+
+/* GK LOGO */
+.brand{
+ display:flex;
+ align-items:center;
+ gap:10px;
+}
+
+.gk-logo{
+ width:48px;
+ height:48px;
+ flex-shrink:0;
+ border:2px solid #e9bd57;
+ border-radius:10px;
+ background:linear-gradient(145deg,#ffffff,#dceaff);
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ box-shadow:0 2px 8px #0004;
+}
+
+.gk-logo span{
+ font-size:21px;
+ font-weight:900;
+ letter-spacing:-2px;
+ color:#12345c;
+ text-shadow:1px 1px 0 #e9bd57;
+}
+
+.brand h1{
+ margin:0;
+ font-size:clamp(17px,2vw,25px);
+ letter-spacing:.5px;
+}
+
+.brand p{
+ margin:4px 0 0;
+ font-size:10px;
+ letter-spacing:1.2px;
+ color:#d7eaff;
+}
+
+/* RIGHT SIDE */
+.header-right{
+ display:flex;
+ align-items:center;
+ gap:9px;
+}
+
+.gov-logo{
+ width:35px;
+ height:35px;
+ object-fit:contain;
+ background:white;
+ border-radius:5px;
+ padding:3px;
+}
+
+/* LOGIN: click-to-open dropdown */
+.login{position:relative}
+
+.login button{
+ border:0;
+ background:#f2c45c;
+ color:#17365d;
+ padding:9px 13px;
+ border-radius:5px;
+ font-weight:bold;
+ cursor:pointer;
+}
+.login button:focus-visible,
+.menu-item>a:focus-visible,
+.submenu a:focus-visible{
+ outline:2px solid #f2c45c;
+ outline-offset:2px;
+}
+
+.login-menu{
+ display:none;
+ position:absolute;
+ top:100%;
+ right:0;
+ min-width:150px;
+ background:white;
+ box-shadow:0 5px 15px #0003;
+ z-index:200;
+}
+.login.open .login-menu{display:block}
+
+.login-menu a{
+ display:block;
+ padding:10px;
+ text-decoration:none;
+ color:#17365d;
+ font-size:12px;
+}
+
+.login-menu a:hover{background:#eaf3ff}
+
+/* SOCIAL ICONS - ONE BY ONE */
+.social-box{
+ height:32px;
+ width:28px;
+ overflow:hidden;
+ position:relative;
+ flex-shrink:0;
+}
+
+.social-box>a{pointer-events:none}
+.social-box>a .social-icon{pointer-events:auto}
+
+.social-icon{
+ position:absolute;
+ left:2px;
+ top:4px;
+ width:24px;
+ height:24px;
+ object-fit:contain;
+ opacity:0;
+ visibility:hidden;
+ animation:socialCycle 28s infinite;
+}
+
+/* हर लोगो के बीच 4 सेकंड का अंतर */
+.social-box>a:nth-child(1) .social-icon{animation-delay:0s}
+.social-box>a:nth-child(2) .social-icon{animation-delay:4s}
+.social-box>a:nth-child(3) .social-icon{animation-delay:8s}
+.social-box>.social-icon:nth-child(4){animation-delay:12s}
+.social-box>.social-icon:nth-child(5){animation-delay:16s}
+.social-box>.social-icon:nth-child(6){animation-delay:20s}
+.social-box>.social-icon:nth-child(7){animation-delay:24s}
+
+/* ऊपर आए, रुके और पूरी तरह छिप जाए */
+@keyframes socialCycle{
+ 0%,2%{
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(28px);
+ }
+ 3%,12%{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+ }
+ 13%,100%{
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(-28px);
+ }
+}
+
+/* MENU */
+.menu-line{
+  display:flex;
+  align-items:center;
+  background:linear-gradient(110deg,#102b55,#205b91);
+  box-shadow:0 3px 10px #102b5540;
+  border-bottom:3px solid #e9bd57;
+}
+
+nav{
+ display:flex;
+ flex-wrap:nowrap;
+}
+
+.menu-item{position:relative}
+
+.menu-item>a{
+  display:block;
+  padding:10px 7px;
+  text-decoration:none;
+  color:#ffffff;
+  font-weight:bold;
+  font-size:10px;
+  white-space:nowrap;
+  transition:background .2s ease,color .2s ease;
+  border-right:1px solid #ffffff18;
+}
+
+.menu-item>a:hover{
+  background:#f2c45c;
+  color:#102b55;
+}
+
+.submenu{
+  display:none;
+  position:absolute;
+  top:100%;
+  left:0;
+  min-width:190px;
+  max-width: min(280px, calc(100vw - 16px));
+  max-height:70vh;
+  overflow-y:auto;
+  background:#12345c;
+  border-top:3px solid #e9bd57;
+  box-shadow:0 7px 18px #0004;
+  z-index:150;
+}
+.menu-item.open .submenu{display:block}
+.submenu.align-right{left:auto;right:0}
+
+.submenu a{
+  display:block;
+  padding:10px 11px;
+  text-decoration:none;
+  color:#ffffff;
+  font-size:12px;
+  border-bottom:1px solid #ffffff18;
+  transition:background .2s ease,color .2s ease;
+}
+
+.submenu a:hover{
+  background:#205b91;
+  color:#f2c45c;
+  padding-left:15px;
+}
+
+/* RUNNING TEXT */
+.ticker{
+  flex:1;
+  min-width:35px;
+  overflow:hidden;
+  background:#f2c45c;
+  padding:10px 5px;
+  font-size:11px;
+  font-weight:bold;
+  color:#102b55;
+  white-space:nowrap;
+}
+
+.ticker span{
+ display:inline-block;
+ padding-left:100%;
+ animation:runningText 24s linear infinite;
+}
+
+/* Mouse le jaane par running text pause ho */
+.ticker:hover span{
+ animation-play-state:paused;
+}
+
+@keyframes runningText{
+ to{transform:translateX(-100%)}
+}
+
+/* MOBILE */
+@media(max-width:850px){
+ header{flex-wrap:wrap}
+
+ .brand{
+  width:100%;
+  justify-content:center;
+  flex-wrap:wrap;
+ }
+ .csc-tagline{min-width:0; margin-left:20px;}
+ .csc-tagline .csc-title{font-size:11px;}
+ .csc-tagline .csc-slogan{font-size:10px;}
+
+ .header-right{
+  width:100%;
+  justify-content:center;
+ }
+
+ .menu-line{display:block}
+
+ nav{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+ }
+
+ .menu-item>a{
+  text-align:center;
+  padding:9px 4px;
+  font-size:10px;
+  min-height:36px;
+  white-space:normal;
+ }
+
+ .ticker{width:100%}
+}
+
+@media(max-width:600px){
+ nav{grid-template-columns:repeat(3,minmax(0,1fr));}
+ .menu-item>a{font-size:10px;padding:9px 3px;white-space:normal;min-height:36px;}
+ .submenu{min-width:190px;width:min(260px,calc(100vw - 16px));max-height:65vh;}
+}
+
+@media(max-width:480px){
+ .brand h1{font-size:18px}
+ .gk-logo{width:40px;height:40px}
+ .gk-logo span{font-size:18px}
+ .menu-item>a{font-size:9px;min-height:40px;padding:9px 3px}
+ .header-right{gap:6px;flex-wrap:wrap}
+}
+
+
+/* PAGE CONTENT: Header and menu stay fixed in the document; only this frame changes */
+.page-content{
+ width:100%;
+ max-width:100%;
+ margin:0;
+ padding:0;
+}
+#mainPage{
+ display:block;
+ width:100%;
+ max-width:100%;
+ min-height:1000px;
+ height:1000px; /* Cross-origin pages के लिए सुरक्षित fallback height */
+ margin:0;
+ padding:0;
+ border:0;
+ background:#ffffff;
+}
+@media(max-width:600px){
+ #mainPage{min-height:1100px;height:1100px;}
+}
+</style>
+</head>
+<body>
+<!-- HEADER -->
+<header>
+<div class="brand">
+<div class="gk-logo">
+<span>GK</span>
+</div>
+<div class="brand-name">
+<h1>GRAMKENDRA COMPUTEARS</h1>
+<p>VILLAGE LEVEL ENTREPRENEUR • DIGITAL SEWA KENDRA</p>
+</div>
+<div class="csc-tagline">
+<div class="csc-title">CSC Digital Seva Centre</div>
+<div class="csc-slogan">आपकी सुविधा, हमारा संकल्प</div>
+</div>
+</div>
+<div class="header-right">
+<img alt="CSC" class="gov-logo" src="csclogo.jpg"/>
+<img alt="CSC" class="gov-logo" src="adharlogo.png"/>
+<img alt="Digital India" class="gov-logo" src="digitalindia.jpg"/>
+<div class="login">
+<button type="button" aria-haspopup="true" aria-expanded="false">LOGIN ▾</button>
+<div class="login-menu">
+<a href="user-login.html">User Login</a>
+<a href="admin-login.html">Admin Login</a>
+</div>
+</div>
+<!-- SOCIAL MEDIA -->
+<div class="social-box" aria-label="Social media">
+<a href="https://www.facebook.com/cscRAHULpkb" target="_blank" rel="noopener noreferrer" aria-label="Facebook page"><img alt="Facebook" class="social-icon" src="social/facebook.png"/></a>
+<a href="https://www.instagram.com/pkb.rahul/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile"><img alt="Instagram" class="social-icon" src="social/instagram.png"/></a>
+<a href="https://www.youtube.com/@rctechinfo" target="_blank" rel="noopener noreferrer" aria-label="YouTube channel"><img alt="YouTube" class="social-icon" src="social/youtube.png"/></a>
+<img alt="WhatsApp" class="social-icon" src="social/whatsapp.png"/>
+<img alt="Telegram" class="social-icon" src="social/telegram.png"/>
+<img alt="X" class="social-icon" src="social/x.png"/>
+<img alt="LinkedIn" class="social-icon" src="social/rahul.png"/>
+</div>
+</div>
+</header>
+<!-- MENU -->
+<div class="menu-line">
+<nav>
+<div class="menu-item">
+<a href="home.html" target="mainPage">HOME</a>
+</div>
+<div class="menu-item">
+<a href="#">Our Services🏢 ▾</a>
+<div class="submenu">
+<a href="adhar&pan.html" target="mainPage">Adhar &amp; PAN Service</a>
+<a href="banking&aeps.html" target="mainPage">Banking &amp; AEPS Services</a>
+<a href="insurance.html" target="mainPage">Insurance Services</a>
+<a href="pension-services-04.html" target="mainPage">Pension Services</a>
+<a href="agriculture-services-05.html" target="mainPage">Agriculture Services</a>
+<a href="labour-services-06.html" target="mainPage">Labour Services</a>
+<a href="business-registration-07.html" target="mainPage">Business Registration</a>
+<a href="passport-services-08.html" target="mainPage">Passport Services</a>
+<a href="bill-payment-recharge-09.html" target="mainPage">Bill Payment &amp; Recharge</a>
+<a href="government-certificates-10.html" target="mainPage">Government Certificates</a>
+<a href="tax-financial-services-11.html" target="mainPage">Tax &amp; Financial Services</a>
+<a href="other-online-services-12.html" target="mainPage">Other Online Services</a>
+</div>
+</div>
+<div class="menu-item">
+<a href="#">Aadhaar Update🪪 ▾</a>
+<div class="submenu">
+<a href="addressupdate.html" target="mainPage">Address Update</a>
+<a href="mobileupdate.html" target="mainPage">Mobile Update</a>
+<a href="email-id-update-15.html" target="mainPage">Email ID Update</a>
+<a href="update.html" target="mainPage">Aadhaar Update Information</a>
+<a href="poi-poa-update-17.html" target="mainPage">POI &amp; POA Update </a>
+<a href="uidai-official-website-18.html" target="mainPage">UIDAI Official Website</a>
+<a href="aadhaar-download-19.html" target="mainPage">Aadhaar Download</a>
+</div>
+</div>
+<div class="menu-item">
+<a href="#">Govt. Schemes 🇮🇳 ▾</a>
+<div class="submenu">
+<a href="pm-kisan-samman-nidhi-20.html" target="mainPage">PM-Kisan Samman Nidhi</a>
+<a href="ayushman-bharat-21.html" target="mainPage">Ayushman Bharat</a>
+<a href="pm-jan-dhan-yojana-22.html" target="mainPage">PM Jan Dhan Yojana</a>
+<a href="e-shram-yojana-23.html" target="mainPage">e-Shram Yojana</a>
+<a href="pm-awas-yojana-24.html" target="mainPage">PM Awas Yojana</a>
+<a href="pension-schemes-25.html" target="mainPage">Pension Schemes</a>
+<a href="labour-card-27.html" target="mainPage">Labour Card</a>
+<a href="mgnrega-28.html" target="mainPage">MGNREGA</a>
+<a href="government-scholarships-29.html" target="mainPage">Government Scholarships</a>
+<a href="bihar-government-schemes-30.html" target="mainPage">Bihar Government Schemes</a>
+</div>
+</div>
+<div class="menu-item">
+<a href="#">Online Forms 📝 ▾</a>
+<div class="submenu">
+<a href="bihar-rtps-forms-31.html" target="mainPage">Bihar RTPS Forms</a>
+<a href="passport-application-32.html" target="mainPage">Passport Application</a>
+<a href="voter-id-application-33.html" target="mainPage">Voter ID Application</a>
+<a href="ration-card-services-34.html" target="mainPage">Ration Card Services</a>
+<a href="government-job-forms-35.html" target="mainPage">Government Job Forms</a>
+<a href="other-online-applications-36.html" target="mainPage">Other Online Applications</a>
+</div>
+</div>
+<div class="menu-item">
+<a href="#">Useful Links 🔗▾</a>
+<div class="submenu">
+<a href="csc-digital-seva-37.html" target="mainPage">CSC Digital Seva</a>
+<a href="bihar-rtps-38.html" target="mainPage">Bihar RTPS</a>
+<a href="pm-kisan-portal-39.html" target="mainPage">PM-Kisan Portal</a>
+<a href="utiitsl-pan-40.html" target="mainPage">UTIITSL PAN</a>
+<a href="jeevan-pramaan-41.html" target="mainPage">Jeevan Pramaan</a>
+<a href="moral-group-42.html" target="mainPage">Moral Group</a>
+</div>
+</div>
+<div class="menu-item">
+<a href="#">About Us 👨‍💼▾</a>
+<div class="submenu">
+<a href="about-gramkendra-computers-43.html" target="mainPage">About GRAMKENDRA COMPUTEARS</a>
+<a href="our-mission-vision-44.html" target="mainPage">Our Mission &amp; Vision</a>
+<a href="why-choose-us-45.html" target="mainPage">Why Choose Us</a>
+<a href="our-location-46.html" target="mainPage">Our Location</a>
+<a href="news-update-47.html" target="mainPage">News &amp; Update</a>
+<a href="frenchiese-48.html" target="mainPage">Frenchiese</a>
+</div>
+</div>
+<div class="menu-item">
+<a href="#">News &amp; Updates 📢 ▾</a>
+<div class="submenu">
+<a href="latest-government-updates-49.html" target="mainPage">Latest Government Updates</a>
+<a href="csc-updates-50.html" target="mainPage">CSC Updates</a>
+<a href="bihar-government-news-51.html" target="mainPage">Bihar Government News</a>
+<a href="online-form-notifications-52.html" target="mainPage">Online Form Notifications</a>
+<a href="csc-updates-53.html" target="mainPage">CSC Service Notifications</a>
+<a href="latest-job-notifications-54.html" target="mainPage">Latest Job Notifications</a>
+</div>
+</div>
+<div class="menu-item">
+<a href="#">Contact Us 📞 ▾</a>
+<div class="submenu">
+<a href="contact-information-55.html" target="mainPage">Contact Information</a>
+<a href="shop-address-56.html" target="mainPage">Shop Address</a>
+<a href="google-map-location-57.html" target="mainPage">Google Map Location</a>
+<a href="whatsapp-contact-58.html" target="mainPage">WhatsApp Contact</a>
+<a href="email-us-59.html" target="mainPage">Email Us</a>
+<a href="customer-enquiry-60.html" target="mainPage">Customer Enquiry</a>
+</div>
+</div>
+<div class="menu-item">
+<a href="#">Portals 🔐▾</a>
+<div class="submenu">
+<a href="csc-login-61.html" target="mainPage">CSC Login</a>
+<a href="banking-csp-login-62.html" target="mainPage">Banking / CSP Login</a>
+<a href="aeps-login-63.html" target="mainPage">AEPS Login</a>
+<a href="insurance-login-64.html" target="mainPage">Insurance Login</a>
+<a href="pan-login-65.html" target="mainPage">PAN Login</a>
+<a href="irctc-login-66.html" target="mainPage">IRCTC Login</a>
+<a href="epfo-login-67.html" target="mainPage">EPFO Login</a>
+<a href="income-tax-login-68.html" target="mainPage">Income Tax Login</a>
+<a href="bihar-rtps-login-69.html" target="mainPage">Bihar RTPS Login</a>
+<a href="e-labharthi-70.html" target="mainPage">e-Labharthi</a>
+<a href="kisan-e-kyc-71.html" target="mainPage">Kisan e-kyc</a>
+</div>
+</div>
+</nav>
+<div class="ticker">
+<span>
+   GRAMKENDRA COMPUTEARS • CSC DIGITAL SEVA • AADHAAR SERVICES • AXIS BANKING • TELE-LAW • WIFI CHAUPAL • DIGITAL INDIA • ONLINE FORMS
+  </span>
+</div>
+</div>
+<div class="page-content"><iframe id="mainPage" name="mainPage" src="home.html" title="Gramkendra Computers Page Content"></iframe></div>
+
+<script>
+/* Menu और Login dropdown: click से खुलें, एक समय में एक ही खुला रहे */
+document.addEventListener("DOMContentLoaded", function () {
+  const nav = document.querySelector("nav");
+  const menuItems = Array.from(document.querySelectorAll(".menu-item"));
+  const login = document.querySelector(".login");
+  const loginButton = login ? login.querySelector("button") : null;
+  const frame = document.getElementById("mainPage");
+
+  function closeAllMenus() {
+    menuItems.forEach(function (item) {
+      item.classList.remove("open");
+      const link = item.querySelector(":scope > a");
+      const submenu = item.querySelector(":scope > .submenu");
+      if (link) link.setAttribute("aria-expanded", "false");
+      if (submenu) submenu.classList.remove("align-right");
+    });
+  }
+
+  function closeLogin() {
+    if (login) login.classList.remove("open");
+    if (loginButton) loginButton.setAttribute("aria-expanded", "false");
+  }
+
+  function closeEverything() {
+    closeAllMenus();
+    closeLogin();
+  }
+
+  menuItems.forEach(function (item) {
+    const mainLink = item.querySelector(":scope > a");
+    const submenu = item.querySelector(":scope > .submenu");
+
+    if (mainLink && submenu) {
+      mainLink.setAttribute("aria-haspopup", "true");
+      mainLink.setAttribute("aria-expanded", "false");
+      mainLink.addEventListener("click", function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+        const shouldOpen = !item.classList.contains("open");
+        closeEverything();
+        if (shouldOpen) {
+          item.classList.add("open");
+          mainLink.setAttribute("aria-expanded", "true");
+          /* Dropdown viewport के दाहिने किनारे से बाहर न जाए */
+          const rect = submenu.getBoundingClientRect();
+          if (rect.right > window.innerWidth - 8) {
+            submenu.classList.add("align-right");
+          }
+        }
+      });
+
+      item.querySelectorAll(".submenu a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          closeEverything();
+        });
+      });
+    } else if (mainLink) {
+      mainLink.addEventListener("click", closeEverything);
+    }
+  });
+
+  /* Login dropdown भी click से खुलेगा */
+  if (loginButton) {
+    loginButton.addEventListener("click", function (event) {
+      event.stopPropagation();
+      const shouldOpen = !login.classList.contains("open");
+      closeAllMenus();
+      closeLogin();
+      if (shouldOpen) {
+        login.classList.add("open");
+        loginButton.setAttribute("aria-expanded", "true");
+      }
+    });
+  }
+
+  if (login) {
+    login.querySelectorAll(".login-menu a").forEach(function (link) {
+      link.addEventListener("click", closeEverything);
+    });
+  }
+
+  /* Menu खुलने के बाद अगला click पेज में कहीं भी हो, dropdown बंद हो जाएगा.
+     मुख्य menu button का click stopPropagation से सुरक्षित है ताकि menu खुल सके. */
+  document.addEventListener("click", function () {
+    closeEverything();
+  });
+
+  /* iframe के अंदर click/focus होने पर parent window blur होती है.
+     इससे iframe में किसी भी जगह click करने पर खुला menu बंद हो जाएगा. */
+  window.addEventListener("blur", function () {
+    if (frame && document.activeElement === frame) {
+      closeEverything();
+    }
+  });
+
+  /* Keyboard support: Escape बंद करे, Arrow keys menu में चलें */
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      closeEverything();
+      return;
+    }
+
+    const openItem = document.querySelector(".menu-item.open");
+    if (!openItem || !["ArrowDown", "ArrowUp"].includes(event.key)) return;
+
+    const links = Array.from(openItem.querySelectorAll(".submenu a"));
+    if (!links.length) return;
+    const currentIndex = links.indexOf(document.activeElement);
+    let nextIndex;
+    if (event.key === "ArrowDown") nextIndex = currentIndex < 0 ? 0 : (currentIndex + 1) % links.length;
+    else nextIndex = currentIndex < 0 ? links.length - 1 : (currentIndex - 1 + links.length) % links.length;
+    event.preventDefault();
+    links[nextIndex].focus();
+  });
+
+  /* Same-origin HTML pages में content के अनुसार iframe height adjust.
+     External/cross-origin pages में browser security के कारण fallback height रहेगी. */
+  function resizeFrameToContent() {
+    if (!frame) return;
+    try {
+      const doc = frame.contentDocument || frame.contentWindow.document;
+      if (!doc || !doc.body || !doc.documentElement) return;
+      const contentHeight = Math.max(
+        doc.body.scrollHeight,
+        doc.body.offsetHeight,
+        doc.documentElement.scrollHeight,
+        doc.documentElement.offsetHeight
+      );
+      if (contentHeight > 0) frame.style.height = (contentHeight + 20) + "px";
+    } catch (error) {
+      /* Cross-origin page: fixed CSS fallback height intentionally retained. */
+    }
+  }
+
+  if (frame) {
+    frame.addEventListener("load", function () {
+      resizeFrameToContent();
+      /* Images/fonts may finish loading after the iframe load event. */
+      window.setTimeout(resizeFrameToContent, 300);
+      window.setTimeout(resizeFrameToContent, 1000);
+    });
+    window.addEventListener("resize", resizeFrameToContent);
+  }
+});
+</script>
+</body>
+</html>

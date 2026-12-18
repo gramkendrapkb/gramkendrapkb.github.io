@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gramkendra Computers Pakribarawan: CSC digital services, date-wise updates, official useful links, free and paid PDF resources, Facebook Reels, YouTube videos and WhatsApp Channel.">
+<title>Home | Gramkendra Computers – Digital Seva & PDF Hub</title>
+<style>
+:root{
+ --ink:#17243b;--muted:#68778c;--navy:#102849;--blue:#1768a6;--cyan:#25a6c7;
+ --gold:#f2bd4b;--bg:#f3f6fa;--white:#fff;--line:#e3e9f0;--green:#13845e;
+ --shadow:0 12px 32px rgba(18,40,73,.08)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}
+.wrap{width:min(1260px,calc(100% - 28px));margin:auto}
+.topline{background:#0b1e37;color:#dce9f6;font-size:11px;padding:9px 0}
+.topline .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topline b{color:#f6cf75}
+.hero{
+ margin:18px auto 0;border-radius:22px;overflow:hidden;position:relative;
+ background:linear-gradient(112deg,#0c2342 0%,#124b78 60%,#1689a8 100%);
+ color:white;padding:clamp(26px,4.6vw,54px);display:grid;grid-template-columns:1.15fr .85fr;gap:25px;align-items:center;
+ box-shadow:0 20px 44px rgba(8,35,66,.17)
+}
+.hero:before{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff20;border-radius:50%;right:-115px;top:-240px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}
+.hero:after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;right:35%;bottom:-205px;background:#ffffff09}
+.hero-copy{position:relative;z-index:1}
+.eyebrow{font-size:10px;font-weight:900;letter-spacing:1.8px;text-transform:uppercase;color:#ffdf91}
+.hero h1{font-size:clamp(30px,4.5vw,54px);line-height:1.08;letter-spacing:-1.5px;margin:15px 0}
+.hero h1 span{color:#ffd36c}
+.hero p{max-width:640px;color:#d9e9f6;font-size:13px;line-height:1.85;margin:0}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:23px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;border-radius:9px;padding:12px 16px;font-size:11px;font-weight:900;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,#ffe49e,#f0bd4d);color:#182c45}
+.btn-glass{border:1px solid #ffffff60;color:white;background:#ffffff10}
+.hero-side{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:390px;justify-self:end;width:100%}
+.stat{padding:17px;border-radius:14px;background:#ffffff12;border:1px solid #ffffff26;backdrop-filter:blur(4px)}
+.stat strong{display:block;font-size:24px;color:#ffdc87;margin-bottom:5px}
+.stat span{font-size:10px;line-height:1.5;color:#e1edf8}
+.stat.wide{grid-column:span 2;background:#fff;color:var(--navy);display:flex;align-items:center;gap:12px}
+.stat.wide strong{font-size:18px;color:var(--navy);margin:0}
+.stat.wide span{color:#65758a}
+.quickbar{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0 16px}
+.quick{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px;display:flex;align-items:center;gap:10px;box-shadow:0 4px 14px #132d4d08}
+.quick i{font-style:normal;width:35px;height:35px;display:grid;place-items:center;border-radius:10px;background:#eaf3fb;font-size:17px}
+.quick b{display:block;font-size:11px;margin-bottom:3px}
+.quick small{font-size:9.5px;color:var(--muted)}
+.layout{display:block;width:100%}
+.section{margin:16px 0}
+.head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:13px}
+.head small{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--blue);font-weight:900}
+.head h2{font-size:22px;letter-spacing:-.5px;margin:6px 0 0;color:var(--navy)}
+.head p{font-size:10.5px;line-height:1.6;color:var(--muted);margin:5px 0 0}
+.textlink{font-size:10px;color:var(--blue);font-weight:900;text-decoration:none;white-space:nowrap}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.service{background:white;border:1px solid var(--line);border-radius:13px;padding:13px;text-decoration:none;min-height:128px;transition:.2s;display:flex;flex-direction:column}
+.service:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#b8d4e9}
+.sicon{width:37px;height:37px;border-radius:11px;background:#eaf3fb;display:grid;place-items:center;font-size:18px;margin-bottom:11px}
+.service h3{font-size:11.5px;margin:0 0 6px;color:var(--navy)}
+.service p{font-size:9.7px;line-height:1.6;color:var(--muted);margin:0;flex:1}
+.service em{font-size:9px;font-style:normal;font-weight:900;color:var(--blue);margin-top:10px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px;box-shadow:0 4px 16px #142d4d07}
+.updates-panel{margin:10px 0 14px;padding:11px 13px}
+.updates-panel .head{margin-bottom:9px}
+.updates-panel .head h2{font-size:18px}
+.updates-panel .head p{font-size:9.5px}
+.notice-window{height:178px;overflow:hidden;position:relative;border-radius:10px}
+.notice-track{display:grid;gap:7px;animation:noticeUp 42s linear infinite}
+.notice-window:hover .notice-track{animation-play-state:paused}
+.notice{display:grid;grid-template-columns:48px 1fr;gap:9px;padding:7px 9px;border-radius:9px;background:#f7f9fc;border:1px solid #edf1f5;min-height:65px}
+.date{border-radius:7px;background:#e8f1f9;color:#164c7b;text-align:center;padding:6px 3px;align-self:start}
+.date b{display:block;font-size:14px}
+.date small{font-size:7px;font-weight:900}
+.notice h3{font-size:10px;margin:1px 0 3px;color:var(--navy)}
+.notice p{font-size:8.8px;line-height:1.45;color:var(--muted);margin:0}
+.notice .tag{display:inline-block;font-size:7px;font-weight:900;color:#087653;background:#e7f6ef;border-radius:20px;padding:3px 6px;margin-top:4px}
+@keyframes noticeUp{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+@media(prefers-reduced-motion:reduce){.notice-track{animation:none}}
+.disclaimer{font-size:9px;line-height:1.6;color:#7b6a45;background:#fff8e8;border:1px solid #f2e2bb;border-radius:9px;padding:9px;margin-top:10px}
+.links-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.official{background:#fff;border:1px solid var(--line);border-radius:11px;padding:12px;text-decoration:none;display:flex;gap:9px;align-items:center;transition:.18s}
+.official:hover{border-color:#a9c9e3;box-shadow:var(--shadow)}
+.official i{font-style:normal;font-size:18px}
+.official b{display:block;font-size:9.8px;color:var(--navy)}
+.official small{display:block;font-size:8.5px;color:var(--muted);margin-top:3px}
+.pdf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pdfbox{padding:18px;border-radius:15px;background:#fff;border:1px solid var(--line)}
+.pdfbox.free{border-top:4px solid #15946b}
+.pdfbox.paid{border-top:4px solid #d69b28}
+.pdf-title{display:flex;align-items:center;gap:10px;margin-bottom:11px}
+.pdf-title i{font-style:normal;font-size:23px}
+.pdf-title h3{font-size:14px;margin:0;color:var(--navy)}
+.pdf-title small{display:block;color:var(--muted);font-size:9px;margin-top:3px}
+.pdfitem{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-top:1px solid #edf0f4}
+.pdfitem span{font-size:10px;line-height:1.45}
+.pdfitem a{font-size:9px;font-weight:900;text-decoration:none;color:var(--blue);white-space:nowrap}
+.pdfitem a:hover{text-decoration:underline}
+.pdf-note{font-size:9px;color:#7b6a45;line-height:1.6;margin:10px 0 0}
+.social-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.social{padding:14px;border-radius:13px;color:#fff;text-decoration:none;min-height:112px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}
+.social:hover{transform:translateY(-3px);filter:brightness(1.05)}
+.social.fb{background:linear-gradient(135deg,#12458c,#2876cf)}
+.social.yt{background:linear-gradient(135deg,#a91c25,#ed4242)}
+.social.wa{background:linear-gradient(135deg,#08764c,#1aaa78)}
+.social .big{font-size:24px}
+.social b{font-size:12px}
+.social small{font-size:9px;line-height:1.5;opacity:.9}
+.social .go{font-size:9px;font-weight:900;margin-top:10px}
+.promo{margin:14px 0;background:linear-gradient(110deg,#102849,#1a6390);color:white;padding:20px;border-radius:15px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.promo h3{font-size:16px;margin:0 0 6px}
+.promo p{font-size:10px;line-height:1.6;color:#d9e9f6;margin:0}
+.promo .btn{flex-shrink:0}
+.loan-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.loan{padding:15px;background:#fff;border:1px solid var(--line);border-radius:12px;display:flex;gap:10px}
+.loan i{font-style:normal;font-size:21px}
+.loan h3{font-size:10.5px;margin:1px 0 5px;color:var(--navy)}
+.loan p{font-size:9px;line-height:1.6;color:var(--muted);margin:0}
+.contactbox{background:#0d2747;color:#fff;border-radius:15px;padding:19px}
+.contactbox h3{font-size:17px;margin:0 0 13px}
+.contactbox p{font-size:10px;line-height:1.8;color:#d5e4f2;margin:7px 0}
+.contactbox b{color:#ffdb85}
+.foot{padding:14px 0 20px;text-align:center;color:#8290a2;font-size:9px;line-height:1.8}
+
+/* Appointment booking popup */
+.appointment-trigger{cursor:pointer;border:0;font-family:inherit}
+.appointment-trigger.quick{color:var(--ink);text-align:left;width:100%;font:inherit;cursor:pointer}
+.appt-overlay{position:fixed;inset:0;background:rgba(5,18,35,.72);display:none;align-items:center;justify-content:center;padding:16px;z-index:9999;backdrop-filter:blur(5px)}
+.appt-overlay.show{display:flex}
+.appt-modal{width:min(100%,520px);max-height:92vh;overflow:auto;background:#fff;border-radius:18px;box-shadow:0 24px 70px #0005;position:relative;padding:22px}
+.appt-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:16px}
+.appt-top h2{font-size:21px;color:var(--navy);margin:0 0 5px}
+.appt-top p{font-size:10px;color:var(--muted);margin:0;line-height:1.5}
+.appt-close{border:0;background:#edf2f7;color:#30445e;width:34px;height:34px;border-radius:50%;font-size:21px;cursor:pointer;flex-shrink:0}
+.appt-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.appt-field{display:flex;flex-direction:column;gap:6px}
+.appt-field.full{grid-column:1/-1}
+.appt-field label{font-size:10px;font-weight:800;color:#263b56}
+.appt-field input,.appt-field select,.appt-field textarea{width:100%;border:1px solid #dce4ed;border-radius:9px;padding:11px 12px;font:12px Arial,sans-serif;color:#17243b;background:#fbfcfe;outline:none}
+.appt-field input:focus,.appt-field select:focus,.appt-field textarea:focus{border-color:#2584bd;box-shadow:0 0 0 3px #2584bd18}
+.appt-field textarea{resize:vertical;min-height:72px}
+.appt-date-warning{display:none;margin-top:2px;padding:8px 10px;border-radius:8px;background:#fff0ee;color:#a43a2d;border:1px solid #f4c5bf;font-size:10px;line-height:1.45;font-weight:700}
+.appt-date-warning.show{display:block}
+.appt-submit{grid-column:1/-1;border:0;border-radius:10px;padding:13px;background:linear-gradient(120deg,#1768a6,#1594a9);color:#fff;font-size:12px;font-weight:900;cursor:pointer}
+.appt-submit:disabled{opacity:.6;cursor:wait}
+.appt-note{grid-column:1/-1;color:#718096;font-size:9px;line-height:1.5;margin:0}
+.appt-status{display:none;grid-column:1/-1;border-radius:9px;padding:10px;font-size:11px;line-height:1.5}
+.appt-status.show{display:block}.appt-status.info{background:#eef6ff;color:#17558a}.appt-status.success{background:#e9f8f0;color:#116b47}.appt-status.error{background:#fff0ee;color:#a43a2d}
+@media(max-width:520px){.appt-modal{padding:17px}.appt-form{grid-template-columns:1fr}.appt-field.full,.appt-submit,.appt-note,.appt-status{grid-column:1}}
+
+
+/* Appointment status tracking */
+.tracking-panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:0 4px 16px #142d4d07}
+.track-form{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end}
+.track-field{display:flex;flex-direction:column;gap:6px}
+.track-field label{font-size:10px;font-weight:800;color:#263b56}
+.track-field input{width:100%;border:1px solid #dce4ed;border-radius:9px;padding:11px 12px;font:12px Arial,sans-serif;background:#fbfcfe}
+.track-button{border:0;border-radius:9px;padding:12px 17px;background:linear-gradient(120deg,#1768a6,#1594a9);color:#fff;font-size:11px;font-weight:900;cursor:pointer}
+.track-result{display:none;margin-top:12px;padding:12px;border-radius:10px;font-size:11px;line-height:1.7}
+.track-result.show{display:block}.track-result.info{background:#eef6ff;color:#17558a}.track-result.success{background:#e9f8f0;color:#116b47}.track-result.error{background:#fff0ee;color:#a43a2d}
+.track-result b{color:inherit}
+.receipt-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.receipt-btn{border:0;border-radius:8px;padding:9px 13px;background:#1768a6;color:#fff;font-size:11px;font-weight:800;cursor:pointer}
+.receipt-btn.pdf{background:#14784f}
+@media(max-width:650px){.track-form{grid-template-columns:1fr}.track-button{width:100%}}
+
+@media(max-width:900px){.quickbar{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){
+ .hero{grid-template-columns:1fr;padding:27px 20px}.hero-side{justify-self:stretch;max-width:none}
+ .service-grid{grid-template-columns:repeat(2,1fr)}.links-grid{grid-template-columns:repeat(2,1fr)}
+ .social-grid{grid-template-columns:1fr 1fr}.social:last-child{grid-column:span 2}
+ .promo{align-items:flex-start;flex-direction:column}.pdf-grid{grid-template-columns:1fr}
+}
+@media(max-width:420px){
+ .wrap{width:calc(100% - 16px)}.quick{padding:10px}.quick small{font-size:8.5px}
+ .service{padding:12px;min-height:155px}.service h3{font-size:10.5px}
+ .head{align-items:flex-start;flex-direction:column}.links-grid{gap:7px}
+ .official{padding:10px 8px}.official b{font-size:9px}.loan-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+
+<main class="wrap">
+<section class="hero">
+ <div class="hero-copy">
+  <div class="eyebrow">आपका अपना Digital Seva & Information Centre</div>
+  <h1>Digital Seva की<br><span>हर जरूरी जानकारी</span><br>अब एक ही जगह</h1>
+  <p>CSC सेवाएँ, सरकारी पोर्टल, तारीखवार अपडेट, उपयोगी PDF और ऑनलाइन आवेदन की जानकारी। साथ ही हमारे Facebook Reels, YouTube वीडियो और WhatsApp Channel से जुड़े रहें।</p>
+  <div class="btns">
+   <a class="btn btn-gold" href="#services">सेवाएँ देखें ↓</a>
+   <a class="btn btn-glass" href="tel:7970934403">☎ दुकान से संपर्क करें</a>
+   <button class="btn btn-gold appointment-trigger" type="button" onclick="openAppointment()">📅 Appointment Book करें</button>
+  </div>
+ </div>
+ <div class="hero-side">
+  <div class="stat"><strong>01</strong><span>CSC एवं Digital Seva सहायता</span></div>
+  <div class="stat"><strong>PDF</strong><span>Free और Premium PDF संसाधन</span></div>
+  <div class="stat"><strong>LIVE</strong><span>तारीखवार सूचना और उपयोगी लिंक</span></div>
+  <div class="stat"><strong>GK</strong><span>Gramkendra Computers</span></div>
+  <div class="stat wide"><span style="font-size:27px">📍</span><div><strong>Pakribarawan, Nawada</strong><span>Near Hospital Mod · Dakbangla Side · Bihar 805124</span></div></div>
+ </div>
+</section>
+
+<section class="quickbar">
+ <div class="quick"><i>🪪</i><div><b>Aadhaar & PAN</b><small>आवेदन और सहायता</small></div></div>
+ <div class="quick"><i>🏦</i><div><b>Banking & AEPS</b><small>बैंकिंग सेवाएँ</small></div></div>
+ <a class="quick" href="#updates" style="text-decoration:none"><i>📢</i><div><b>Latest Updates</b><small>तारीख के अनुसार सूचना</small></div></a>
+ <div class="quick"><i>📚</i><div><b>PDF Library</b><small>Free एवं Paid PDF</small></div></div>
+ <button class="quick appointment-trigger" type="button" onclick="openAppointment()"><i>📅</i><div><b>Appointment Booking</b><small>ऑनलाइन समय बुक करें</small></div></button>
+</section>
+
+ <section class="section panel updates-panel" id="updates">
+  <div class="head"><div><small>DATE-WISE NOTICE BOARD</small><h2>📢 Latest Updates</h2><p>तारीख के अनुसार नई सूचनाएँ · नीचे से ऊपर चलती रहेंगी (रोकने के लिए माउस रखें)</p></div></div>
+  <div class="notice-window">
+   <div class="notice-track">
+   <article class="notice"><div class="date"><b>17</b><small>DEC 2026</small></div><div><h3>आधार अपडेट सहायता</h3><p>आधार demographic update और उपलब्ध सेवाओं की जानकारी के लिए केंद्र पर संपर्क करें।</p><span class="tag">AADHAAR</span></div></article>
+   <article class="notice"><div class="date"><b>16</b><small>DEC 2026</small></div><div><h3>PAN Card आवेदन एवं सुधार</h3><p>नया PAN आवेदन और correction संबंधी सहायता उपलब्धता के अनुसार।</p><span class="tag">PAN SERVICE</span></div></article>
+   <article class="notice"><div class="date"><b>15</b><small>DEC 2026</small></div><div><h3>CSC Digital Seva</h3><p>CSC सेवाओं और ऑनलाइन आवेदन प्रक्रिया के लिए Gramkendra Computers आएँ।</p><span class="tag">CSC UPDATE</span></div></article>
+   <article class="notice"><div class="date"><b>14</b><small>DEC 2026</small></div><div><h3>Banking एवं AEPS सेवाएँ</h3><p>बैंकिंग/AEPS सेवा उपयोग से पहले संबंधित बैंक और सेवा की उपलब्धता की पुष्टि करें।</p><span class="tag">BANKING</span></div></article>
+   <article class="notice"><div class="date"><b>13</b><small>DEC 2026</small></div><div><h3>Group Loan – CSC Loan Bazaar</h3><p>समूह ऋण की जानकारी और आवेदन मार्गदर्शन; स्वीकृति संस्था की पात्रता जांच पर निर्भर है।</p><span class="tag">LOAN INFO</span></div></article>
+   <article class="notice"><div class="date"><b>12</b><small>DEC 2026</small></div><div><h3>EMI Collection सुविधा</h3><p>उपलब्ध पार्टनर संस्थाओं की EMI जमा सुविधा के लिए पहले खाते और संस्था की पुष्टि करें।</p><span class="tag">EMI UPDATE</span></div></article>
+   <article class="notice"><div class="date"><b>11</b><small>DEC 2026</small></div><div><h3>सरकारी प्रमाण पत्र एवं RTPS</h3><p>आय, जाति, निवास और अन्य प्रमाण पत्र आवेदन में सहायता उपलब्ध।</p><span class="tag">RTPS SERVICE</span></div></article>
+   <article class="notice"><div class="date"><b>10</b><small>DEC 2026</small></div><div><h3>PM-Kisan एवं सरकारी योजनाएँ</h3><p>योजना की पात्रता, स्थिति और आवेदन से पहले आधिकारिक पोर्टल पर जानकारी जांचें।</p><span class="tag">SCHEME INFO</span></div></article>
+   <article class="notice"><div class="date"><b>09</b><small>DEC 2026</small></div><div><h3>Free एवं Premium PDF</h3><p>उपयोगी PDF और डिजिटल सामग्री की उपलब्धता/कीमत पहले पूछें।</p><span class="tag">PDF UPDATE</span></div></article>
+   <article class="notice"><div class="date"><b>08</b><small>DEC 2026</small></div><div><h3>Facebook एवं YouTube अपडेट</h3><p>CSC, फॉर्म और तकनीकी जानकारी के लिए हमारे सोशल मीडिया चैनल Follow/Subscribe करें।</p><span class="tag">SOCIAL UPDATE</span></div></article>
+   <article class="notice"><div class="date"><b>17</b><small>DEC 2026</small></div><div><h3>आधार अपडेट सहायता</h3><p>आधार demographic update और उपलब्ध सेवाओं की जानकारी के लिए केंद्र पर संपर्क करें।</p><span class="tag">AADHAAR</span></div></article>
+   <article class="notice"><div class="date"><b>16</b><small>DEC 2026</small></div><div><h3>PAN Card आवेदन एवं सुधार</h3><p>नया PAN आवेदन और correction संबंधी सहायता उपलब्धता के अनुसार।</p><span class="tag">PAN SERVICE</span></div></article>
+   <article class="notice"><div class="date"><b>15</b><small>DEC 2026</small></div><div><h3>CSC Digital Seva</h3><p>CSC सेवाओं और ऑनलाइन आवेदन प्रक्रिया के लिए Gramkendra Computers आएँ।</p><span class="tag">CSC UPDATE</span></div></article>
+   <article class="notice"><div class="date"><b>14</b><small>DEC 2026</small></div><div><h3>Banking एवं AEPS सेवाएँ</h3><p>बैंकिंग/AEPS सेवा उपयोग से पहले संबंधित बैंक और सेवा की उपलब्धता की पुष्टि करें।</p><span class="tag">BANKING</span></div></article>
+   <article class="notice"><div class="date"><b>13</b><small>DEC 2026</small></div><div><h3>Group Loan – CSC Loan Bazaar</h3><p>समूह ऋण की जानकारी और आवेदन मार्गदर्शन; स्वीकृति संस्था की पात्रता जांच पर निर्भर है।</p><span class="tag">LOAN INFO</span></div></article>
+   <article class="notice"><div class="date"><b>12</b><small>DEC 2026</small></div><div><h3>EMI Collection सुविधा</h3><p>उपलब्ध पार्टनर संस्थाओं की EMI जमा सुविधा के लिए पहले खाते और संस्था की पुष्टि करें।</p><span class="tag">EMI UPDATE</span></div></article>
+   <article class="notice"><div class="date"><b>11</b><small>DEC 2026</small></div><div><h3>सरकारी प्रमाण पत्र एवं RTPS</h3><p>आय, जाति, निवास और अन्य प्रमाण पत्र आवेदन में सहायता उपलब्ध।</p><span class="tag">RTPS SERVICE</span></div></article>
+   <article class="notice"><div class="date"><b>10</b><small>DEC 2026</small></div><div><h3>PM-Kisan एवं सरकारी योजनाएँ</h3><p>योजना की पात्रता, स्थिति और आवेदन से पहले आधिकारिक पोर्टल पर जानकारी जांचें।</p><span class="tag">SCHEME INFO</span></div></article>
+   <article class="notice"><div class="date"><b>09</b><small>DEC 2026</small></div><div><h3>Free एवं Premium PDF</h3><p>उपयोगी PDF और डिजिटल सामग्री की उपलब्धता/कीमत पहले पूछें।</p><span class="tag">PDF UPDATE</span></div></article>
+   <article class="notice"><div class="date"><b>08</b><small>DEC 2026</small></div><div><h3>Facebook एवं YouTube अपडेट</h3><p>CSC, फॉर्म और तकनीकी जानकारी के लिए हमारे सोशल मीडिया चैनल Follow/Subscribe करें।</p><span class="tag">SOCIAL UPDATE</span></div></article>
+   </div>
+  </div>
+  <div class="disclaimer">ये Gramkendra Computers की सेवा-संबंधी सूचना/उदाहरण हैं, सरकारी आदेश या नई योजना की आधिकारिक घोषणा नहीं। सरकारी अपडेट जोड़ने से पहले संबंधित विभाग के आधिकारिक स्रोत और तारीख की पुष्टि करें।</div>
+ </section>
+
+<div class="layout">
+<div>
+ <section class="section" id="services">
+  <div class="head"><div><small>CSC DIGITAL SERVICES</small><h2>हमारी सेवाएँ</h2><p>सेवा की उपलब्धता और पात्रता संबंधित पोर्टल/संस्था के नियमों पर निर्भर करेगी।</p></div><a class="textlink" href="other-online-services-12.html" target="mainPage">सभी सेवाएँ →</a></div>
+  <div class="service-grid">
+   <a class="service" href="adhar&pan.html" target="mainPage"><div class="sicon">🪪</div><h3>आधार एवं PAN</h3><p>आधार demographic update सहायता, PAN नया आवेदन और correction जानकारी।</p><em>विवरण देखें →</em></a>
+   <a class="service" href="banking&aeps.html" target="mainPage"><div class="sicon">🏦</div><h3>Banking / AEPS / DigiPay</h3><p>बैंकिंग, AEPS, DBT और डिजिटल भुगतान से जुड़ी सुविधाएँ।</p><em>विवरण देखें →</em></a>
+   <a class="service" href="insurance.html" target="mainPage"><div class="sicon">🛡️</div><h3>Insurance Services</h3><p>Life एवं General Insurance की जानकारी और आवेदन सहायता।</p><em>विवरण देखें →</em></a>
+   <a class="service" href="government-certificates-10.html" target="mainPage"><div class="sicon">📜</div><h3>सरकारी प्रमाण पत्र</h3><p>आय, जाति, निवास, EWS, NCL और अन्य RTPS सेवाएँ।</p><em>विवरण देखें →</em></a>
+   <a class="service" href="bihar-rtps-forms-31.html" target="mainPage"><div class="sicon">📝</div><h3>Online Forms & Jobs</h3><p>सरकारी भर्ती, परीक्षा, छात्रवृत्ति और ऑनलाइन आवेदन सहायता।</p><em>फॉर्म देखें →</em></a>
+   <a class="service" href="bill-payment-recharge-09.html" target="mainPage"><div class="sicon">⚡</div><h3>Bill Payment & Recharge</h3><p>बिजली बिल, मोबाइल/DTH रिचार्ज और अन्य भुगतान सेवाएँ।</p><em>विवरण देखें →</em></a>
+   <a class="service" href="pension-services-04.html" target="mainPage"><div class="sicon">👵</div><h3>Pension & Jeevan Pramaan</h3><p>पेंशन और Digital Life Certificate संबंधी सहायता।</p><em>विवरण देखें →</em></a>
+   <a class="service" href="passport-services-08.html" target="mainPage"><div class="sicon">🛂</div><h3>Passport Services</h3><p>पासपोर्ट आवेदन और प्रक्रिया की जानकारी।</p><em>विवरण देखें →</em></a>
+   <a class="service" href="other-online-services-12.html" target="mainPage"><div class="sicon">🧾</div><h3>Tax, GST & Business</h3><p>ITR, GST, Udyam और अन्य डिजिटल सेवाओं की जानकारी।</p><em>विवरण देखें →</em></a>
+   <a class="service" href="other-online-services-12.html" target="mainPage"><div class="sicon">🌾</div><h3>Kisan & Welfare Schemes</h3><p>PM-Kisan, e-Shram, Ayushman और योजना संबंधी सहायता।</p><em>विवरण देखें →</em></a>
+   <a class="service" href="other-online-services-12.html" target="mainPage"><div class="sicon">⚖️</div><h3>Tele-Law & e-Services</h3><p>Tele-Law, सरकारी ऑनलाइन सेवाएँ और आवेदन मार्गदर्शन।</p><em>विवरण देखें →</em></a>
+   <a class="service" href="other-online-services-12.html" target="mainPage"><div class="sicon">🖨️</div><h3>Print, Scan & Digital Work</h3><p>प्रिंटिंग, स्कैनिंग, PDF और ऑनलाइन दस्तावेज सहायता।</p><em>विवरण देखें →</em></a>
+  </div>
+ </section>
+
+ <section class="section" id="useful-links">
+  <div class="head"><div><small>OFFICIAL PORTALS</small><h2>Useful Government Links</h2><p>सरकारी काम के लिए आधिकारिक वेबसाइट खोलें। नकली वेबसाइटों से सावधान रहें।</p></div></div>
+  <div class="links-grid">
+   <a class="official" href="https://digitalseva.csc.gov.in/" target="_blank" rel="noopener"><i>🖥️</i><span><b>CSC Digital Seva</b><small>VLE Portal</small></span></a>
+   <a class="official" href="https://uidai.gov.in/" target="_blank" rel="noopener"><i>🪪</i><span><b>UIDAI Aadhaar</b><small>Official Aadhaar</small></span></a>
+   <a class="official" href="https://myaadhaar.uidai.gov.in/" target="_blank" rel="noopener"><i>📲</i><span><b>myAadhaar</b><small>Aadhaar Services</small></span></a>
+   <a class="official" href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener"><i>📜</i><span><b>Bihar RTPS</b><small>ServicePlus Portal</small></span></a>
+   <a class="official" href="https://pmkisan.gov.in/" target="_blank" rel="noopener"><i>🌾</i><span><b>PM-Kisan</b><small>Farmer Portal</small></span></a>
+   <a class="official" href="https://www.pan.utiitsl.com/" target="_blank" rel="noopener"><i>💳</i><span><b>UTIITSL PAN</b><small>PAN Services</small></span></a>
+   <a class="official" href="https://jeevanpramaan.gov.in/" target="_blank" rel="noopener"><i>👴</i><span><b>Jeevan Pramaan</b><small>Digital Life Certificate</small></span></a>
+   <a class="official" href="https://www.incometax.gov.in/" target="_blank" rel="noopener"><i>🧾</i><span><b>Income Tax</b><small>e-Filing Portal</small></span></a>
+   <a class="official" href="https://www.epfindia.gov.in/" target="_blank" rel="noopener"><i>🏢</i><span><b>EPFO</b><small>Employees Provident Fund</small></span></a>
+   <a class="official" href="https://www.passportindia.gov.in/" target="_blank" rel="noopener"><i>🛂</i><span><b>Passport Seva</b><small>Passport Portal</small></span></a>
+   <a class="official" href="https://www.digilocker.gov.in/" target="_blank" rel="noopener"><i>📁</i><span><b>DigiLocker</b><small>Digital Documents</small></span></a>
+   <a class="official" href="https://www.nsp.gov.in/" target="_blank" rel="noopener"><i>🎓</i><span><b>National Scholarship</b><small>Scholarship Portal</small></span></a>
+  </div>
+ </section>
+
+ <section class="section" id="pdf-library">
+  <div class="head"><div><small>DOWNLOAD & DOCUMENT STORE</small><h2>PDF Library – Free & Premium</h2><p>फॉर्म, गाइड, नोट्स और उपयोगी PDF को अलग-अलग श्रेणी में रखें।</p></div></div>
+  <div class="pdf-grid">
+   <div class="pdfbox free">
+    <div class="pdf-title"><i>🆓</i><div><h3>Free PDF Downloads</h3><small>मुफ्त उपयोगी PDF संसाधन</small></div></div>
+    <div class="pdfitem"><span>सरकारी फॉर्म / आवेदन गाइड</span><a href="https://www.youtube.com/" target="_blank">डाउनलोड ↓</a></div>
+    <div class="pdfitem"><span>छात्रों के लिए उपयोगी PDF</span><a href="https://www.youtube.com/" target="_blank">डाउनलोड ↓</a></div>
+    <div class="pdfitem"><span>CSC / Digital Seva जानकारी</span><a href="https://www.youtube.com/" target="_blank">डाउनलोड ↓</a></div>
+    <p class="pdf-note">नोट: ऊपर दिए गए लिंक को अपनी वास्तविक PDF या Google Drive लिंक से बदलें।</p>
+   </div>
+   <div class="pdfbox paid">
+    <div class="pdf-title"><i>⭐</i><div><h3>Premium / Paid PDF</h3><small>विशेष PDF और डिजिटल सामग्री</small></div></div>
+    <div class="pdfitem"><span>Exam / Study Material PDF</span><a href="https://wa.me/917970934403?text=Premium%20PDF%20ki%20jankari%20chahiye" target="_blank">जानकारी लें ↗</a></div>
+    <div class="pdfitem"><span>Forms Collection / Ready Formats</span><a href="https://wa.me/917970934403?text=PDF%20collection%20ki%20jankari%20chahiye" target="_blank">ऑर्डर करें ↗</a></div>
+    <div class="pdfitem"><span>Special Notes / Guides</span><a href="https://wa.me/917970934403?text=Paid%20PDF%20details%20please" target="_blank">मूल्य पूछें ↗</a></div>
+    <p class="pdf-note">Paid PDF खरीदने से पहले सामग्री, कीमत और उपयोग की शर्तें ग्राहक को स्पष्ट बताएं। केवल वही सामग्री बेचें जिसके वितरण के अधिकार आपके पास हों।</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="section" id="social">
+  <div class="head"><div><small>FOLLOW & STAY CONNECTED</small><h2>हमारे Social Media से जुड़ें</h2><p>नई Reels, CSC अपडेट, वीडियो और PDF जानकारी के लिए Follow / Subscribe करें।</p></div></div>
+  <div class="social-grid">
+   <a class="social fb" href="https://www.facebook.com/cscRAHULpkb" target="_blank" rel="noopener"><span class="big">f</span><span><b>Facebook Page</b><br><small>CSC अपडेट, नई Reels और उपयोगी जानकारी</small><div class="go">FOLLOW PAGE →</div></span></a>
+   <a class="social yt" href="https://www.youtube.com/@rctechinfo" target="_blank" rel="noopener"><span class="big">▶</span><span><b>RC TechInfo – YouTube</b><br><small>फॉर्म, योजना, टेक्निकल और CSC वीडियो</small><div class="go">SUBSCRIBE →</div></span></a>
+   <a class="social wa" href="https://www.youtube.com/" target="_blank" rel="noopener"><span class="big">◉</span><span><b>WhatsApp Channel</b><br><small>महत्वपूर्ण अपडेट और नई सूचना सीधे पाएं</small><div class="go">FOLLOW CHANNEL →</div></span></a>
+  </div>
+  <div class="promo"><div><h3>🎬 हमारी नई Reels और Videos जरूर देखें!</h3><p>आपका एक Follow, Like, Share और Subscribe हमारे काम को आगे बढ़ाने में मदद करता है।</p></div><a class="btn btn-gold" href="https://www.youtube.com/@rctechinfo" target="_blank" rel="noopener">वीडियो देखें ↗</a></div>
+ </section>
+
+ <section class="section">
+  <div class="head"><div><small>FINANCIAL SUPPORT</small><h2>Loan & EMI Collection</h2></div></div>
+  <div class="loan-grid">
+   <div class="loan"><i>👥</i><div><h3>Group Loan – CSC Loan Bazaar</h3><p>समूह ऋण संबंधी जानकारी और आवेदन प्रक्रिया में मार्गदर्शन। स्वीकृति वित्तीय संस्था की जांच पर निर्भर है।</p></div></div>
+   <div class="loan"><i>💳</i><div><h3>EMI Collection</h3><p>उपलब्ध पार्टनर/वित्तीय संस्थाओं के लिए EMI जमा करने की सुविधा; पहले संस्था और खाते की पुष्टि करें।</p></div></div>
+  </div>
+ </section>
+</div>
+
+
+<section class="section tracking-panel" id="appointment-tracking">
+ <div class="head"><div><small>BOOKING STATUS</small><h2>🔎 Appointment Status Check</h2><p>अपना Booking ID और वही मोबाइल नंबर डालकर बुकिंग की स्थिति देखें।</p></div></div>
+ <form class="track-form" id="trackingForm">
+  <div class="track-field"><label for="trackBookingId">Booking ID</label><input id="trackBookingId" type="text" placeholder="उदाहरण: BK-ABC123..." maxlength="40" required></div>
+  <div class="track-field"><label for="trackMobile">रजिस्टर्ड मोबाइल नंबर</label><input id="trackMobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" required></div>
+  <button class="track-button" id="trackButton" type="submit">स्थिति देखें →</button>
+ </form>
+ <div class="track-result" id="trackResult" role="status" aria-live="polite"></div>
+ <p class="appt-note">Booking ID बुकिंग अनुरोध जमा होने के बाद दिखेगी। Appointment Number बुकिंग होते ही जारी होगा; Approval Date केंद्र द्वारा Approved करने पर भरेगी।</p>
+</section>
+
+<section class="section contactbox">
+ <h3>🏪 Gramkendra Computers</h3>
+ <p><b>पता:</b><br>Near Hospital Mod, Dakbangla Side,<br>Pakribarawan, Nawada, Bihar – 805124</p>
+ <p><b>फोन:</b> 7970934403<br><b>समय:</b> 08:00 AM – 06:00 PM</p>
+ <div class="btns"><a class="btn btn-gold" href="tel:7970934403">अभी कॉल करें</a><a class="btn btn-glass" href="our-location-46.html" target="mainPage">लोकेशन देखें</a></div>
+</section>
+
+
+<!-- Appointment popup: Apps Script Web App URL setup ke baad yahan add karein -->
+<div class="appt-overlay" id="appointmentOverlay" role="dialog" aria-modal="true" aria-labelledby="apptTitle" onclick="if(event.target===this)closeAppointment()">
+ <div class="appt-modal">
+  <div class="appt-top"><div><h2 id="apptTitle">📅 Appointment Booking</h2><p>Gramkendra Computers · Pakribarawan, Nawada</p></div><button class="appt-close" type="button" aria-label="Close" onclick="closeAppointment()">×</button></div>
+  <form class="appt-form" id="appointmentForm">
+   <div class="appt-field"><label for="apptName">पूरा नाम *</label><input id="apptName" name="name" type="text" placeholder="अपना नाम लिखें" maxlength="80" required></div>
+   <div class="appt-field"><label for="apptMobile">मोबाइल नंबर *</label><input id="apptMobile" name="mobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" required></div>
+   <div class="appt-field full"><label for="apptService">कौन-सी सेवा चाहिए? *</label><select id="apptService" name="service" required><option value="">सेवा चुनें</option><option>आधार सेवा</option><option>PAN Card</option><option>Banking / AEPS / DigiPay</option><option>Insurance</option><option>आय / जाति / निवास प्रमाण पत्र</option><option>Online Form / सरकारी नौकरी</option><option>Bill Payment / Recharge</option><option>Pension / Jeevan Pramaan</option><option>Passport</option><option>ITR / GST / Udyam</option><option>PM-Kisan / सरकारी योजना</option><option>Group Loan / EMI Collection</option><option>Printing / Scanning / PDF</option><option>अन्य सेवा</option></select></div>
+   <div class="appt-field"><label for="apptDate">अपॉइंटमेंट की तारीख *</label><input id="apptDate" name="date" type="date" required><div class="appt-date-warning" id="apptSundayWarning" role="alert">⚠️ रविवार को दुकान बंद रहती है। कृपया सोमवार से शनिवार के बीच की तारीख चुनें।</div></div>
+   <div class="appt-field"><label for="apptTime">पसंदीदा समय *</label><select id="apptTime" name="time" required><option value="">समय चुनें</option><option>08:00 AM – 10:00 AM</option><option>10:00 AM – 12:00 PM</option><option>12:00 PM – 02:00 PM</option><option>02:00 PM – 04:00 PM</option><option>04:00 PM – 06:00 PM</option></select></div>
+   <div class="appt-field full"><label for="apptMessage">अतिरिक्त जानकारी (वैकल्पिक)</label><textarea id="apptMessage" name="message" maxlength="500" placeholder="जरूरी जानकारी लिखें (Aadhaar number या बैंक विवरण न लिखें)"></textarea></div>
+   <div class="appt-status" id="apptStatus" role="status" aria-live="polite"></div>
+   <button class="appt-submit" id="apptSubmit" type="submit">अपॉइंटमेंट Submit करें →</button>
+   <p class="appt-note">यह केवल अपॉइंटमेंट अनुरोध है। केंद्र से पुष्टि मिलने के बाद ही समय निश्चित माना जाएगा। कृपया Aadhaar नंबर, OTP, बैंक विवरण या अन्य संवेदनशील जानकारी यहाँ न भरें।</p>
+  </form>
+ </div>
+</div>
+<iframe name="appointmentResponseFrame" id="appointmentResponseFrame" title="Appointment response" style="display:none"></iframe>
+<script>
+/* Google Apps Script Web App URL */
+const APPOINTMENT_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxkjhgiKv1ViCamtWbqlvL9TYChPbeocecF7iLy-LyQ7b7FrarqIA-bw3iuEbyyqPzL3g/exec';
+function openAppointment(){
+ const box=document.getElementById('appointmentOverlay');box.classList.add('show');document.body.style.overflow='hidden';
+ const dateInput=document.getElementById('apptDate');const today=new Date();const localDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+ dateInput.min=localDate;if(!dateInput.value)dateInput.value=localDate;updateSundayWarning();setTimeout(()=>document.getElementById('apptName').focus(),80);
+}
+function closeAppointment(){document.getElementById('appointmentOverlay').classList.remove('show');document.body.style.overflow='';}
+function isSundayDate(value){if(!value)return false;const a=value.split('-').map(Number);return new Date(a[0],a[1]-1,a[2]).getDay()===0;}
+function updateSundayWarning(){const d=document.getElementById('apptDate'),w=document.getElementById('apptSundayWarning'),sun=isSundayDate(d.value);w.classList.toggle('show',sun);d.setCustomValidity(sun?'रविवार को दुकान बंद रहती है। कृपया सोमवार से शनिवार की तारीख चुनें।':'');return sun;}
+document.getElementById('apptDate').addEventListener('change',()=>{const sun=updateSundayWarning(),st=document.getElementById('apptStatus');if(sun){st.className='appt-status show error';st.textContent='⚠️ Shop Closed: रविवार को Gramkendra Computers बंद रहता है। कृपया सोमवार से शनिवार की तारीख चुनें।';}else if(st.textContent.includes('Shop Closed')){st.className='appt-status';st.textContent='';}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAppointment()});
+function receiptEscape(value){return String(value??'—').replace(/[&<>\"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[ch]));}
+function printAppointmentReceipt(data,asPdf){
+ const w=window.open('','_blank','width=760,height=850');
+ if(!w){alert('Receipt खोलने के लिए Pop-up अनुमति दें।');return;}
+ const rows=[['Booking ID',data.bookingId],['ग्राहक का नाम',data.name],['मोबाइल नंबर',data.mobile],['सेवा',data.service],['Appointment Date',data.date],['समय',data.time],['स्थिति',data.status],['Appointment Number',data.appointmentNumber||'बुकिंग पर जारी होगा'],['Approval Date',data.approvalDate||'—'],['अतिरिक्त जानकारी',data.message||'—']];
+ w.document.write(`<!doctype html><html lang="hi"><head><meta charset="utf-8"><title>Appointment Receipt</title><style>body{font-family:Arial,sans-serif;color:#18283b;margin:28px}.receipt{max-width:680px;margin:auto;border:2px solid #1768a6;border-radius:12px;padding:26px}.brand{text-align:center;border-bottom:2px solid #1768a6;padding-bottom:15px}.brand h1{font-size:25px;margin:0 0 7px;color:#145b91}.brand p{margin:4px 0;font-size:13px}.owner{font-weight:bold;margin-top:8px}.tag{text-align:center;font-weight:bold;letter-spacing:1px;margin:20px 0;color:#145b91}.row{display:grid;grid-template-columns:190px 1fr;gap:12px;padding:10px 6px;border-bottom:1px solid #e2e8f0;font-size:14px}.row b{color:#42536a}.note{font-size:12px;line-height:1.6;margin-top:20px}.foot{text-align:center;margin-top:22px;font-size:12px;color:#526174}@media print{body{margin:0}.receipt{border:1px solid #1768a6;border-radius:0}}</style></head><body><div class="receipt"><div class="brand"><h1>GRAMKENDRA COMPUTERS</h1><p>Near Hospital Mod, Dakbangla Side, Pakribarawan, Nawada, Bihar – 805124</p><p class="owner">Pro:- Rahul Chouhan</p><p>फोन: 7970934403</p></div><div class="tag">APPOINTMENT BOOKING RECEIPT</div>${rows.map(([k,v])=>`<div class="row"><b>${receiptEscape(k)}</b><span>${receiptEscape(v)}</span></div>`).join('')}<p class="note">नोट: यह अपॉइंटमेंट अनुरोध की रसीद है। Appointment Number बुकिंग के समय जारी होता है; केंद्र द्वारा Approved किए जाने पर Approval Date अपडेट होगी। कृपया निर्धारित समय से पहले केंद्र से संपर्क कर पुष्टि कर लें।</p><div class="foot">धन्यवाद! — Gramkendra Computers, Pakribarawan</div></div><script>window.onload=()=>setTimeout(()=>window.print(),350);<\/script></body></html>`);
+ w.document.close();
+}
+function addReceiptButtons(container,data){
+ const wrap=document.createElement('div');wrap.className='receipt-actions';
+ const print=document.createElement('button');print.type='button';print.className='receipt-btn';print.textContent='🖨️ Print Receipt';print.addEventListener('click',()=>printAppointmentReceipt(data,false));
+ const pdf=document.createElement('button');pdf.type='button';pdf.className='receipt-btn pdf';pdf.textContent='📄 Download PDF';pdf.addEventListener('click',()=>printAppointmentReceipt(data,true));
+ wrap.append(print,pdf);container.appendChild(wrap);
+}
+function showBookingLookup(bookingId,mobile,onDone){
+ const cb='gkcCb'+Date.now()+Math.floor(Math.random()*10000);let finished=false;
+ const cleanup=()=>{if(finished)return;finished=true;delete window[cb];const el=document.getElementById(cb);if(el)el.remove();};
+ window[cb]=data=>{cleanup();onDone(data);};
+ const sc=document.createElement('script');sc.id=cb;sc.src=APPOINTMENT_SCRIPT_URL+'?action=lookup&bookingId='+encodeURIComponent(bookingId)+'&mobile='+encodeURIComponent(mobile)+'&callback='+encodeURIComponent(cb);
+ sc.onerror=()=>{cleanup();onDone({ok:false,message:'स्थिति प्राप्त नहीं हो सकी। कुछ देर बाद फिर प्रयास करें।'});};document.body.appendChild(sc);
+ setTimeout(()=>{if(!finished){cleanup();onDone({ok:false,message:'सर्वर से जवाब नहीं मिला। Booking ID सुरक्षित रखें और बाद में स्थिति जाँचें।'});}},12000);
+}
+(function(){
+ const form=document.getElementById('appointmentForm'),status=document.getElementById('apptStatus'),submit=document.getElementById('apptSubmit'),frame=document.getElementById('appointmentResponseFrame');
+ let pending=null,frameTimer=null;
+ frame.addEventListener('load',()=>{if(!pending)return;const job=pending;pending=null;clearTimeout(frameTimer);showBookingLookup(job.bookingId,job.mobile,data=>{
+  submit.disabled=false;submit.textContent='अपॉइंटमेंट Submit करें →';
+  if(data&&data.ok&&data.found){status.className='appt-status show success';status.textContent='बुकिंग अनुरोध सफलतापूर्वक दर्ज हो गया। आपकी Booking ID: '+job.bookingId+' । नीचे से रसीद Print या PDF में सेव करें।';const receipt={bookingId:job.bookingId,name:job.name,mobile:job.mobile,service:job.service,date:job.date,time:job.time,message:job.message,status:data.booking.status||'Pending',appointmentNumber:data.booking.appointmentNumber||'',approvalDate:data.booking.approvalDate||''};addReceiptButtons(status,receipt);document.getElementById('trackBookingId').value=job.bookingId;document.getElementById('trackMobile').value=job.mobile;form.reset();}
+  else{status.className='appt-status show error';status.textContent=(data&&data.message)||'बुकिंग की पुष्टि नहीं हो सकी। कृपया कुछ देर बाद Booking ID और मोबाइल से स्थिति जाँचें: '+job.bookingId;}
+ });});
+ form.addEventListener('submit',e=>{e.preventDefault();if(updateSundayWarning()){status.className='appt-status show error';status.textContent='⚠️ Shop Closed: रविवार को Gramkendra Computers बंद रहता है।';document.getElementById('apptDate').focus();return;}if(!form.reportValidity())return;
+ if(!APPOINTMENT_SCRIPT_URL.startsWith('https://script.google.com/macros/s/')){status.className='appt-status show error';status.textContent='Google Apps Script Web App URL सही से सेट नहीं है।';return;}
+ const bookingId='BK-'+crypto.randomUUID().replace(/-/g,'').toUpperCase();const payload=new FormData(form);payload.append('bookingId',bookingId);const mobile=String(payload.get('mobile')).trim();
+ const postForm=document.createElement('form');postForm.method='POST';postForm.action=APPOINTMENT_SCRIPT_URL;postForm.target='appointmentResponseFrame';postForm.style.display='none';for(const [k,v] of payload.entries()){const i=document.createElement('input');i.type='hidden';i.name=k;i.value=v;postForm.appendChild(i);}document.body.appendChild(postForm);
+ pending={bookingId,mobile,name:String(payload.get('name')||''),service:String(payload.get('service')||''),date:String(payload.get('date')||''),time:String(payload.get('time')||''),message:String(payload.get('message')||'')};submit.disabled=true;submit.textContent='भेजा जा रहा है…';status.className='appt-status show info';status.textContent='आपकी बुकिंग सुरक्षित रूप से भेजी जा रही है…';postForm.submit();setTimeout(()=>postForm.remove(),1500);
+ frameTimer=setTimeout(()=>{if(pending){pending=null;submit.disabled=false;submit.textContent='अपॉइंटमेंट Submit करें →';status.className='appt-status show error';status.textContent='सर्वर से पुष्टि नहीं मिली। कृपया दोबारा स्थिति जाँचें या केंद्र से संपर्क करें।';}},18000);
+ });
+})();
+(function(){
+ const f=document.getElementById('trackingForm'),out=document.getElementById('trackResult'),btn=document.getElementById('trackButton');
+ f.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;const id=document.getElementById('trackBookingId').value.trim().toUpperCase(),mobile=document.getElementById('trackMobile').value.trim();if(!/^BK-[A-F0-9]{32}$/.test(id)){out.className='track-result show error';out.textContent='कृपया सही Booking ID डालें।';return;}btn.disabled=true;btn.textContent='जाँच हो रही है…';out.className='track-result show info';out.textContent='आपकी बुकिंग खोजी जा रही है…';showBookingLookup(id,mobile,data=>{btn.disabled=false;btn.textContent='स्थिति देखें →';if(!data||!data.ok||!data.found){out.className='track-result show error';out.textContent=(data&&data.message)||'इस Booking ID और मोबाइल नंबर से कोई बुकिंग नहीं मिली।';return;}const d=data.booking;out.className='track-result show success';out.replaceChildren();const lines=[['Booking ID',d.bookingId],['सेवा',d.service],['Appointment Date',d.date],['समय',d.time],['स्थिति',d.status],['Appointment Number',d.appointmentNumber||'बुकिंग पर जारी होगा'],['Approval Date',d.approvalDate||'—']];lines.forEach(([k,v])=>{const div=document.createElement('div'),b=document.createElement('b');b.textContent=k+': ';div.append(b,document.createTextNode(v));out.appendChild(div);});addReceiptButtons(out,{bookingId:d.bookingId,name:'—',mobile:mobile,service:d.service,date:d.date,time:d.time,status:d.status,appointmentNumber:d.appointmentNumber||'',approvalDate:d.approvalDate||'',message:'—'});});});
+})();
+</script>
+
+<footer class="foot">© Gramkendra Computers · Pakribarawan, Nawada, Bihar<br>यह एक स्वतंत्र डिजिटल सेवा सूचना पेज है। यह किसी सरकारी विभाग की आधिकारिक वेबसाइट नहीं है। सभी सरकारी आवेदन, पात्रता, शुल्क और अंतिम निर्णय संबंधित विभाग/संस्था के नियमों के अनुसार होंगे।</footer>
+</main>
+</body>
+</html>
