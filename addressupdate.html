@@ -1,0 +1,704 @@
+<style>
+/* ==========================================
+   GRAMKENDRA COMPUTERS - CSC AADHAAR UCL ADDRESS UPDATE
+   HEADER AND MENU NOT INCLUDED
+   ========================================== */
+#gk-ucl-address {
+  max-width: 1200px;
+  margin: 15px auto;
+  padding: 0 12px;
+  font-family: Arial, sans-serif;
+  color: #19334f;
+}
+#gk-ucl-address * { box-sizing: border-box; }
+#gk-ucl-address button { font-family: inherit; }
+
+/* HERO BANNER */
+#gk-ucl-address .hero {
+  background: linear-gradient(115deg, #0f3460, #16697a);
+  color: white;
+  padding: 28px 18px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px #0f346025;
+}
+#gk-ucl-address .hero-badge {
+  display: inline-block;
+  background: #ff9f1c;
+  color: #111;
+  font-weight: bold;
+  font-size: 11px;
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+#gk-ucl-address .hero h1 { font-size: 25px; margin: 0 0 8px; }
+#gk-ucl-address .hero p { font-size: 13px; line-height: 1.7; color: #e6f4f1; margin: 4px 0; }
+#gk-ucl-address .hero-tag {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 7px 16px;
+  border: 1px solid #ffffff55;
+  border-radius: 30px;
+  background: #ffffff15;
+  font-size: 12px;
+}
+
+/* PRACHAR / ADVERTISEMENT BANNER SPACE */
+#gk-ucl-address .ad-space-section {
+  margin: 18px 0;
+  background: #ffffff;
+  border: 1px solid #dce6f0;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 3px 10px #00000008;
+}
+#gk-ucl-address .ad-label {
+  font-size: 11px;
+  color: #6c8299;
+  font-weight: bold;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+#gk-ucl-address .ad-banner-slot {
+  width: 100%;
+  min-height: 180px;
+  border: 2px dashed #8ab4d8;
+  background: #f4f9fd;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #4a6b88;
+}
+#gk-ucl-address .ad-banner-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+}
+#gk-ucl-address .ad-placeholder-text {
+  padding: 15px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* NOTICE BOX */
+#gk-ucl-address .notice {
+  background: #fff9eb;
+  border-left: 5px solid #f59e0b;
+  padding: 13px 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #5c4314;
+}
+
+/* SECTION HEADING */
+#gk-ucl-address .section-heading {
+  text-align: center;
+  margin: 28px 0 15px;
+}
+#gk-ucl-address .section-heading h2 { font-size: 21px; color: #123c69; margin: 0 0 6px; }
+#gk-ucl-address .section-heading p { font-size: 13px; color: #6e8196; margin: 0; }
+
+/* SERVICE CARDS */
+#gk-ucl-address .service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 13px;
+}
+#gk-ucl-address .service-card {
+  width: 100%;
+  background: white;
+  border: 1px solid #e1eaf2;
+  border-radius: 12px;
+  padding: 15px;
+  cursor: pointer;
+  transition: 0.25s;
+  box-shadow: 0 3px 12px #173c5e09;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#gk-ucl-address .service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px #173c5e19;
+  border-color: #7cc0e8;
+}
+#gk-ucl-address .card-top {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 10px;
+}
+#gk-ucl-address .service-icon {
+  height: 42px;
+  width: 42px;
+  min-width: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #e6f4f1;
+  font-size: 22px;
+}
+#gk-ucl-address .service-card h4 { font-size: 14px; color: #143a5e; margin: 0; line-height: 1.4; }
+#gk-ucl-address .service-card p { color: #697d94; font-size: 12px; line-height: 1.6; margin: 0; }
+#gk-ucl-address .more {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #16697a;
+}
+
+/* PROCESS STEPS */
+#gk-ucl-address .steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 12px;
+}
+#gk-ucl-address .step-box {
+  background: white;
+  border: 1px solid #e2ecf4;
+  border-radius: 11px;
+  padding: 15px 12px;
+  text-align: center;
+}
+#gk-ucl-address .step-num {
+  width: 30px;
+  height: 30px;
+  background: #0f3460;
+  color: white;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 9px;
+}
+#gk-ucl-address .step-box h4 { font-size: 13px; margin: 0 0 6px; color: #143a5e; }
+#gk-ucl-address .step-box p { font-size: 11.5px; color: #6b7f94; margin: 0; line-height: 1.6; }
+
+/* INFO & FEE TABLE */
+#gk-ucl-address .info-card {
+  background: white;
+  border: 1px solid #e1eaf2;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 16px;
+}
+#gk-ucl-address .info-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+#gk-ucl-address .info-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #edf2f7;
+}
+#gk-ucl-address .info-table tr:last-child td { border-bottom: none; }
+#gk-ucl-address .info-table td:first-child { font-weight: bold; color: #143a5e; width: 42%; }
+
+/* AUTHORIZED BANNERS & GALLERY */
+#gk-ucl-address .media-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 13px;
+}
+#gk-ucl-address .media-card {
+  background: white;
+  border: 1px solid #e1eaf2;
+  padding: 10px;
+  border-radius: 11px;
+}
+#gk-ucl-address .media-card h4 { font-size: 13px; margin: 4px 0 9px; color: #143a5e; }
+#gk-ucl-address .photo-slot {
+  height: 165px;
+  border: 2px dashed #a8bfd5;
+  background: #f3f8fd;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #58738e;
+}
+#gk-ucl-address .photo-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+}
+#gk-ucl-address .photo-slot span { padding: 10px; font-size: 12px; line-height: 1.6; }
+
+/* OFFICIAL PORTALS */
+#gk-ucl-address .portal-box {
+  background: white;
+  padding: 16px;
+  border: 1px solid #e1eaf2;
+  border-radius: 12px;
+  margin-top: 18px;
+}
+#gk-ucl-address .portal-box h3 { text-align: center; font-size: 16px; color: #143a5e; margin: 0 0 12px; }
+#gk-ucl-address .portal-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+#gk-ucl-address .portal-link {
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  background: #eef6fb;
+  border: 1px solid #d6e7f5;
+  color: #124873;
+  padding: 11px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1.5;
+}
+#gk-ucl-address .portal-link:hover { background: #dfeef9; }
+
+/* GUIDELINES */
+#gk-ucl-address .security {
+  background: #f0f7ff;
+  border: 1px solid #cbe0f5;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 18px;
+}
+#gk-ucl-address .security h3 { font-size: 15px; color: #123c69; margin: 0 0 8px; }
+#gk-ucl-address .security p { font-size: 12.5px; line-height: 1.9; color: #36526e; margin: 0; }
+
+/* CONTACT */
+#gk-ucl-address .contact {
+  background: linear-gradient(110deg, #0f3460, #16697a);
+  border-radius: 13px;
+  padding: 22px 15px;
+  margin-top: 20px;
+  text-align: center;
+  color: white;
+}
+#gk-ucl-address .contact h2 { font-size: 20px; margin: 0 0 8px; }
+#gk-ucl-address .contact p { font-size: 13px; line-height: 1.8; color: #e4f2f7; margin: 0; }
+#gk-ucl-address .contact-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+#gk-ucl-address .contact-btn {
+  padding: 11px 20px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+#gk-ucl-address .call-btn { background: white; color: #0f3460; }
+#gk-ucl-address .whatsapp-btn { background: #19a95e; color: white; }
+
+#gk-ucl-address .footer {
+  text-align: center;
+  padding: 16px 5px;
+  font-size: 12px;
+  color: #718297;
+  line-height: 1.7;
+}
+
+/* POPUP MODAL */
+#gk-ucl-addr-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  background: #07182bdc;
+  justify-content: center;
+  align-items: center;
+  padding: 13px;
+}
+#gk-ucl-addr-modal .modal-box {
+  width: 100%;
+  max-width: 480px;
+  max-height: 85vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 13px;
+  box-shadow: 0 15px 50px #00000050;
+}
+#gk-ucl-addr-modal .modal-head {
+  position: sticky;
+  top: 0;
+  background: linear-gradient(110deg, #0f3460, #16697a);
+  color: white;
+  padding: 14px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#gk-ucl-addr-modal .modal-head h3 { font-size: 16px; margin: 0; }
+#gk-ucl-addr-modal .modal-close {
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  background: #ffffff25;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+#gk-ucl-addr-modal .modal-body { padding: 16px; }
+#gk-ucl-addr-modal .modal-desc { font-size: 13px; color: #546b82; line-height: 1.7; margin: 0 0 12px; }
+#gk-ucl-addr-modal .modal-list { padding-left: 18px; color: #3d546b; font-size: 12.5px; line-height: 1.9; margin: 0 0 12px; }
+#gk-ucl-addr-modal .modal-note {
+  background: #fff7e8;
+  border-left: 4px solid #f59e0b;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: #78551c;
+}
+#gk-ucl-addr-modal .modal-whatsapp {
+  display: block;
+  text-align: center;
+  background: #168451;
+  color: white;
+  padding: 11px;
+  border-radius: 7px;
+  text-decoration: none;
+  margin-top: 13px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  #gk-ucl-address .service-grid { grid-template-columns: repeat(2, 1fr); }
+  #gk-ucl-address .steps-grid { grid-template-columns: repeat(2, 1fr); }
+  #gk-ucl-address .media-grid { grid-template-columns: repeat(2, 1fr); }
+  #gk-ucl-address .portal-links { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  #gk-ucl-address .hero h1 { font-size: 20px; }
+  #gk-ucl-address .service-grid { grid-template-columns: 1fr; }
+  #gk-ucl-address .steps-grid { grid-template-columns: 1fr; }
+  #gk-ucl-address .media-grid { grid-template-columns: 1fr; }
+  #gk-ucl-address .portal-links { grid-template-columns: 1fr; }
+}
+</style>
+
+<!-- ===================================
+     CSC AADHAAR UCL ADDRESS UPDATE START
+     =================================== -->
+<div id="gk-ucl-address">
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-badge">CSC AADHAAR UCL • DEMOGRAPHIC UPDATE CENTER</div>
+    <h1>AADHAAR ADDRESS UPDATE</h1>
+    <p>आधार कार्ड में नया पता (Address) अपडेट करें — वैध Proof of Address (PoA) दस्तावेज के साथ</p>
+    <p>बैंक खाता, गैस कनेक्शन, पासपोर्ट, राशन कार्ड और सरकारी योजनाओं के लिए सही पता आवश्यक है</p>
+    <div class="hero-tag">GRAMKENDRA COMPUTERS • PAKRIBARAWAN, NAWADA, BIHAR</div>
+  </section>
+
+  <!-- PRACHAR / ADVERTISEMENT BANNER SLOT -->
+  <div class="ad-space-section">
+    <div class="ad-label">
+      <span>📢 विशेष सूचना एवं प्रचार बैनर (Advertisement / Notice)</span>
+      <span>Gramkendra Computers</span>
+    </div>
+    <div class="ad-banner-slot">
+      <!-- अपनी प्रचार फोटो का सही पथ (Path) नीचे src में डालें -->
+      <img src="images/gk-address-update-banner.jpg" alt="Gramkendra Computers Aadhaar Address Update Banner" onerror="this.style.display='none'">
+      <div class="ad-placeholder-text">
+        <strong>🖼️ यहाँ अपना प्रचार पोस्टर / विज्ञापन बैनर लगाएँ</strong><br>
+        फाइल का नाम: <code>images/gk-address-update-banner.jpg</code> (Recommended Size: 1200x300 px)
+      </div>
+    </div>
+  </div>
+
+  <!-- IMPORTANT NOTICE -->
+  <div class="notice">
+    <strong>⚠️ आवश्यक सूचना:</strong> आधार कार्ड में पता (Address) बदलवाने के लिए आवेदक (Applicant) का स्वयं केंद्र पर उपस्थित होना तथा UIDAI द्वारा मान्य मूल Proof of Address (PoA) दस्तावेज लाना अनिवार्य है। दस्तावेज पर आवेदक का नाम और नया पता स्पष्ट रूप से अंकित होना चाहिए।
+  </div>
+
+  <!-- SERVICES SECTION -->
+  <div class="section-heading">
+    <h2>🏠 Aadhaar Address Update Options</h2>
+    <p>CSC Aadhaar UCL के माध्यम से उपलब्ध पता सुधार एवं अपडेट विकल्प</p>
+  </div>
+
+  <div class="service-grid">
+    <button class="service-card" onclick="GKUCLAddress.open('poa-update')">
+      <div>
+        <div class="card-top">
+          <div class="service-icon">📄</div>
+          <h4>PoA Document Address Update</h4>
+        </div>
+        <p>वैध निवास प्रमाण पत्र (जैसे निवास प्रमाण, पासपोर्ट, बैंक पासबुक आदि) से पता बदलवाएँ।</p>
+      </div>
+      <div class="more"><span>दस्तावेज और नियम देखें</span><span>›</span></div>
+    </button>
+
+    <button class="service-card" onclick="GKUCLAddress.open('care-of')">
+      <div>
+        <div class="card-top">
+          <div class="service-icon">👨‍👩‍👦</div>
+          <h4>C/O (Care Of) & House Details</h4>
+        </div>
+        <p>पिता/पति का नाम (C/O), मकान नंबर, गली, मोहल्ला, वार्ड, पोस्ट और पिनकोड दुरुस्त करवाएँ।</p>
+      </div>
+      <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+    </button>
+
+    <button class="service-card" onclick="GKUCLAddress.open('address-status')">
+      <div>
+        <div class="card-top">
+          <div class="service-icon">🧾</div>
+          <h4>URN Slip & Status Guidance</h4>
+        </div>
+        <p>आवेदन के बाद मिलने वाली URN रसीद और ऑनलाइन Status जांचने की जानकारी।</p>
+      </div>
+      <div class="more"><span>विवरण देखें</span><span>›</span></div>
+    </button>
+  </div>
+
+  <!-- PROCESS STEPS -->
+  <div class="section-heading">
+    <h2>⚙️ पता अपडेट करने की प्रक्रिया</h2>
+    <p>केंद्र पर आने के बाद केवल 4 आसान चरणों में आवेदन पूरा होता है</p>
+  </div>
+
+  <div class="steps-grid">
+    <div class="step-box">
+      <div class="step-num">1</div>
+      <h4>आधार व PoA दस्तावेज दें</h4>
+      <p>अपना आधार नंबर और मान्य Proof of Address (PoA) दस्तावेज ऑपरेटर को दिखाएं।</p>
+    </div>
+    <div class="step-box">
+      <div class="step-num">2</div>
+      <h4>नया पता दर्ज व मिलान</h4>
+      <p>दस्तावेज के अनुसार नया पता फीड होगा और आप स्क्रीन/प्रिंट पर विवरण जांचेंगे।</p>
+    </div>
+    <div class="step-box">
+      <div class="step-num">3</div>
+      <h4>Biometric Verification</h4>
+      <p>आवेदक के अंगूठे/उंगली (Fingerprint) या आईरिस (Iris) से पहचान सत्यापित होगी।</p>
+    </div>
+    <div class="step-box">
+      <div class="step-num">4</div>
+      <h4>Acknowledgement Slip</h4>
+      <p>आवेदन पूरा होने पर URN नंबर वाली रसीद (Slip) प्राप्त करें और सुरक्षित रखें।</p>
+    </div>
+  </div>
+
+  <!-- FEE & TIMELINE TABLE -->
+  <div class="section-heading">
+    <h2>📋 शुल्क, दस्तावेज और समय-सीमा</h2>
+    <p>UIDAI द्वारा निर्धारित मानक जानकारी</p>
+  </div>
+
+  <div class="info-card">
+    <table class="info-table">
+      <tr>
+        <td>आवश्यक दस्तावेज (PoA)</td>
+        <td>UIDAI द्वारा मान्य Proof of Address (जैसे निवास प्रमाण पत्र, पासपोर्ट, बैंक पासबुक आदि) साथ लाएं।</td>
+      </tr>
+      <tr>
+        <td>आवेदक की उपस्थिति</td>
+        <td>स्वयं उपस्थित होना अनिवार्य (Biometric Authentication के लिए)।</td>
+      </tr>
+      <tr>
+        <td>सरकारी निर्धारित शुल्क (Fee)</td>
+        <td>₹50/- (डेमोग्राफिक अपडेट के लिए UIDAI निर्धारित शुल्क)।</td>
+      </tr>
+      <tr>
+        <td>अपडेट होने का समय</td>
+        <td>सामान्यतः 3 से 7 कार्यदिवस (अधिकतम 30 दिन तक UIDAI प्रक्रिया अनुसार)।</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- UIDAI / CSC AUTHORIZED BANNERS & CENTER PHOTOS -->
+  <div class="section-heading">
+    <h2>🏛️ UIDAI / CSC अधिकृत बैनर एवं केंद्र</h2>
+    <p>CSC Aadhaar UCL सेंटर की आधिकारिक झलक</p>
+  </div>
+
+  <div class="media-grid">
+    <div class="media-card">
+      <h4>🛡️ UIDAI / CSC UCL अधिकृत बैनर</h4>
+      <div class="photo-slot">
+        <img src="images/uidai-csc-ucl-banner.jpg" alt="UIDAI CSC UCL Authorized Banner" onerror="this.style.display='none'">
+        <span>यहाँ UIDAI / CSC UCL का आधिकारिक रेट लिस्ट व बैनर लगाएँ<br><small>images/uidai-csc-ucl-banner.jpg</small></span>
+      </div>
+    </div>
+
+    <div class="media-card">
+      <h4>🏢 Gramkendra Computers सेंटर</h4>
+      <div class="photo-slot">
+        <img src="images/gk-ucl-shop.jpg" alt="Gramkendra Computers Center" onerror="this.style.display='none'">
+        <span>यहाँ अपने CSC सेंटर की फोटो लगाएँ<br><small>images/gk-ucl-shop.jpg</small></span>
+      </div>
+    </div>
+
+    <div class="media-card">
+      <h4>🖥️ Aadhaar UCL काउंटर</h4>
+      <div class="photo-slot">
+        <img src="images/gk-ucl-counter.jpg" alt="Aadhaar UCL Counter" onerror="this.style.display='none'">
+        <span>यहाँ Biometric / UCL काउंटर की फोटो लगाएँ<br><small>images/gk-ucl-counter.jpg</small></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- OFFICIAL PORTAL LINKS -->
+  <div class="portal-box">
+    <h3>🌐 महत्वपूर्ण आधिकारिक पोर्टल (Official Links)</h3>
+    <div class="portal-links">
+      <a class="portal-link" href="https://myaadhaar.uidai.gov.in/" target="_blank" rel="noopener">🆔 myAadhaar Portal<br>Status व Download</a>
+      <a class="portal-link" href="https://myaadhaar.uidai.gov.in/CheckAadhaarStatus" target="_blank" rel="noopener">🔍 Check Update Status<br>URN नंबर से स्थिति देखें</a>
+      <a class="portal-link" href="https://uidai.gov.in/images/commiss/uidai_supported_documents_list.pdf" target="_blank" rel="noopener">📄 UIDAI Document List<br>मान्य दस्तावेजों की सूची</a>
+    </div>
+  </div>
+
+  <!-- CUSTOMER GUIDELINES -->
+  <div class="security">
+    <h3>🔐 ग्राहकों के लिए महत्वपूर्ण निर्देश</h3>
+    <p>
+      • पता अपडेट कराने के लिए केवल UIDAI की मान्य दस्तावेज सूची के अनुसार ही Proof of Address साथ लाएं।<br>
+      • दस्तावेज पर नाम और पता साफ दिखना चाहिए; फटे या अधूरे दस्तावेज मान्य नहीं होते।<br>
+      • अपडेट कराने के बाद ऑपरेटर से प्रिंटेड रसीद (Acknowledgement Slip) अवश्य लें।<br>
+      • अपडेट पूरा होने के बाद myAadhaar पोर्टल से नया आधार डाउनलोड कर विवरण जांच लें।
+    </p>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact">
+    <h2>GRAMKENDRA COMPUTERS</h2>
+    <p>
+      CSC AADHAAR UCL • DEMOGRAPHIC UPDATE CENTER<br>
+      Aadhaar Address Update • PoA Verification • Print & Status Check<br>
+      Near Hospital Mod, Dakbangla Side, Pakribarawan, Nawada, Bihar – 805124
+    </p>
+    <div class="contact-buttons">
+      <a href="tel:7970934403" class="contact-btn call-btn">📞 Call Now: 7970934403</a>
+      <a href="https://wa.me/917970934403?text=Namaste%2C%20mujhe%20Aadhaar%20card%20mein%20Address%20update%20karwana%20hai." target="_blank" rel="noopener" class="contact-btn whatsapp-btn">💬 WhatsApp पर संपर्क करें</a>
+    </div>
+  </section>
+
+  <div class="footer">
+    © 2026 Gramkendra Computers. All Rights Reserved.<br>
+    CSC Digital Seva Kendra • Aadhaar UCL Address Update Service
+  </div>
+
+</div>
+<!-- ===================================
+     CSC AADHAAR UCL ADDRESS UPDATE END
+     =================================== -->
+
+<!-- DETAIL POPUP MODAL -->
+<div id="gk-ucl-addr-modal" onclick="GKUCLAddress.outside(event)">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3 id="gkua-title">Service Details</h3>
+      <button class="modal-close" onclick="GKUCLAddress.close()">×</button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-desc" id="gkua-desc"></p>
+      <ul class="modal-list" id="gkua-list"></ul>
+      <div class="modal-note" id="gkua-note"></div>
+      <a class="modal-whatsapp" id="gkua-wa" href="#" target="_blank" rel="noopener">💬 WhatsApp पर समय व जानकारी पूछें</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const PHONE = "917970934403";
+  const modal = document.getElementById("gk-ucl-addr-modal");
+  const title = document.getElementById("gkua-title");
+  const desc = document.getElementById("gkua-desc");
+  const list = document.getElementById("gkua-list");
+  const note = document.getElementById("gkua-note");
+  const wa = document.getElementById("gkua-wa");
+
+  const DATA = {
+    "poa-update": {
+      title: "PoA Document Address Update",
+      desc: "वैध Proof of Address (PoA) दस्तावेज के आधार पर आधार कार्ड में नया पता अपडेट कराने की जानकारी:",
+      items: [
+        "12 अंकों का आधार नंबर और आवेदक की स्वयं की उपस्थिति आवश्यक है।",
+        "UIDAI द्वारा स्वीकृत मान्य निवास प्रमाण पत्र (जैसे निवास प्रमाण, पासपोर्ट, बैंक पासबुक आदि) साथ लाएं।",
+        "दस्तावेज पर आवेदक का नाम और नया पता स्पष्ट व सुपाठ्य होना चाहिए।",
+        "बायोमेट्रिक सत्यापन (Fingerprint / Iris) के बाद आवेदन सबमिट किया जाएगा।"
+      ],
+      note: "अमान्य या अधूरे दस्तावेज होने पर आवेदन रिजेक्ट हो सकता है, इसलिए मान्य PoA साथ लेकर आएं।"
+    },
+    "care-of": {
+      title: "C/O (Care Of) & House Details Update",
+      desc: "पते के भीतर Care Of (पिता/पति का नाम), मकान/घर संख्या, ग्राम/मोहल्ला, पोस्ट और पिनकोड सुधारने की जानकारी:",
+      items: [
+        "पते में बदलाव करते समय पूरा पता एक साथ सही क्रम में दर्ज किया जाता है।",
+        "दस्तावेज में दिए गए विवरण के अनुसार ही C/O और पते की लाइन लिखी जाती है।",
+        "सही पिनकोड और जिला/राज्य चुनना अनिवार्य है।",
+        "आवेदन के बाद रसीद पर दर्ज विवरण का मिलान अवश्य करें।"
+      ],
+      note: "निर्धारित सरकारी शुल्क ₹50/- जमा कर Acknowledgement Slip अवश्य प्राप्त करें।"
+    },
+    "address-status": {
+      title: "URN Slip & Status Guidance",
+      desc: "पता अपडेट आवेदन के बाद URN रसीद और स्थिति जांचने से जुड़ी महत्वपूर्ण बातें:",
+      items: [
+        "आवेदन पूरा होने पर आपको URN (Update Request Number) वाली पर्ची मिलती है।",
+        "URN नंबर की मदद से myAadhaar पोर्टल पर अपडेट की स्थिति देखी जा सकती है।",
+        "आधार अपडेट होने के बाद नया ई-आधार डाउनलोड कर पता जांच लें।",
+        "किसी भी समस्या के लिए अपनी URN रसीद संभालकर रखें।"
+      ],
+      note: "प्रक्रिया पूरी होने में सामान्यतः कुछ कार्यदिवस लगते हैं; समय-समय पर पोर्टल पर स्थिति जांचें।"
+    }
+  };
+
+  window.GKUCLAddress = {
+    open: function(key) {
+      const item = DATA[key];
+      if (!item) return;
+      title.innerText = item.title;
+      desc.innerText = item.desc;
+      list.innerHTML = "";
+      item.items.forEach(function(text) {
+        const li = document.createElement("li");
+        li.innerText = text;
+        list.appendChild(li);
+      });
+      note.innerText = item.note;
+      const msg = "Namaste, mujhe " + item.title + " ke baare mein jankari chahiye.";
+      wa.href = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg);
+      modal.style.display = "flex";
+    },
+    close: function() {
+      modal.style.display = "none";
+    },
+    outside: function(e) {
+      if (e.target === modal) modal.style.display = "none";
+    }
+  };
+})();
+</script>

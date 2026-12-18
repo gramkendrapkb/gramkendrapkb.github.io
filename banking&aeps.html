@@ -1,0 +1,1165 @@
+
+<style>
+/* =========================================
+   GRAMKENDRA COMPUTERS - BANKING PAGE
+   ONLY MENU BELOW CONTENT
+========================================= */
+#gk-finance{max-width:1200px;margin:15px auto;padding:0 12px;font-family:Arial,sans-serif;color:#19334f}
+#gk-finance *{box-sizing:border-box}
+#gk-finance button{font-family:inherit}
+
+/* HERO */
+#gk-finance .hero{background:linear-gradient(115deg,#102c4e,#176ba9);color:#fff;padding:27px 17px;text-align:center;border-radius:14px;position:relative;overflow:hidden;box-shadow:0 5px 18px #173c6020}
+#gk-finance .hero h1{font-size:26px;margin-bottom:9px}
+#gk-finance .hero p{font-size:13px;line-height:1.8;color:#e5f0ff}
+#gk-finance .hero-tag{display:inline-block;margin-top:12px;padding:8px 17px;border:1px solid #ffffff55;border-radius:30px;background:#ffffff15;font-size:12px}
+
+/* NOTICE */
+#gk-finance .notice{background:#fff;border-left:5px solid #efa02d;padding:13px 15px;margin:14px 0;border-radius:8px;font-size:13px;line-height:1.8;box-shadow:0 3px 12px #00000008}
+
+/* HEADINGS */
+#gk-finance .section-heading{text-align:center;margin:28px 0 15px}
+#gk-finance .section-heading h2{font-size:22px;color:#14395e;margin-bottom:7px}
+#gk-finance .section-heading p{font-size:13px;color:#73849a;line-height:1.7}
+
+/* BANNERS */
+#gk-finance .section-banner{display:flex;align-items:center;gap:15px;padding:17px;border-radius:12px;color:#fff;margin-bottom:14px;box-shadow:0 4px 13px #00000012}
+#gk-finance .blue-banner{background:linear-gradient(110deg,#123d69,#2782b7)}
+#gk-finance .green-banner{background:linear-gradient(110deg,#106747,#20a576)}
+#gk-finance .orange-banner{background:linear-gradient(110deg,#a85a15,#e99a36)}
+#gk-finance .purple-banner{background:linear-gradient(110deg,#493778,#8060bd)}
+#gk-finance .banner-icon{width:59px;height:59px;min-width:59px;display:flex;align-items:center;justify-content:center;background:#ffffff20;border-radius:13px;font-size:31px}
+#gk-finance .section-banner h3{font-size:19px;margin-bottom:6px}
+#gk-finance .section-banner p{font-size:12px;line-height:1.7;color:#ffffffdf}
+
+/* SERVICE CARDS */
+#gk-finance .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+#gk-finance .service-card{width:100%;background:white;border:1px solid #e1eaf2;border-radius:12px;padding:15px;min-height:148px;cursor:pointer;transition:.25s;box-shadow:0 3px 12px #173c5e09;text-align:left}
+#gk-finance .service-card:hover{transform:translateY(-4px);box-shadow:0 8px 20px #173c5e19;border-color:#92c5e9}
+#gk-finance .card-top{display:flex;align-items:center;gap:11px;margin-bottom:10px}
+#gk-finance .service-icon{height:42px;width:42px;min-width:42px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:#eaf3ff;font-size:22px}
+#gk-finance .green-card .service-icon{background:#e3f7ec}
+#gk-finance .orange-card .service-icon{background:#fff1df}
+#gk-finance .purple-card .service-icon{background:#f0eaff}
+#gk-finance .service-card h4{font-size:14px;color:#163a5e;line-height:1.45}
+#gk-finance .service-card p{color:#718298;font-size:12px;line-height:1.7}
+#gk-finance .more{display:flex;justify-content:space-between;margin-top:10px;font-size:12px;font-weight:bold;color:#1769aa}
+#gk-finance .green-card .more{color:#15804e}
+#gk-finance .orange-card .more{color:#a66516}
+#gk-finance .purple-card .more{color:#6650a2}
+
+/* MEDIA GALLERY */
+#gk-finance .media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+#gk-finance .media-card{background:white;border:1px solid #e1eaf2;padding:10px;border-radius:11px;box-shadow:0 3px 12px #173c5e09}
+#gk-finance .media-card h4{font-size:13px;margin:5px 0 10px;color:#173d60}
+#gk-finance .photo-slot{height:175px;border:2px dashed #a8bfd5;background:#f3f8fd;border-radius:8px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;color:#58738e}
+#gk-finance .photo-slot img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+#gk-finance .photo-slot span{padding:12px;font-size:12px;line-height:1.8}
+#gk-finance .photo-slot small{font-size:10px;color:#8ba0b4}
+#gk-finance .video-slot{min-height:175px;border:2px dashed #a8bfd5;border-radius:8px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:12px;background:#f3f8fd}
+#gk-finance .video-slot .play{font-size:38px;margin-bottom:8px}
+#gk-finance .video-slot p{font-size:12px;color:#647b91;line-height:1.7}
+#gk-finance .video-link{background:#1668a5;color:white;padding:9px 15px;border-radius:7px;text-decoration:none;font-size:12px;margin-top:10px;display:inline-block}
+
+/* FEATURES */
+#gk-finance .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+#gk-finance .feature{background:white;border:1px solid #e3eaf1;border-radius:10px;padding:14px;display:flex;gap:10px;align-items:center}
+#gk-finance .feature-icon{font-size:26px}
+#gk-finance .feature strong{display:block;font-size:13px;margin-bottom:4px}
+#gk-finance .feature small{font-size:11px;color:#77889b}
+
+/* SECURITY */
+#gk-finance .security{background:#fff8e9;border:1px solid #f1dfba;padding:15px;border-radius:10px;margin-top:19px}
+#gk-finance .security h3{font-size:15px;color:#805315;margin-bottom:9px}
+#gk-finance .security p{font-size:12px;line-height:1.9;color:#705c3c}
+
+/* CONTACT */
+#gk-finance .contact{background:linear-gradient(110deg,#102e50,#205f94);border-radius:13px;padding:22px 15px;margin-top:21px;text-align:center;color:white}
+#gk-finance .contact h2{font-size:21px;margin-bottom:9px}
+#gk-finance .contact p{font-size:13px;line-height:1.9;color:#e4efff}
+#gk-finance .contact-buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:14px}
+#gk-finance .contact-btn{padding:11px 20px;border-radius:7px;text-decoration:none;font-size:13px;font-weight:bold}
+#gk-finance .call-btn{background:white;color:#174c7d}
+#gk-finance .whatsapp-btn{background:#19a95e;color:white}
+#gk-finance .footer{text-align:center;padding:17px 5px;font-size:12px;color:#718297;line-height:1.8}
+
+/* SMALL DETAIL POPUP */
+#gk-finance-modal{display:none;position:fixed;inset:0;z-index:999999;background:#07182bdc;justify-content:center;align-items:center;padding:13px}
+#gk-finance-modal .modal-box{width:100%;max-width:510px;max-height:86vh;overflow-y:auto;background:white;border-radius:13px;box-shadow:0 15px 50px #00000050;animation:gkFinanceShow .2s ease}
+@keyframes gkFinanceShow{from{transform:translateY(15px);opacity:0}to{transform:translateY(0);opacity:1}}
+#gk-finance-modal .modal-head{position:sticky;top:0;z-index:2;background:linear-gradient(110deg,#14395e,#2474ad);color:white;padding:14px 15px;display:flex;align-items:center;justify-content:space-between}
+#gk-finance-modal .modal-head h3{font-size:16px;line-height:1.4}
+#gk-finance-modal .modal-close{width:30px;height:30px;border:0;border-radius:50%;background:#ffffff25;color:white;font-size:21px;cursor:pointer;flex-shrink:0}
+#gk-finance-modal .modal-body{padding:16px}
+#gk-finance-modal .modal-description{font-size:13px;color:#62778c;line-height:1.8}
+#gk-finance-modal .modal-body h4{color:#173d60;font-size:14px;margin:15px 0 9px}
+#gk-finance-modal .modal-list{padding-left:20px;color:#586e83;font-size:12px;line-height:2}
+#gk-finance-modal .modal-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+#gk-finance-modal .modal-action{background:#f3f8fc;border:1px solid #dce8f3;color:#17466e;text-align:left;padding:11px;border-radius:8px;cursor:pointer;line-height:1.5;font-size:12px;font-weight:bold}
+#gk-finance-modal .modal-action:hover{background:#e5f2ff;border-color:#8bbde4}
+#gk-finance-modal .modal-action small{display:block;font-size:11px;color:#71849a;font-weight:normal;margin-top:3px}
+#gk-finance-modal .modal-note{background:#fff7e8;border-left:4px solid #efa12d;padding:11px;border-radius:5px;margin-top:14px;font-size:12px;line-height:1.8;color:#78551c}
+#gk-finance-modal .modal-back{background:#eaf3ff;color:#174d7c;border:0;padding:8px 12px;border-radius:6px;font-size:12px;cursor:pointer;margin-top:13px}
+#gk-finance-modal .modal-whatsapp{display:block;text-align:center;background:#168451;color:white;padding:11px;border-radius:7px;text-decoration:none;margin-top:15px;font-size:13px;font-weight:bold}
+
+/* MOBILE */
+@media(max-width:750px){
+ #gk-finance .service-grid{grid-template-columns:repeat(2,1fr)}
+ #gk-finance .media-grid{grid-template-columns:repeat(2,1fr)}
+ #gk-finance .feature-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+ #gk-finance{padding:0 8px}
+ #gk-finance .hero{padding:22px 11px}
+ #gk-finance .hero h1{font-size:21px}
+ #gk-finance .section-heading h2{font-size:19px}
+ #gk-finance .section-banner{padding:12px;gap:10px}
+ #gk-finance .banner-icon{width:48px;height:48px;min-width:48px;font-size:25px}
+ #gk-finance .section-banner h3{font-size:16px}
+ #gk-finance .section-banner p{font-size:11px}
+ #gk-finance .service-grid{gap:9px}
+ #gk-finance .service-card{padding:11px 9px;min-height:150px}
+ #gk-finance .card-top{gap:7px}
+ #gk-finance .service-icon{width:35px;height:35px;min-width:35px;font-size:19px}
+ #gk-finance .service-card h4{font-size:12px}
+ #gk-finance .service-card p{font-size:11px}
+ #gk-finance .more{font-size:11px}
+ #gk-finance .media-grid{grid-template-columns:1fr}
+ #gk-finance-modal .modal-box{max-width:420px}
+ #gk-finance-modal .modal-actions{grid-template-columns:1fr 1fr}
+}
+</style>
+
+<div id="gk-finance">
+
+<!-- MAIN INTRO -->
+<section class="hero">
+ <h1>CSC BANKING & FINANCIAL SERVICES</h1>
+ <p>Account Opening • Loan • Credit Card • EMI Collection</p>
+ <p>AEPS • DigiPay • DigiPay Lite • Digital Banking</p>
+ <div class="hero-tag">📍 GRAMKENDRA COMPUTERS • PAKRIBARAWAN, NAWADA, BIHAR</div>
+</section>
+
+<div class="notice">
+ <strong>📢 ग्राहक सूचना:</strong>
+ Gramkendra Computers पर विभिन्न बैंकों एवं वित्तीय संस्थाओं की खाता खोलने, लोन आवेदन, क्रेडिट कार्ड, EMI कलेक्शन और डिजिटल बैंकिंग सेवाओं की जानकारी उपलब्ध है। आवेदन की स्वीकृति संबंधित बैंक या कंपनी के नियमों के अनुसार होगी।
+</div>
+
+<!-- AXIS BANK -->
+<div class="section-heading">
+ <h2>🏦 Axis Bank BC Services</h2>
+ <p>Axis Bank BC के माध्यम से बैंकिंग, खाता, लोन एवं अन्य सेवाओं की जानकारी</p>
+</div>
+
+<div class="section-banner blue-banner">
+ <div class="banner-icon">🏦</div>
+ <div>
+  <h3>AXIS BANK BUSINESS CORRESPONDENT</h3>
+  <p>Account Opening • Cash Deposit • Cash Withdrawal • Mini Statement • Loan Assistance</p>
+ </div>
+</div>
+
+<div class="service-grid">
+
+<button class="service-card" onclick="GKFinance.open('axis-account')">
+ <div class="card-top"><div class="service-icon">📝</div><h4>Axis Account Opening</h4></div>
+ <p>तीन प्रमुख प्रकार के बैंक खाते खोलने की जानकारी।</p>
+ <div class="more"><span>तीनों विकल्प देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKFinance.open('axis-cash')">
+ <div class="card-top"><div class="service-icon">💵</div><h4>Cash Deposit & Withdrawal</h4></div>
+ <p>बैंक खाते में पैसा जमा और निकालने की सुविधा।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKFinance.open('axis-statement')">
+ <div class="card-top"><div class="service-icon">🧾</div><h4>Mini Statement</h4></div>
+ <p>बैंक खाते के हाल के लेनदेन की जानकारी।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKFinance.open('axis-balance')">
+ <div class="card-top"><div class="service-icon">📊</div><h4>Balance Enquiry</h4></div>
+ <p>बैंक खाते में उपलब्ध बैलेंस की जानकारी।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKFinance.open('axis-loan')">
+ <div class="card-top"><div class="service-icon">💰</div><h4>Axis Bank Loan Services</h4></div>
+ <p>Bike, Car, Gold, Home और अन्य Loan आवेदन सहायता।</p>
+ <div class="more"><span>लोन विकल्प देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKFinance.open('axis-credit')">
+ <div class="card-top"><div class="service-icon">💳</div><h4>Axis Bank Credit Card</h4></div>
+ <p>Axis Bank Credit Card आवेदन सहायता।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+</div>
+
+<!-- HDFC BANK -->
+<div class="section-heading">
+ <h2>🏛️ HDFC Bank Facilitator Services</h2>
+ <p>HDFC Bank में Saving, Current, Salary Account और अन्य वित्तीय सेवाओं की जानकारी</p>
+</div>
+
+<div class="section-banner blue-banner">
+ <div class="banner-icon">🏛️</div>
+ <div>
+  <h3>HDFC BANK FACILITATOR</h3>
+  <p>Farmer Account • Savings Account • Current Account • Salary Account • Loan • Credit Card</p>
+ </div>
+</div>
+
+<div class="service-grid">
+
+<button class="service-card" onclick="GKFinance.open('hdfc-account')">
+ <div class="card-top"><div class="service-icon">🌾</div><h4>HDFC Account Opening</h4></div>
+ <p>Farmer, Savings, Current और Salary Account की सुविधा।</p>
+ <div class="more"><span>खाता विकल्प देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKFinance.open('hdfc-farmer')">
+ <div class="card-top"><div class="service-icon">🌱</div><h4>Farmer Account ₹2,500</h4></div>
+ <p>ग्राहकों द्वारा अधिक पसंद किया जाने वाला Farmer Account।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKFinance.open('hdfc-loan')">
+ <div class="card-top"><div class="service-icon">💰</div><h4>HDFC Loan Services</h4></div>
+ <p>Gold, Home, Bike, Car और अन्य Loan आवेदन सहायता।</p>
+ <div class="more"><span>लोन विकल्प देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKFinance.open('hdfc-credit')">
+ <div class="card-top"><div class="service-icon">💳</div><h4>HDFC Credit Card</h4></div>
+ <p>HDFC Bank Credit Card आवेदन सहायता।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+</div>
+
+<!-- ALL BANK CREDIT CARD -->
+<div class="section-heading">
+ <h2>💳 All Bank Credit Card Services</h2>
+ <p>विभिन्न बैंक और वित्तीय संस्थाओं के Credit Card आवेदन की सुविधा</p>
+</div>
+
+<div class="section-banner purple-banner">
+ <div class="banner-icon">💳</div>
+ <div>
+  <h3>ALL BANK CREDIT CARD APPLICATION</h3>
+  <p>एक ही स्थान पर विभिन्न बैंकों एवं उपलब्ध कार्ड योजनाओं की आवेदन सहायता।</p>
+ </div>
+</div>
+
+<div class="service-grid">
+
+<button class="service-card purple-card" onclick="GKFinance.open('all-credit')">
+ <div class="card-top"><div class="service-icon">💳</div><h4>All Bank Credit Card</h4></div>
+ <p>विभिन्न बैंक एवं कंपनियों के Credit Card के लिए आवेदन।</p>
+ <div class="more"><span>सभी विकल्प देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card purple-card" onclick="GKFinance.open('credit-docs')">
+ <div class="card-top"><div class="service-icon">📋</div><h4>Credit Card Documents</h4></div>
+ <p>Credit Card आवेदन के लिए आवश्यक दस्तावेजों की जानकारी।</p>
+ <div class="more"><span>दस्तावेज देखें</span><span>›</span></div>
+</button>
+
+</div>
+
+<!-- GROUP LOAN -->
+<div class="section-heading">
+ <h2>👥 Group Loan Services</h2>
+ <p>CSC Loan Bazaar के माध्यम से Group Loan आवेदन सहायता</p>
+</div>
+
+<div class="section-banner orange-banner">
+ <div class="banner-icon">👥</div>
+ <div>
+  <h3>CSC LOAN BAZAAR</h3>
+  <p>Group Loan एवं उपलब्ध वित्तीय योजनाओं की जानकारी और आवेदन सहायता।</p>
+ </div>
+</div>
+
+<div class="service-grid">
+<button class="service-card orange-card" onclick="GKFinance.open('group-loan')">
+ <div class="card-top"><div class="service-icon">👥</div><h4>Group Loan</h4></div>
+ <p>CSC Loan Bazaar के माध्यम से उपलब्ध Group Loan सुविधा।</p>
+ <div class="more"><span>आवेदन जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card orange-card" onclick="GKFinance.open('group-docs')">
+ <div class="card-top"><div class="service-icon">📄</div><h4>Group Loan Documents</h4></div>
+ <p>Group Loan के लिए आवश्यक जानकारी और दस्तावेज।</p>
+ <div class="more"><span>दस्तावेज देखें</span><span>›</span></div>
+</button>
+</div>
+
+<!-- EMI COLLECTION -->
+<div class="section-heading">
+ <h2>💸 EMI Collection Services</h2>
+ <p>विभिन्न बैंक और Finance कंपनियों की EMI जमा करने की सुविधा</p>
+</div>
+
+<div class="section-banner green-banner">
+ <div class="banner-icon">💸</div>
+ <div>
+  <h3>ALL AVAILABLE EMI COLLECTION</h3>
+  <p>Loan EMI Collection • Finance Payment • Customer Payment Assistance</p>
+ </div>
+</div>
+
+<div class="service-grid">
+
+<button class="service-card green-card" onclick="GKFinance.open('emi-main')">
+ <div class="card-top"><div class="service-icon">💸</div><h4>EMI Collection</h4></div>
+ <p>विभिन्न Finance कंपनियों और उपलब्ध बैंकिंग चैनलों की EMI जमा करें।</p>
+ <div class="more"><span>कंपनी विकल्प देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKFinance.open('emi-bajaj')">
+ <div class="card-top"><div class="service-icon">🏢</div><h4>Bajaj Finance EMI</h4></div>
+ <p>Bajaj की उपलब्ध EMI भुगतान सुविधा।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKFinance.open('emi-mahindra')">
+ <div class="card-top"><div class="service-icon">🚜</div><h4>Mahindra Finance EMI</h4></div>
+ <p>Mahindra Finance की उपलब्ध EMI Collection सुविधा।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKFinance.open('emi-parimal')">
+ <div class="card-top"><div class="service-icon">🏦</div><h4>Parimal Finance EMI</h4></div>
+ <p>Parimal Finance की उपलब्ध EMI जमा करने की सुविधा।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKFinance.open('emi-other')">
+ <div class="card-top"><div class="service-icon">📃</div><h4>Other Bank / Finance EMI</h4></div>
+ <p>अन्य उपलब्ध बैंक और Finance कंपनियों की EMI भुगतान सहायता।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+</div>
+
+<!-- AEPS -->
+<div class="section-heading">
+ <h2>👆 Aadhaar Enabled Payment System</h2>
+ <p>आधार आधारित बैंकिंग एवं भुगतान सेवाएँ</p>
+</div>
+
+<div class="section-banner green-banner">
+ <div class="banner-icon">👆</div>
+ <div>
+  <h3>AEPS BANKING SERVICES</h3>
+  <p>Aadhaar Based Cash Withdrawal • Balance Enquiry • Mini Statement</p>
+ </div>
+</div>
+
+<div class="service-grid">
+
+<button class="service-card green-card" onclick="GKFinance.open('aeps-withdraw')">
+ <div class="card-top"><div class="service-icon">💵</div><h4>AEPS Cash Withdrawal</h4></div>
+ <p>आधार और फिंगरप्रिंट से नकद निकासी।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKFinance.open('aeps-balance')">
+ <div class="card-top"><div class="service-icon">📊</div><h4>AEPS Balance Enquiry</h4></div>
+ <p>आधार से बैंक खाते का बैलेंस चेक।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKFinance.open('aeps-mini')">
+ <div class="card-top"><div class="service-icon">🧾</div><h4>AEPS Mini Statement</h4></div>
+ <p>बैंक खाते के हाल के लेनदेन की जानकारी।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKFinance.open('aeps-help')">
+ <div class="card-top"><div class="service-icon">🆘</div><h4>AEPS Transaction Help</h4></div>
+ <p>Failed Transaction और शिकायत संबंधी सहायता।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+</div>
+
+<!-- DIGIPAY -->
+<div class="section-heading">
+ <h2>📲 CSC DigiPay Services</h2>
+ <p>VLE के लिए DigiPay आधारित डिजिटल बैंकिंग सुविधाएँ</p>
+</div>
+
+<div class="section-banner blue-banner">
+ <div class="banner-icon">📲</div>
+ <div>
+  <h3>CSC DIGIPAY</h3>
+  <p>AEPS • Cash Withdrawal • Balance Enquiry • Mini Statement • उपलब्ध Transfer सेवाएँ</p>
+ </div>
+</div>
+
+<div class="service-grid">
+<button class="service-card" onclick="GKFinance.open('digipay')">
+ <div class="card-top"><div class="service-icon">📲</div><h4>DigiPay Services</h4></div>
+ <p>CSC DigiPay में उपलब्ध बैंकिंग सुविधाओं की पूरी जानकारी।</p>
+ <div class="more"><span>सभी सेवाएँ देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKFinance.open('digipay-wallet')">
+ <div class="card-top"><div class="service-icon">👛</div><h4>DigiPay Wallet</h4></div>
+ <p>VLE Wallet और Transaction Report संबंधी जानकारी।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+</div>
+
+<!-- DIGIPAY LITE -->
+<div class="section-heading">
+ <h2>📱 CSC DigiPay Lite Services</h2>
+ <p>DigiPay Lite के उपलब्ध डिजिटल बैंकिंग मॉड्यूल</p>
+</div>
+
+<div class="section-banner purple-banner">
+ <div class="banner-icon">📱</div>
+ <div>
+  <h3>DIGIPAY LITE</h3>
+  <p>AEPS • Micro ATM • DMT • Wallet • उपलब्ध अन्य मॉड्यूल</p>
+ </div>
+</div>
+
+<div class="service-grid">
+
+<button class="service-card purple-card" onclick="GKFinance.open('lite-aeps')">
+ <div class="card-top"><div class="service-icon">👆</div><h4>Lite AEPS</h4></div>
+ <p>AEPS Cash Withdrawal, Balance और Mini Statement।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card purple-card" onclick="GKFinance.open('lite-matm')">
+ <div class="card-top"><div class="service-icon">💳</div><h4>Micro ATM (mATM)</h4></div>
+ <p>डेबिट कार्ड द्वारा उपलब्ध माइक्रो ATM सेवाएँ।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card purple-card" onclick="GKFinance.open('lite-dmt')">
+ <div class="card-top"><div class="service-icon">💸</div><h4>DMT Money Transfer</h4></div>
+ <p>Domestic Money Transfer की उपलब्ध सुविधा।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card purple-card" onclick="GKFinance.open('lite-wallet')">
+ <div class="card-top"><div class="service-icon">👛</div><h4>Wallet & Cashout</h4></div>
+ <p>Wallet और VLE Cashout मॉड्यूल की जानकारी।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+</div>
+
+<!-- PHOTO GALLERY -->
+<div class="section-heading">
+ <h2>📸 Our Banking Service Gallery</h2>
+ <p>Gramkendra Computers की दुकान एवं बैंकिंग सेवाओं की झलक</p>
+</div>
+
+<div class="media-grid">
+
+<div class="media-card">
+ <h4>🏢 हमारी दुकान</h4>
+ <div class="photo-slot">
+  <img src="images/gk-banking-shop.jpg" alt="Gramkendra Computers Shop" onload="this.parentElement.classList.add('has-image')" onerror="this.style.display='none'">
+  <span>यहाँ अपनी दुकान की फोटो लगाएँ<br><small>images/gk-banking-shop.jpg</small></span>
+ </div>
+</div>
+
+<div class="media-card">
+ <h4>🏦 Banking Counter</h4>
+ <div class="photo-slot">
+  <img src="images/gk-banking-counter.jpg" alt="Banking Counter" onload="this.parentElement.classList.add('has-image')" onerror="this.style.display='none'">
+  <span>यहाँ Banking Counter की फोटो लगाएँ<br><small>images/gk-banking-counter.jpg</small></span>
+ </div>
+</div>
+
+<div class="media-card">
+ <h4>📲 AEPS & DigiPay Service</h4>
+ <div class="photo-slot">
+  <img src="images/gk-digipay-service.jpg" alt="DigiPay Service" onload="this.parentElement.classList.add('has-image')" onerror="this.style.display='none'">
+  <span>यहाँ DigiPay की फोटो लगाएँ<br><small>images/gk-digipay-service.jpg</small></span>
+ </div>
+</div>
+
+</div>
+
+<div class="media-card" style="margin-top:13px">
+ <h4>🎥 Our Banking Service Video</h4>
+ <div class="video-slot">
+  <div class="play">▶️</div>
+  <p>यहाँ अपनी दुकान या Banking Service का YouTube / Facebook वीडियो लिंक जोड़ें।</p>
+  <a class="video-link" href="YOUR_VIDEO_LINK_HERE" target="_blank" rel="noopener" onclick="if(this.getAttribute('href')==='YOUR_VIDEO_LINK_HERE'){alert('HTML में अपना YouTube या Facebook वीडियो लिंक डालें।');return false;}">▶ Watch Our Video</a>
+ </div>
+</div>
+
+<!-- FEATURES -->
+<div class="feature-grid">
+ <div class="feature"><div class="feature-icon">🏦</div><div><strong>Banking Services</strong><small>Axis Bank BC & HDFC Facilitator</small></div></div>
+ <div class="feature"><div class="feature-icon">💳</div><div><strong>Credit Card Services</strong><small>Multiple Banks & Finance Companies</small></div></div>
+ <div class="feature"><div class="feature-icon">💸</div><div><strong>EMI Collection</strong><small>Available Bank & Finance Partners</small></div></div>
+</div>
+
+<!-- SECURITY -->
+<div class="security">
+ <h3>🔐 महत्वपूर्ण ग्राहक सुरक्षा निर्देश</h3>
+ <p>
+ • अपना ATM PIN, UPI PIN, CVV और OTP किसी के साथ साझा न करें।<br>
+ • AEPS लेनदेन ग्राहक की सहमति और स्वयं के बायोमेट्रिक प्रमाणीकरण से ही करें।<br>
+ • प्रत्येक बैंकिंग लेनदेन की रसीद अवश्य प्राप्त करें।<br>
+ • Loan और Credit Card की स्वीकृति संबंधित बैंक / कंपनी के निर्णय पर निर्भर है।<br>
+ • किसी भी संदिग्ध लेनदेन की सूचना तुरंत संबंधित बैंक को दें।
+ </p>
+</div>
+
+<!-- CONTACT -->
+<section class="contact">
+ <h2>GRAMKENDRA COMPUTERS</h2>
+ <p>
+ CSC Banking • Axis Bank BC • HDFC Bank Facilitator<br>
+ All Bank Credit Card • Loan • Group Loan • EMI Collection<br>
+ AEPS • DigiPay • DigiPay Lite<br>
+ Near Hospital Mod, Dakbangla Side<br>
+ Pakribarawan, Nawada, Bihar – 805124
+ </p>
+ <div class="contact-buttons">
+  <a href="tel:7970934403" class="contact-btn call-btn">📞 Call Now</a>
+  <a href="https://wa.me/917970934403?text=Namaste%2C%20mujhe%20Banking%20services%20ki%20jankari%20chahiye." target="_blank" class="contact-btn whatsapp-btn">💬 WhatsApp</a>
+ </div>
+</section>
+
+<div class="footer">
+ © 2026 Gramkendra Computers. All Rights Reserved.<br>
+ Banking • AEPS • Credit Card • Loan • Digital Financial Services
+</div>
+
+</div>
+
+
+<!-- =========================================
+     POPUP WINDOW
+========================================= -->
+<div id="gk-finance-modal" onclick="GKFinance.outside(event)">
+ <div class="modal-box">
+  <div class="modal-head">
+   <h3 id="gkf-title">Service Details</h3>
+   <button class="modal-close" onclick="GKFinance.close()">×</button>
+  </div>
+  <div class="modal-body">
+   <p class="modal-description" id="gkf-description"></p>
+   <div id="gkf-content"></div>
+   <div class="modal-note" id="gkf-note"></div>
+   <button class="modal-back" id="gkf-back" onclick="GKFinance.back()" style="display:none">← वापस जाएँ</button>
+   <a class="modal-whatsapp" id="gkf-whatsapp" href="#" target="_blank" rel="noopener">💬 WhatsApp पर जानकारी प्राप्त करें</a>
+  </div>
+ </div>
+</div>
+
+
+<script>
+(function(){
+
+const PHONE="917970934403";
+const modal=document.getElementById("gk-finance-modal");
+const title=document.getElementById("gkf-title");
+const description=document.getElementById("gkf-description");
+const content=document.getElementById("gkf-content");
+const note=document.getElementById("gkf-note");
+const backBtn=document.getElementById("gkf-back");
+const whatsapp=document.getElementById("gkf-whatsapp");
+
+let current=null;
+let history=[];
+
+const DATA={
+
+/* AXIS ACCOUNT OPENING */
+"axis-account":{
+ title:"Axis Bank – Account Opening",
+ desc:"Axis Bank BC के माध्यम से तीन प्रमुख प्रकार के Account Opening विकल्पों की जानकारी।",
+ actions:[
+  {title:"Savings Account",sub:"Sahaj और अन्य Savings विकल्प",key:"axis-saving"},
+  {title:"Jan Dhan / Basic Account",sub:"Zero Balance योजना के पात्र विकल्प",key:"axis-jan"},
+  {title:"Current Account",sub:"व्यापार एवं दुकानदारों के लिए",key:"axis-current"}
+ ],
+ note:"खाता खोलना बैंक की KYC, पात्रता और सक्रिय BC उत्पादों के अनुसार होगा।"
+},
+"axis-saving":{
+ title:"Axis Bank – Savings Account",
+ desc:"Axis Bank BC में उपलब्ध Savings Account विकल्पों की जानकारी।",
+ items:[
+  "Sahaj Savings Account – ₹1,000 शुरुआती जमा वाला विकल्प",
+  "अन्य उपलब्ध Savings Account विकल्प",
+  "Basic Savings Account की पात्रता के अनुसार जानकारी",
+  "आधार एवं PAN / स्वीकार्य KYC दस्तावेज",
+  "मोबाइल नंबर एवं आवश्यक आवेदन विवरण"
+ ],
+ note:"₹1,000 Sahaj खाते की शुरुआती जमा राशि है, इसे Minimum Balance न समझें। उत्पाद, शुल्क और शर्तें बैंक के वर्तमान नियमों से जाँचें।"
+},
+"axis-jan":{
+ title:"Axis Bank – Jan Dhan / Basic Account",
+ desc:"पात्र ग्राहकों के लिए Zero Balance तथा Basic Banking Account की जानकारी।",
+ items:[
+  "PM Jan Dhan Yojana के पात्र ग्राहकों के लिए खाता",
+  "Zero Balance सुविधा, योजना के नियमों के अनुसार",
+  "आधार और स्वीकार्य KYC दस्तावेज",
+  "RuPay Card एवं अन्य सुविधाएँ पात्रता के अनुसार",
+  "सरकारी DBT भुगतान प्राप्त करने की सुविधा, पात्रता अनुसार"
+ ],
+ note:"Jan Dhan और सामान्य Basic Savings Account अलग उत्पाद हो सकते हैं। अंतिम पात्रता बैंक तय करेगा।"
+},
+"axis-current":{
+ title:"Axis Bank – Current Account",
+ desc:"दुकानदारों, व्यापारियों और व्यवसाय के लिए Current Account आवेदन सहायता।",
+ items:[
+  "व्यवसाय / दुकान संबंधी जानकारी",
+  "PAN Card और KYC दस्तावेज",
+  "व्यवसाय का पता और प्रमाण",
+  "फर्म / व्यवसाय के दस्तावेज जहाँ लागू हों",
+  "बैंक की योजना के अनुसार शुरुआती जमा और बैलेंस"
+ ],
+ note:"शुरुआती जमा, Minimum Balance, सेवा शुल्क और स्वीकृति चुनी गई योजना पर निर्भर करेगी।"
+},
+
+/* AXIS OTHER SERVICES */
+"axis-cash":{
+ title:"Axis Bank – Cash Deposit & Withdrawal",
+ desc:"Axis Bank BC के माध्यम से उपलब्ध नकद जमा एवं नकद निकासी की सुविधा।",
+ items:[
+  "Cash Deposit – जहाँ BC चैनल में सुविधा सक्रिय हो",
+  "Cash Withdrawal – बैंक की निर्धारित सीमा के अनुसार",
+  "ग्राहक की पहचान एवं आवश्यक सत्यापन",
+  "लेनदेन की रसीद प्राप्त करें"
+ ],
+ note:"दैनिक सीमा, शुल्क, लेनदेन और सेवा उपलब्धता बैंक के नियमों के अनुसार होगी।"
+},
+"axis-statement":{
+ title:"Axis Bank – Mini Statement",
+ desc:"बैंक खाते के हाल के लेनदेन की जानकारी।",
+ items:[
+  "उपलब्ध बैंकिंग चैनल से Mini Statement",
+  "बैंक खाते की आवश्यक पहचान",
+  "लेनदेन विवरण की जानकारी",
+  "रसीद जहाँ उपलब्ध हो"
+ ],
+ note:"सुविधा आपके सक्रिय BC मॉड्यूल और बैंक की उपलब्धता पर निर्भर करेगी।"
+},
+"axis-balance":{
+ title:"Axis Bank – Balance Enquiry",
+ desc:"बैंक खाते में उपलब्ध बैलेंस चेक करने की जानकारी।",
+ items:[
+  "बैंक खाते की पहचान",
+  "आवश्यक ग्राहक सत्यापन",
+  "बैंक के अधिकृत सिस्टम से बैलेंस जानकारी"
+ ],
+ note:"बैलेंस जानकारी संबंधित बैंक के अधिकृत सिस्टम से ही प्राप्त होगी।"
+},
+"axis-loan":{
+ title:"Axis Bank – Loan Services",
+ desc:"Axis Bank की उपलब्ध Loan योजनाओं के लिए जानकारी और आवेदन सहायता।",
+ actions:[
+  {title:"Bike / Two Wheeler Loan",sub:"बाइक खरीदने के लिए",key:"loan-bike"},
+  {title:"Car Loan",sub:"कार खरीदने के लिए",key:"loan-car"},
+  {title:"Gold Loan",sub:"सोने के बदले ऋण",key:"loan-gold"},
+  {title:"Home Loan",sub:"घर खरीदने / निर्माण के लिए",key:"loan-home"},
+  {title:"Personal Loan",sub:"व्यक्तिगत आवश्यकताओं के लिए",key:"loan-personal"},
+  {title:"Business Loan",sub:"व्यवसाय संबंधी जरूरतों के लिए",key:"loan-business"}
+ ],
+ note:"सभी लोन उत्पाद BC के माध्यम से सीधे उपलब्ध हों, यह जरूरी नहीं। उपलब्ध उत्पाद और पात्रता संबंधित बैंक से पुष्टि करें।"
+},
+"axis-credit":{
+ title:"Axis Bank Credit Card",
+ desc:"Axis Bank Credit Card आवेदन में सहायता।",
+ items:[
+  "उपलब्ध Credit Card विकल्पों की जानकारी",
+  "आवेदन फॉर्म भरने में सहायता",
+  "पहचान और आय संबंधी दस्तावेज",
+  "आवेदन स्थिति की जानकारी, जहाँ उपलब्ध हो"
+ ],
+ note:"कार्ड जारी करने, क्रेडिट लिमिट, शुल्क और स्वीकृति का निर्णय Axis Bank करेगा।"
+},
+
+/* HDFC ACCOUNTS */
+"hdfc-account":{
+ title:"HDFC Bank – Account Opening",
+ desc:"HDFC Bank Facilitator के माध्यम से अलग-अलग प्रकार के खातों की जानकारी।",
+ actions:[
+  {title:"Farmer / Pragati Account",sub:"₹2,500 वाला प्रमुख Farmer विकल्प",key:"hdfc-farmer"},
+  {title:"Other Savings Accounts",sub:"अन्य उपलब्ध Savings खाते",key:"hdfc-saving"},
+  {title:"Current Account",sub:"व्यापार और व्यवसाय के लिए",key:"hdfc-current"},
+  {title:"Salary Account",sub:"वेतन पाने वाले कर्मचारियों के लिए",key:"hdfc-salary"}
+ ],
+ note:"खाता प्रकार, योजना, शुरुआती जमा और न्यूनतम बैलेंस की शर्तें बैंक की वर्तमान पेशकश के अनुसार होंगी।"
+},
+"hdfc-farmer":{
+ title:"HDFC Bank – Farmer Account ₹2,500",
+ desc:"आपके सेंटर पर अधिक खोले जाने वाले HDFC Farmer Account विकल्प की जानकारी।",
+ items:[
+  "₹2,500 वाला Farmer Account विकल्प",
+  "किसानों के लिए उपलब्ध योजना",
+  "आधार, PAN या स्वीकार्य KYC दस्तावेज",
+  "कृषि / किसान संबंधी पात्रता प्रमाण जहाँ आवश्यक हो",
+  "बैंक के नियमों के अनुसार खाता सुविधाएँ"
+ ],
+ note:"यह आपके सेंटर पर प्रमुखता से उपलब्ध कराया जाने वाला ₹2,500 वाला Farmer Account विकल्प है। यह राशि शुरुआती जमा है या न्यूनतम बैलेंस, इसकी सटीक शर्त बैंक के चालू उत्पाद विवरण से पुष्टि करके ही ग्राहक को बताएं।"
+},
+"hdfc-saving":{
+ title:"HDFC Bank – Savings Account",
+ desc:"HDFC Bank में उपलब्ध अलग-अलग Savings Account योजनाओं के लिए आवेदन सहायता।",
+ items:[
+  "विभिन्न Savings Account विकल्प",
+  "ग्राहक की जरूरत के अनुसार खाता योजना",
+  "आधार और PAN / स्वीकार्य KYC दस्तावेज",
+  "डेबिट कार्ड और डिजिटल बैंकिंग सुविधाएँ, योजना अनुसार",
+  "बैंक द्वारा निर्धारित जमा एवं बैलेंस शर्तें"
+ ],
+ note:"हर Savings Account की न्यूनतम बैलेंस, शुल्क और पात्रता अलग हो सकती है।"
+},
+"hdfc-current":{
+ title:"HDFC Bank – Current Account",
+ desc:"व्यापारियों और व्यवसायों के लिए Current Account आवेदन सुविधा।",
+ items:[
+  "व्यवसाय / दुकान की जानकारी",
+  "PAN एवं KYC दस्तावेज",
+  "व्यवसाय का पता और प्रमाण",
+  "फर्म / व्यवसाय के दस्तावेज जहाँ लागू हों",
+  "योजना के अनुसार शुरुआती जमा और बैलेंस"
+ ],
+ note:"Current Account की योजना, शुल्क एवं शर्तें HDFC Bank के वर्तमान नियमों से तय होंगी।"
+},
+"hdfc-salary":{
+ title:"HDFC Bank – Salary Account",
+ desc:"नौकरीपेशा ग्राहकों के लिए Salary Account की जानकारी।",
+ items:[
+  "कर्मचारी की पहचान और KYC",
+  "नौकरी / कंपनी का विवरण",
+  "Salary Slip या Employment Proof जहाँ आवश्यक हो",
+  "कंपनी / संस्थान की पात्रता और बैंक की शर्तें"
+ ],
+ note:"Salary Account की उपलब्धता कंपनी और बैंक के समझौते तथा पात्रता पर निर्भर हो सकती है।"
+},
+
+/* HDFC LOAN & CARD */
+"hdfc-loan":{
+ title:"HDFC Bank – Loan Services",
+ desc:"HDFC Bank की अलग-अलग Loan योजनाओं के लिए जानकारी एवं आवेदन सहायता।",
+ actions:[
+  {title:"Gold Loan",sub:"सोने के बदले ऋण",key:"loan-gold"},
+  {title:"Home Loan",sub:"घर खरीदने / बनाने के लिए",key:"loan-home"},
+  {title:"Bike Loan",sub:"दो पहिया वाहन ऋण",key:"loan-bike"},
+  {title:"Car Loan",sub:"कार खरीदने के लिए",key:"loan-car"},
+  {title:"Personal Loan",sub:"व्यक्तिगत आवश्यकताओं के लिए",key:"loan-personal"},
+  {title:"Business / Agri Loan",sub:"व्यवसाय एवं कृषि जरूरतों के लिए",key:"loan-business"}
+ ],
+ note:"लोन योजनाएँ बैंक की वर्तमान उपलब्धता और ग्राहक की पात्रता पर निर्भर करती हैं।"
+},
+"hdfc-credit":{
+ title:"HDFC Bank Credit Card",
+ desc:"HDFC Bank Credit Card आवेदन के लिए सहायता।",
+ items:[
+  "उपलब्ध Credit Card विकल्प",
+  "आवेदन फॉर्म भरने में सहायता",
+  "आय और पहचान संबंधी दस्तावेज",
+  "आवेदन की स्थिति संबंधी जानकारी"
+ ],
+ note:"कार्ड जारी करने का निर्णय HDFC Bank करेगा।"
+},
+
+/* LOAN DETAIL PAGES */
+"loan-bike":{
+ title:"Bike / Two Wheeler Loan",
+ desc:"बाइक खरीदने के लिए उपलब्ध ऋण योजनाओं की आवेदन सहायता।",
+ items:[
+  "आधार और PAN",
+  "पता एवं पहचान प्रमाण",
+  "आय / बैंक स्टेटमेंट जहाँ आवश्यक हो",
+  "वाहन की जानकारी और Quotation",
+  "Down Payment और EMI की जानकारी"
+ ],
+ note:"Loan की उपलब्धता, ब्याज दर और EMI बैंक / फाइनेंस कंपनी तय करेगी।"
+},
+"loan-car":{
+ title:"Car Loan",
+ desc:"नई या पुरानी कार के लिए उपलब्ध Loan की आवेदन सहायता।",
+ items:[
+  "आधार और PAN",
+  "आय प्रमाण और बैंक स्टेटमेंट",
+  "पते का प्रमाण",
+  "वाहन का विवरण / Quotation",
+  "बैंक द्वारा मांगे गए अन्य दस्तावेज"
+ ],
+ note:"अंतिम Loan Amount और स्वीकृति संबंधित वित्तीय संस्था तय करेगी।"
+},
+"loan-gold":{
+ title:"Gold Loan",
+ desc:"सोने के आभूषण के बदले उपलब्ध Gold Loan योजनाओं की जानकारी।",
+ items:[
+  "ग्राहक का KYC",
+  "सोने के आभूषण का मूल्यांकन",
+  "पहचान एवं पता प्रमाण",
+  "बैंक / वित्तीय संस्था द्वारा निर्धारित आवेदन प्रक्रिया"
+ ],
+ note:"सोने की शुद्धता, मूल्यांकन, Loan राशि और ब्याज दर संस्था के नियमों के अनुसार होंगे।"
+},
+"loan-home":{
+ title:"Home Loan",
+ desc:"घर खरीदने, बनाने या अन्य पात्र Housing Loan जरूरतों के लिए आवेदन सहायता।",
+ items:[
+  "आधार एवं PAN",
+  "आय प्रमाण और बैंक स्टेटमेंट",
+  "प्रॉपर्टी दस्तावेज",
+  "नौकरी / व्यवसाय का प्रमाण",
+  "बैंक द्वारा मांगे गए अन्य दस्तावेज"
+ ],
+ note:"प्रॉपर्टी जाँच, पात्रता, ब्याज दर और स्वीकृति बैंक तय करेगा।"
+},
+"loan-personal":{
+ title:"Personal Loan",
+ desc:"व्यक्तिगत जरूरतों के लिए Personal Loan आवेदन सहायता।",
+ items:[
+  "आधार एवं PAN",
+  "आय का प्रमाण",
+  "बैंक स्टेटमेंट",
+  "पता और मोबाइल नंबर",
+  "बैंक / संस्था द्वारा निर्धारित अन्य दस्तावेज"
+ ],
+ note:"क्रेडिट स्कोर, आय और बैंक की पात्रता शर्तें लागू होंगी।"
+},
+"loan-business":{
+ title:"Business / Agriculture Loan",
+ desc:"व्यवसाय एवं कृषि संबंधी जरूरतों के लिए उपलब्ध ऋण योजनाओं की जानकारी।",
+ items:[
+  "आधार एवं PAN",
+  "व्यवसाय / कृषि संबंधी जानकारी",
+  "बैंक स्टेटमेंट और आय प्रमाण",
+  "व्यवसाय के दस्तावेज जहाँ आवश्यक हों",
+  "बैंक द्वारा निर्धारित आवेदन दस्तावेज"
+ ],
+ note:"लोन की स्वीकृति, राशि एवं शर्तें संबंधित बैंक तय करेगा।"
+},
+
+/* ALL BANK CREDIT CARD */
+"all-credit":{
+ title:"All Bank Credit Card Services",
+ desc:"Gramkendra Computers पर विभिन्न बैंकों और वित्तीय संस्थाओं के उपलब्ध Credit Card के लिए आवेदन सहायता।",
+ actions:[
+  {title:"Bajaj Credit Card",sub:"उपलब्ध Bajaj कार्ड विकल्प",key:"credit-bajaj"},
+  {title:"HDFC Credit Card",sub:"HDFC Bank कार्ड विकल्प",key:"credit-hdfc"},
+  {title:"Axis Bank Credit Card",sub:"Axis कार्ड विकल्प",key:"credit-axis"},
+  {title:"ICICI Credit Card",sub:"ICICI कार्ड विकल्प",key:"credit-icici"},
+  {title:"SBI Credit Card",sub:"SBI कार्ड विकल्प",key:"credit-sbi"},
+  {title:"PNC Credit Card",sub:"आपके बताए PNC विकल्प की जानकारी",key:"credit-pnc"},
+  {title:"LIC Credit Card",sub:"उपलब्ध LIC संबंधित कार्ड विकल्प",key:"credit-lic"},
+  {title:"Patanjali Credit Card",sub:"उपलब्ध Patanjali कार्ड विकल्प",key:"credit-patanjali"}
+ ],
+ note:"इन नामों के अंतर्गत उपलब्ध कार्ड, साझेदारी और आवेदन चैनल समय के साथ बदल सकते हैं। वास्तविक जारीकर्ता और उत्पाद की शर्तें आवेदन से पहले जाँचें।"
+},
+"credit-bajaj":{
+ title:"Bajaj Card / Credit Services",
+ desc:"Bajaj के उपलब्ध Card और Finance विकल्पों के लिए आवेदन सहायता।",
+ items:["उपलब्ध उत्पाद और पात्रता की जानकारी","KYC एवं आवश्यक आवेदन दस्तावेज","आय और क्रेडिट पात्रता की जाँच"],
+ note:"Bajaj के अलग-अलग उत्पादों की शर्तें अलग होती हैं।"
+},
+"credit-hdfc":{
+ title:"HDFC Bank Credit Card",
+ desc:"HDFC Bank के उपलब्ध Credit Card विकल्पों में आवेदन सहायता।",
+ items:["उपलब्ध कार्ड की जानकारी","आधार, PAN और आय प्रमाण","बैंक के अनुसार आवश्यक दस्तावेज"],
+ note:"कार्ड जारी करने का अंतिम निर्णय HDFC Bank का होगा।"
+},
+"credit-axis":{
+ title:"Axis Bank Credit Card",
+ desc:"Axis Bank के उपलब्ध Credit Card विकल्पों में आवेदन सहायता।",
+ items:["उपलब्ध कार्ड की जानकारी","आधार और PAN","आय एवं बैंक स्टेटमेंट जहाँ आवश्यक हो"],
+ note:"कार्ड स्वीकृति Axis Bank के नियमों पर निर्भर है।"
+},
+"credit-icici":{
+ title:"ICICI Credit Card",
+ desc:"ICICI Bank के उपलब्ध Credit Card विकल्पों में आवेदन सहायता।",
+ items:["उपलब्ध कार्ड विकल्प","KYC दस्तावेज","आय एवं बैंक संबंधी जानकारी"],
+ note:"आवेदन और स्वीकृति ICICI Bank के नियमों के अनुसार होगी।"
+},
+"credit-sbi":{
+ title:"SBI Credit Card",
+ desc:"SBI Card के उपलब्ध Credit Card विकल्पों में आवेदन सहायता।",
+ items:["उपलब्ध कार्ड विकल्प","पहचान एवं पता प्रमाण","आय संबंधी दस्तावेज जहाँ आवश्यक हों"],
+ note:"कार्ड जारी करने का निर्णय SBI Card करेगा।"
+},
+"credit-pnc":{
+ title:"PNC Credit Card",
+ desc:"आपके बताए PNC विकल्प के लिए उपलब्ध कार्ड और आवेदन की जानकारी।",
+ items:["उपलब्ध उत्पाद की जानकारी","आवश्यक KYC और आवेदन दस्तावेज","जारीकर्ता की पात्रता शर्तें"],
+ note:"आवेदन से पहले संबंधित कार्ड का वास्तविक जारीकर्ता और उपलब्धता सत्यापित करें।"
+},
+"credit-lic":{
+ title:"LIC Related Credit Card",
+ desc:"उपलब्ध LIC संबंधित Card विकल्पों की जानकारी और आवेदन सहायता।",
+ items:["उत्पाद / कार्ड की उपलब्धता की जाँच","आवश्यक KYC दस्तावेज","जारीकर्ता के आवेदन नियम"],
+ note:"LIC और Credit Card जारीकर्ता की भूमिका अलग हो सकती है। वास्तविक कार्ड जारीकर्ता की शर्तें लागू होंगी।"
+},
+"credit-patanjali":{
+ title:"Patanjali Card",
+ desc:"आपके बताए Patanjali Card विकल्प की उपलब्धता एवं आवेदन संबंधी सहायता।",
+ items:["उपलब्ध कार्ड उत्पाद की जानकारी","आवश्यक पहचान दस्तावेज","उत्पाद जारीकर्ता की शर्तें"],
+ note:"कार्ड की वास्तविक प्रकृति, जारीकर्ता एवं उपलब्धता की पुष्टि आवेदन से पहले करें।"
+},
+"credit-docs":{
+ title:"Credit Card – Required Documents",
+ desc:"Credit Card आवेदन के लिए सामान्यतः मांगे जा सकने वाले दस्तावेज।",
+ items:[
+  "आधार कार्ड या अन्य स्वीकार्य पहचान प्रमाण",
+  "PAN Card",
+  "पता प्रमाण",
+  "आय प्रमाण / Salary Slip / ITR जहाँ आवश्यक हो",
+  "बैंक स्टेटमेंट जहाँ मांगा जाए",
+  "मोबाइल नंबर और ईमेल"
+ ],
+ note:"दस्तावेजों की अंतिम सूची संबंधित बैंक या कार्ड जारीकर्ता के अनुसार अलग हो सकती है।"
+},
+
+/* CSC LOAN BAZAAR GROUP LOAN */
+"group-loan":{
+ title:"CSC Loan Bazaar – Group Loan",
+ desc:"CSC Loan Bazaar के माध्यम से उपलब्ध Group Loan की जानकारी एवं आवेदन सहायता।",
+ items:[
+  "समूह / Group से संबंधित जानकारी",
+  "सदस्यों का KYC",
+  "आवश्यक समूह एवं व्यक्तिगत दस्तावेज",
+  "आय / गतिविधि संबंधी जानकारी जहाँ लागू हो",
+  "आवेदन की स्थिति की जानकारी जहाँ उपलब्ध हो"
+ ],
+ note:"लोन राशि, ब्याज, समूह की शर्तें और स्वीकृति संबंधित वित्तीय संस्था तथा CSC Loan Bazaar के उपलब्ध पार्टनर पर निर्भर होगी।"
+},
+"group-docs":{
+ title:"Group Loan – Documents",
+ desc:"Group Loan आवेदन में मांगे जा सकने वाले सामान्य दस्तावेज।",
+ items:[
+  "समूह सदस्यों का आधार / स्वीकार्य पहचान",
+  "PAN जहाँ आवश्यक हो",
+  "पते का प्रमाण",
+  "समूह की जानकारी और विवरण",
+  "मोबाइल नंबर और बैंक खाता जानकारी",
+  "आय एवं अन्य दस्तावेज, योजना के अनुसार"
+ ],
+ note:"अंतिम दस्तावेज सूची लोन पार्टनर और योजना से पुष्टि करें।"
+},
+
+/* EMI COLLECTION */
+"emi-main":{
+ title:"EMI Collection Services",
+ desc:"Gramkendra Computers पर विभिन्न बैंक और Finance कंपनियों की उपलब्ध EMI जमा करने की सुविधा।",
+ actions:[
+  {title:"Bajaj Finance",sub:"EMI जमा सहायता",key:"emi-bajaj"},
+  {title:"Mahindra Finance",sub:"EMI जमा सहायता",key:"emi-mahindra"},
+  {title:"Parimal Finance",sub:"EMI जमा सहायता",key:"emi-parimal"},
+  {title:"Other Finance Companies",sub:"अन्य उपलब्ध EMI भुगतान",key:"emi-other"}
+ ],
+ note:"EMI Collection केवल उपलब्ध एवं अधिकृत भुगतान चैनल के माध्यम से किया जाएगा।"
+},
+"emi-bajaj":{
+ title:"Bajaj Finance EMI Collection",
+ desc:"Bajaj Finance की उपलब्ध EMI जमा करने की सुविधा।",
+ items:["Loan / Customer Account की जानकारी","Registered Mobile Number जहाँ आवश्यक हो","देय EMI राशि","भुगतान की पुष्टि और रसीद"],
+ note:"भुगतान केवल अधिकृत सिस्टम पर करें और रसीद ग्राहक को दें।"
+},
+"emi-mahindra":{
+ title:"Mahindra Finance EMI Collection",
+ desc:"Mahindra Finance की उपलब्ध EMI Collection सुविधा।",
+ items:["Loan Account / Customer ID","Registered Mobile Number जहाँ आवश्यक हो","देय EMI राशि","भुगतान की रसीद"],
+ note:"सुविधा आपके सक्रिय भुगतान पार्टनर और Mahindra Finance के उपलब्ध चैनल पर निर्भर करेगी।"
+},
+"emi-parimal":{
+ title:"Parimal Finance EMI Collection",
+ desc:"Parimal Finance की उपलब्ध EMI जमा करने की सुविधा।",
+ items:["Customer / Loan Account विवरण","Registered Mobile Number जहाँ आवश्यक हो","देय EMI राशि","भुगतान का प्रमाण"],
+ note:"भुगतान की उपलब्धता और शुल्क संस्था की शर्तों पर निर्भर होंगे।"
+},
+"emi-other":{
+ title:"Other Bank / Finance EMI",
+ desc:"अन्य उपलब्ध बैंक और Finance कंपनियों की EMI भुगतान सहायता।",
+ items:["कंपनी / बैंक का नाम","Loan Account / Customer ID","देय राशि और आवश्यक विवरण","लेनदेन की रसीद"],
+ note:"हर बैंक या Finance कंपनी की EMI भुगतान सुविधा उपलब्ध होना जरूरी नहीं। भुगतान से पहले पुष्टि करें।"
+},
+
+/* AEPS */
+"aeps-withdraw":{
+ title:"AEPS – Cash Withdrawal",
+ desc:"Aadhaar Enabled Payment System के माध्यम से बैंक खाते से नकद निकासी।",
+ items:["बैंक खाते से लिंक आधार नंबर","AEPS समर्थित बैंक खाता","ग्राहक का स्वयं का बायोमेट्रिक प्रमाणीकरण","सफल लेनदेन की रसीद"],
+ note:"ग्राहक की सहमति और स्वयं का बायोमेट्रिक अनिवार्य है।"
+},
+"aeps-balance":{
+ title:"AEPS – Balance Enquiry",
+ desc:"आधार के माध्यम से बैंक खाते का बैलेंस चेक करने की सुविधा।",
+ items:["बैंक से जुड़ा आधार नंबर","बैंक का चयन","ग्राहक का बायोमेट्रिक प्रमाणीकरण","बैंक से प्राप्त बैलेंस जानकारी"],
+ note:"संबंधित बैंक एवं AEPS नेटवर्क उपलब्ध होना जरूरी है।"
+},
+"aeps-mini":{
+ title:"AEPS – Mini Statement",
+ desc:"AEPS के माध्यम से हाल के बैंक लेनदेन की जानकारी।",
+ items:["बैंक से जुड़ा आधार नंबर","बैंक का चयन","ग्राहक का बायोमेट्रिक प्रमाणीकरण","उपलब्ध Mini Statement"],
+ note:"Mini Statement की सुविधा बैंक एवं सक्रिय AEPS मॉड्यूल पर निर्भर करेगी।"
+},
+"aeps-help":{
+ title:"AEPS Transaction Help",
+ desc:"असफल AEPS लेनदेन एवं संबंधित शिकायत में सहायता।",
+ items:["लेनदेन की तारीख","Transaction ID / RRN","बैंक का नाम","उपलब्ध रसीद"],
+ note:"शिकायत संबंधित बैंक और अधिकृत सेवा प्रदाता के माध्यम से की जाएगी।"
+},
+
+/* DIGIPAY */
+"digipay":{
+ title:"CSC DigiPay Services",
+ desc:"CSC DigiPay के माध्यम से उपलब्ध AEPS एवं डिजिटल बैंकिंग सुविधाओं की जानकारी।",
+ items:[
+  "AEPS Cash Withdrawal",
+  "AEPS Balance Enquiry",
+  "Mini Statement",
+  "उपलब्ध Money Transfer मॉड्यूल",
+  "VLE Wallet एवं Transaction Record जहाँ उपलब्ध हो"
+ ],
+ note:"DigiPay में सक्रिय विकल्प VLE अकाउंट, बैंक और वर्तमान ऐप वर्जन के अनुसार अलग हो सकते हैं।"
+},
+"digipay-wallet":{
+ title:"DigiPay Wallet & Transaction Record",
+ desc:"DigiPay में उपलब्ध VLE Wallet और लेनदेन संबंधी जानकारी।",
+ items:["Wallet Balance जहाँ उपलब्ध हो","Transaction History / Passbook","VLE Wallet संबंधी जानकारी","Payout सुविधा जहाँ सक्रिय हो"],
+ note:"Wallet और Payout की सुविधा आपके सक्रिय DigiPay मॉड्यूल पर निर्भर करेगी।"
+},
+
+/* DIGIPAY LITE */
+"lite-aeps":{
+ title:"DigiPay Lite – AEPS",
+ desc:"DigiPay Lite के सक्रिय AEPS मॉड्यूल में उपलब्ध आधार आधारित बैंकिंग सेवाएँ।",
+ items:["Cash Withdrawal","Balance Enquiry","Mini Statement","बैंक चयन और बायोमेट्रिक प्रमाणीकरण"],
+ note:"सक्रिय ऐप मॉड्यूल में उपलब्ध विकल्प ही उपयोग किए जा सकते हैं।"
+},
+"lite-matm":{
+ title:"DigiPay Lite – Micro ATM",
+ desc:"Micro ATM डिवाइस से Debit Card आधारित उपलब्ध बैंकिंग सेवाएँ।",
+ items:["Debit Card आधारित Cash Withdrawal","Balance Enquiry जहाँ उपलब्ध हो","Mini Statement जहाँ उपलब्ध हो","Card आधारित प्रमाणीकरण और रसीद"],
+ note:"डिवाइस, बैंक और सक्रिय नेटवर्क के अनुसार सेवाएँ अलग हो सकती हैं। ग्राहक PIN स्वयं दर्ज करे।"
+},
+"lite-dmt":{
+ title:"DigiPay Lite – DMT",
+ desc:"Domestic Money Transfer की उपलब्ध सुविधा।",
+ items:["Beneficiary Name","Bank Account Number","IFSC Code","आवश्यक ग्राहक सत्यापन","Transaction Receipt / Reference"],
+ note:"DMT की सुविधा, लेनदेन सीमा और शुल्क अधिकृत सेवा प्रदाता के नियमों के अनुसार होंगे।"
+},
+"lite-wallet":{
+ title:"DigiPay Lite – Wallet & Cashout",
+ desc:"DigiPay Lite में उपलब्ध Wallet और VLE Cashout मॉड्यूल की जानकारी।",
+ items:["Wallet Balance जहाँ उपलब्ध हो","Wallet Funding जहाँ सक्रिय हो","Cashout सुविधा जहाँ उपलब्ध हो","Transaction Report एवं KYC"],
+ note:"सभी विकल्प आपके रजिस्ट्रेशन और DigiPay Lite के सक्रिय वर्जन पर निर्भर करते हैं।"
+}
+
+};
+
+/* COMMON LOAN OPTIONS */
+const loanKeys=["loan-bike","loan-car","loan-gold","loan-home","loan-personal","loan-business"];
+
+/* POPUP RENDERER */
+function render(key,addHistory=true){
+ const item=DATA[key];
+ if(!item)return;
+
+ if(addHistory && current)history.push(current);
+ current=key;
+
+ title.innerText=item.title;
+ description.innerText=item.desc||"";
+ content.innerHTML="";
+
+ if(item.items && item.items.length){
+  const heading=document.createElement("h4");
+  heading.innerText="📋 सेवा की जानकारी / आवश्यक दस्तावेज";
+  content.appendChild(heading);
+
+  const ul=document.createElement("ul");
+  ul.className="modal-list";
+
+  item.items.forEach(function(value){
+   const li=document.createElement("li");
+   li.innerText=value;
+   ul.appendChild(li);
+  });
+  content.appendChild(ul);
+ }
+
+ if(item.actions && item.actions.length){
+  const heading=document.createElement("h4");
+  heading.innerText="🔍 उपलब्ध विकल्प – किसी पर क्लिक करें";
+  content.appendChild(heading);
+
+  const grid=document.createElement("div");
+  grid.className="modal-actions";
+
+  item.actions.forEach(function(action){
+   const btn=document.createElement("button");
+   btn.type="button";
+   btn.className="modal-action";
+
+   const main=document.createElement("span");
+   main.innerText=action.title;
+
+   const small=document.createElement("small");
+   small.innerText=action.sub||"अधिक जानकारी";
+
+   btn.appendChild(main);
+   btn.appendChild(small);
+   btn.addEventListener("click",function(){
+    render(action.key,true);
+   });
+   grid.appendChild(btn);
+  });
+  content.appendChild(grid);
+ }
+
+ note.innerText=item.note||"";
+ note.style.display=item.note?"block":"none";
+
+ backBtn.style.display=history.length?"inline-block":"none";
+
+ const message="Namaste, mujhe "+item.title+" ke baare mein jankari chahiye.";
+ whatsapp.href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(message);
+
+ modal.style.display="flex";
+ document.body.style.overflow="hidden";
+}
+
+function goBack(){
+ if(!history.length)return;
+ const previous=history.pop();
+ render(previous,false);
+}
+
+function close(){
+ modal.style.display="none";
+ document.body.style.overflow="";
+ current=null;
+ history=[];
+}
+
+window.GKFinance={
+ open:function(key){render(key,true)},
+ back:goBack,
+ close:close,
+ outside:function(event){
+  if(event.target===modal)close();
+ }
+};
+
+document.addEventListener("keydown",function(event){
+ if(event.key==="Escape" && modal.style.display==="flex")close();
+});
+
+})();
+</script>

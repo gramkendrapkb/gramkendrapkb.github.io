@@ -1,0 +1,1119 @@
+
+<style>
+/* ==========================================
+   GRAMKENDRA COMPUTERS - CSC INSURANCE
+   HEADER AND MENU NOT INCLUDED
+========================================== */
+#gk-insurance{
+ max-width:1200px;margin:15px auto;padding:0 12px;
+ font-family:Arial,sans-serif;color:#19334f;
+}
+#gk-insurance *{box-sizing:border-box}
+#gk-insurance button{font-family:inherit}
+
+/* HERO */
+#gk-insurance .hero{
+ background:linear-gradient(115deg,#102c4e,#1769a8);
+ color:white;padding:28px 18px;text-align:center;
+ border-radius:15px;position:relative;overflow:hidden;
+ box-shadow:0 5px 18px #173c6020;
+}
+#gk-insurance .hero h1{font-size:26px;margin-bottom:9px}
+#gk-insurance .hero p{font-size:13px;line-height:1.8;color:#e5f0ff}
+#gk-insurance .hero-tag{
+ display:inline-block;margin-top:12px;padding:8px 17px;
+ border:1px solid #ffffff55;border-radius:30px;
+ background:#ffffff15;font-size:12px;
+}
+
+/* NOTICE */
+#gk-insurance .notice{
+ background:white;border-left:5px solid #e9a02e;
+ padding:13px 15px;margin:14px 0;border-radius:8px;
+ font-size:13px;line-height:1.8;
+ box-shadow:0 3px 12px #00000008;
+}
+
+/* SECTION */
+#gk-insurance .section-heading{
+ text-align:center;margin:29px 0 15px;
+}
+#gk-insurance .section-heading h2{
+ font-size:22px;color:#14395e;margin-bottom:7px;
+}
+#gk-insurance .section-heading p{
+ font-size:13px;color:#73849a;line-height:1.7;
+}
+
+/* BANNER */
+#gk-insurance .section-banner{
+ display:flex;align-items:center;gap:15px;
+ padding:17px;border-radius:12px;
+ color:white;margin-bottom:14px;
+ box-shadow:0 4px 13px #00000012;
+}
+#gk-insurance .blue{background:linear-gradient(110deg,#123d69,#2782b7)}
+#gk-insurance .green{background:linear-gradient(110deg,#106747,#20a576)}
+#gk-insurance .orange{background:linear-gradient(110deg,#a85a15,#e99a36)}
+#gk-insurance .purple{background:linear-gradient(110deg,#493778,#8060bd)}
+#gk-insurance .red{background:linear-gradient(110deg,#a12e32,#d65b5b)}
+#gk-insurance .banner-icon{
+ width:59px;height:59px;min-width:59px;
+ display:flex;align-items:center;justify-content:center;
+ background:#ffffff20;border-radius:13px;font-size:31px;
+}
+#gk-insurance .section-banner h3{font-size:19px;margin-bottom:6px}
+#gk-insurance .section-banner p{
+ font-size:12px;line-height:1.7;color:#ffffffdf;
+}
+
+/* CARDS */
+#gk-insurance .service-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:13px;
+}
+#gk-insurance .service-card{
+ width:100%;background:white;
+ border:1px solid #e1eaf2;border-radius:12px;
+ padding:15px;min-height:149px;cursor:pointer;
+ transition:.25s;box-shadow:0 3px 12px #173c5e09;
+ text-align:left;
+}
+#gk-insurance .service-card:hover{
+ transform:translateY(-4px);
+ box-shadow:0 8px 20px #173c5e19;
+ border-color:#92c5e9;
+}
+#gk-insurance .card-top{
+ display:flex;align-items:center;gap:11px;margin-bottom:10px;
+}
+#gk-insurance .service-icon{
+ height:42px;width:42px;min-width:42px;
+ display:flex;align-items:center;justify-content:center;
+ border-radius:10px;background:#eaf3ff;font-size:22px;
+}
+#gk-insurance .green-card .service-icon{background:#e3f7ec}
+#gk-insurance .orange-card .service-icon{background:#fff1df}
+#gk-insurance .purple-card .service-icon{background:#f0eaff}
+#gk-insurance .red-card .service-icon{background:#fff0f0}
+#gk-insurance .service-card h4{
+ font-size:14px;color:#163a5e;line-height:1.45;
+}
+#gk-insurance .service-card p{
+ color:#718298;font-size:12px;line-height:1.7;
+}
+#gk-insurance .more{
+ display:flex;justify-content:space-between;
+ margin-top:10px;font-size:12px;font-weight:bold;
+ color:#1769aa;
+}
+#gk-insurance .green-card .more{color:#15804e}
+#gk-insurance .orange-card .more{color:#a66516}
+#gk-insurance .purple-card .more{color:#6650a2}
+#gk-insurance .red-card .more{color:#ad4242}
+
+/* COMPANY LOGOS */
+#gk-insurance .logo-grid{
+ display:grid;grid-template-columns:repeat(4,1fr);gap:12px;
+}
+#gk-insurance .logo-card{
+ display:flex;flex-direction:column;align-items:center;
+ justify-content:center;text-align:center;
+ background:white;border:1px solid #e5ebf2;
+ border-radius:11px;padding:12px 8px;
+ min-height:112px;text-decoration:none;
+ transition:.2s;
+}
+#gk-insurance .logo-card:hover{
+ border-color:#8abce0;
+ transform:translateY(-3px);
+ box-shadow:0 5px 15px #0000000d;
+}
+#gk-insurance .logo-card img{
+ width:100%;height:59px;object-fit:contain;
+ display:block;margin-bottom:8px;
+}
+#gk-insurance .logo-card strong{
+ font-size:12px;color:#244966;line-height:1.5;
+}
+#gk-insurance .logo-card small{
+ font-size:10px;color:#8493a4;margin-top:3px;
+}
+#gk-insurance .brand-fallback{
+ height:59px;display:flex;align-items:center;
+ justify-content:center;font-size:19px;
+ font-weight:bold;color:#234b72;
+ text-align:center;
+}
+
+/* COMPANY NAME CHIPS */
+#gk-insurance .company-list{
+ display:flex;flex-wrap:wrap;justify-content:center;
+ gap:9px;margin-top:15px;
+}
+#gk-insurance .company-chip{
+ padding:9px 13px;background:white;
+ border:1px solid #dfe8f1;border-radius:7px;
+ font-size:12px;color:#365873;font-weight:bold;
+}
+
+/* MEDIA */
+#gk-insurance .media-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:13px;
+}
+#gk-insurance .media-card{
+ background:white;border:1px solid #e1eaf2;
+ padding:10px;border-radius:11px;
+ box-shadow:0 3px 12px #173c5e09;
+}
+#gk-insurance .media-card h4{
+ font-size:13px;margin:5px 0 10px;color:#173d60;
+}
+#gk-insurance .photo-slot{
+ height:170px;border:2px dashed #a8bfd5;
+ background:#f3f8fd;border-radius:8px;
+ position:relative;overflow:hidden;
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;color:#58738e;
+}
+#gk-insurance .photo-slot img{
+ width:100%;height:100%;object-fit:cover;
+ position:absolute;inset:0;
+}
+#gk-insurance .photo-slot span{
+ padding:12px;font-size:12px;line-height:1.8;
+}
+#gk-insurance .photo-slot small{
+ font-size:10px;color:#8ba0b4;
+}
+#gk-insurance .video-slot{
+ min-height:170px;border:2px dashed #a8bfd5;
+ border-radius:8px;display:flex;flex-direction:column;
+ justify-content:center;align-items:center;text-align:center;
+ padding:12px;background:#f3f8fd;
+}
+#gk-insurance .video-slot .play{
+ font-size:38px;margin-bottom:8px;
+}
+#gk-insurance .video-slot p{
+ font-size:12px;color:#647b91;line-height:1.7;
+}
+#gk-insurance .video-link{
+ display:inline-block;background:#1769aa;color:white;
+ padding:9px 15px;border-radius:7px;
+ text-decoration:none;font-size:12px;margin-top:10px;
+}
+
+/* PORTAL LINKS */
+#gk-insurance .portal-box{
+ background:white;padding:17px;border:1px solid #e1eaf2;
+ border-radius:12px;margin-top:19px;
+}
+#gk-insurance .portal-box h3{
+ text-align:center;font-size:17px;color:#173c60;
+ margin-bottom:13px;
+}
+#gk-insurance .portal-links{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:10px;
+}
+#gk-insurance .portal-link{
+ display:block;text-decoration:none;text-align:center;
+ background:#eef5fc;border:1px solid #dce8f3;
+ color:#174c79;padding:12px 8px;
+ border-radius:8px;font-size:12px;font-weight:bold;
+ line-height:1.5;
+}
+#gk-insurance .portal-link:hover{background:#dfedfa}
+
+/* HIGHLIGHTS */
+#gk-insurance .feature-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:12px;margin-top:18px;
+}
+#gk-insurance .feature{
+ background:white;border:1px solid #e3eaf1;
+ border-radius:10px;padding:14px;
+ display:flex;gap:10px;align-items:center;
+}
+#gk-insurance .feature-icon{font-size:26px}
+#gk-insurance .feature strong{
+ display:block;font-size:13px;margin-bottom:4px;
+}
+#gk-insurance .feature small{font-size:11px;color:#77889b}
+
+/* SECURITY */
+#gk-insurance .security{
+ background:#fff8e9;border:1px solid #f1dfba;
+ padding:15px;border-radius:10px;margin-top:19px;
+}
+#gk-insurance .security h3{
+ font-size:15px;color:#805315;margin-bottom:9px;
+}
+#gk-insurance .security p{
+ font-size:12px;line-height:1.9;color:#705c3c;
+}
+
+/* CONTACT */
+#gk-insurance .contact{
+ background:linear-gradient(110deg,#102e50,#205f94);
+ border-radius:13px;padding:22px 15px;
+ margin-top:21px;text-align:center;color:white;
+}
+#gk-insurance .contact h2{font-size:21px;margin-bottom:9px}
+#gk-insurance .contact p{
+ font-size:13px;line-height:1.9;color:#e4efff;
+}
+#gk-insurance .contact-buttons{
+ display:flex;justify-content:center;flex-wrap:wrap;
+ gap:10px;margin-top:14px;
+}
+#gk-insurance .contact-btn{
+ padding:11px 20px;border-radius:7px;
+ text-decoration:none;font-size:13px;font-weight:bold;
+}
+#gk-insurance .call-btn{background:white;color:#174c7d}
+#gk-insurance .whatsapp-btn{background:#19a95e;color:white}
+#gk-insurance .footer{
+ text-align:center;padding:17px 5px;
+ font-size:12px;color:#718297;line-height:1.8;
+}
+
+/* POPUP */
+#gk-insurance-modal{
+ display:none;position:fixed;inset:0;
+ z-index:999999;background:#07182bdc;
+ justify-content:center;align-items:center;padding:13px;
+}
+#gk-insurance-modal .modal-box{
+ width:100%;max-width:510px;max-height:86vh;
+ overflow-y:auto;background:white;border-radius:13px;
+ box-shadow:0 15px 50px #00000050;
+ animation:gkInsuranceShow .2s ease;
+}
+@keyframes gkInsuranceShow{
+ from{transform:translateY(15px);opacity:0}
+ to{transform:translateY(0);opacity:1}
+}
+#gk-insurance-modal .modal-head{
+ position:sticky;top:0;z-index:2;
+ background:linear-gradient(110deg,#14395e,#2474ad);
+ color:white;padding:14px 15px;
+ display:flex;align-items:center;justify-content:space-between;
+}
+#gk-insurance-modal .modal-head h3{
+ font-size:16px;line-height:1.4;
+}
+#gk-insurance-modal .modal-close{
+ width:30px;height:30px;border:0;
+ border-radius:50%;background:#ffffff25;
+ color:white;font-size:21px;cursor:pointer;
+ flex-shrink:0;
+}
+#gk-insurance-modal .modal-body{padding:16px}
+#gk-insurance-modal .modal-description{
+ font-size:13px;color:#62778c;line-height:1.8;
+}
+#gk-insurance-modal .modal-body h4{
+ color:#173d60;font-size:14px;margin:15px 0 9px;
+}
+#gk-insurance-modal .modal-list{
+ padding-left:20px;color:#586e83;
+ font-size:12px;line-height:2;
+}
+#gk-insurance-modal .modal-actions{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:9px;margin-top:12px;
+}
+#gk-insurance-modal .modal-action{
+ background:#f3f8fc;border:1px solid #dce8f3;
+ color:#17466e;text-align:left;padding:11px;
+ border-radius:8px;cursor:pointer;
+ line-height:1.5;font-size:12px;font-weight:bold;
+}
+#gk-insurance-modal .modal-action:hover{
+ background:#e5f2ff;border-color:#8bbde4;
+}
+#gk-insurance-modal .modal-action small{
+ display:block;font-size:11px;color:#71849a;
+ font-weight:normal;margin-top:3px;
+}
+#gk-insurance-modal .modal-note{
+ background:#fff7e8;border-left:4px solid #efa12d;
+ padding:11px;border-radius:5px;margin-top:14px;
+ font-size:12px;line-height:1.8;color:#78551c;
+}
+#gk-insurance-modal .modal-back{
+ background:#eaf3ff;color:#174d7c;border:0;
+ padding:8px 12px;border-radius:6px;
+ font-size:12px;cursor:pointer;margin-top:13px;
+}
+#gk-insurance-modal .modal-link{
+ display:block;text-align:center;background:#1769aa;
+ color:white;padding:11px;border-radius:7px;
+ text-decoration:none;margin-top:13px;
+ font-size:12px;font-weight:bold;
+}
+#gk-insurance-modal .modal-whatsapp{
+ display:block;text-align:center;background:#168451;
+ color:white;padding:11px;border-radius:7px;
+ text-decoration:none;margin-top:10px;
+ font-size:13px;font-weight:bold;
+}
+
+/* MOBILE */
+@media(max-width:750px){
+ #gk-insurance .service-grid{grid-template-columns:repeat(2,1fr)}
+ #gk-insurance .media-grid{grid-template-columns:repeat(2,1fr)}
+ #gk-insurance .feature-grid{grid-template-columns:1fr}
+ #gk-insurance .logo-grid{grid-template-columns:repeat(3,1fr)}
+ #gk-insurance .portal-links{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+ #gk-insurance{padding:0 8px}
+ #gk-insurance .hero{padding:22px 11px}
+ #gk-insurance .hero h1{font-size:21px}
+ #gk-insurance .section-heading h2{font-size:19px}
+ #gk-insurance .section-banner{padding:12px;gap:10px}
+ #gk-insurance .banner-icon{
+  width:48px;height:48px;min-width:48px;font-size:25px;
+ }
+ #gk-insurance .section-banner h3{font-size:16px}
+ #gk-insurance .section-banner p{font-size:11px}
+ #gk-insurance .service-grid{gap:9px}
+ #gk-insurance .service-card{padding:11px 9px;min-height:151px}
+ #gk-insurance .card-top{gap:7px}
+ #gk-insurance .service-icon{
+  width:35px;height:35px;min-width:35px;font-size:19px;
+ }
+ #gk-insurance .service-card h4{font-size:12px}
+ #gk-insurance .service-card p{font-size:11px}
+ #gk-insurance .more{font-size:11px}
+ #gk-insurance .media-grid{grid-template-columns:1fr}
+ #gk-insurance .logo-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+ #gk-insurance .logo-card{min-height:100px}
+ #gk-insurance .logo-card img{height:50px}
+ #gk-insurance .portal-links{grid-template-columns:1fr 1fr}
+ #gk-insurance-modal .modal-box{max-width:420px}
+}
+
+/* EXTRA SMALL */
+@media(max-width:350px){
+ #gk-insurance .service-grid{grid-template-columns:1fr}
+ #gk-insurance-modal .modal-actions{grid-template-columns:1fr}
+}
+</style>
+
+<!-- ===================================
+     INSURANCE PAGE MATTER START
+=================================== -->
+<div id="gk-insurance">
+
+<!-- HERO -->
+<section class="hero">
+ <h1>CSC INSURANCE SERVICES</h1>
+ <p>Life Insurance • General Insurance • Health Insurance</p>
+ <p>Motor • Fire • Crop • Cattle • Property • Personal Accident</p>
+ <div class="hero-tag">GRAMKENDRA COMPUTERS • PAKRIBARAWAN, NAWADA, BIHAR</div>
+</section>
+
+<div class="notice">
+ <strong>📢 महत्वपूर्ण सूचना:</strong>
+ Gramkendra Computers पर CSC के माध्यम से उपलब्ध बीमा सेवाओं की जानकारी, आवेदन सहायता एवं पॉलिसी रिन्यूअल की सुविधा उपलब्ध है। वास्तविक उत्पाद, कंपनी और आवेदन की उपलब्धता आपके अधिकृत CSC Insurance Login और पात्रता के अनुसार होगी।
+</div>
+
+<!-- LIFE -->
+<div class="section-heading">
+ <h2>❤️ Life Insurance Services</h2>
+ <p>जीवन बीमा, परिवार सुरक्षा एवं पॉलिसी प्रीमियम रिन्यूअल</p>
+</div>
+
+<div class="section-banner blue">
+ <div class="banner-icon">❤️</div>
+ <div>
+  <h3>LIFE INSURANCE</h3>
+  <p>परिवार के भविष्य की सुरक्षा के लिए उपलब्ध Life Insurance योजनाओं की जानकारी।</p>
+ </div>
+</div>
+
+<div class="service-grid">
+
+<button class="service-card" onclick="GKInsurance.open('life')">
+ <div class="card-top"><div class="service-icon">❤️</div><h4>Life Insurance</h4></div>
+ <p>विभिन्न बीमा कंपनियों की जीवन बीमा योजनाएँ।</p>
+ <div class="more"><span>कंपनी और योजना देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKInsurance.open('life-micro')">
+ <div class="card-top"><div class="service-icon">🛡️</div><h4>Micro Life Insurance</h4></div>
+ <p>पात्र ग्राहकों के लिए उपलब्ध सूक्ष्म जीवन बीमा योजनाएँ।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKInsurance.open('life-govt')">
+ <div class="card-top"><div class="service-icon">🏛️</div><h4>Government Life Schemes</h4></div>
+ <p>बीमा कंपनियों के माध्यम से उपलब्ध सरकारी जीवन बीमा योजनाएँ।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKInsurance.open('life-renewal')">
+ <div class="card-top"><div class="service-icon">🔄</div><h4>Life Policy Renewal</h4></div>
+ <p>मौजूदा Life Insurance का प्रीमियम जमा करने में सहायता।</p>
+ <div class="more"><span>रिन्यूअल जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card" onclick="GKInsurance.open('life-claim')">
+ <div class="card-top"><div class="service-icon">📋</div><h4>Life Policy Service</h4></div>
+ <p>Nominee, Address Change, Revival और Claim संबंधी मार्गदर्शन।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+</div>
+
+<!-- GENERAL -->
+<div class="section-heading">
+ <h2>🛡️ General Insurance Services</h2>
+ <p>वाहन, स्वास्थ्य, दुर्घटना, संपत्ति एवं अन्य बीमा सेवाएँ</p>
+</div>
+
+<div class="section-banner green">
+ <div class="banner-icon">🛡️</div>
+ <div>
+  <h3>GENERAL INSURANCE</h3>
+  <p>आपके वाहन, घर, स्वास्थ्य, व्यवसाय एवं अन्य संपत्तियों की सुरक्षा के लिए बीमा योजनाएँ।</p>
+ </div>
+</div>
+
+<div class="service-grid">
+
+<button class="service-card green-card" onclick="GKInsurance.open('motor')">
+ <div class="card-top"><div class="service-icon">🚗</div><h4>Motor Insurance</h4></div>
+ <p>Bike, Car और Commercial Vehicle Insurance।</p>
+ <div class="more"><span>वाहन बीमा देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKInsurance.open('health')">
+ <div class="card-top"><div class="service-icon">🏥</div><h4>Health Insurance</h4></div>
+ <p>व्यक्तिगत एवं परिवार के स्वास्थ्य बीमा की जानकारी।</p>
+ <div class="more"><span>स्वास्थ्य बीमा देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKInsurance.open('accident')">
+ <div class="card-top"><div class="service-icon">🦺</div><h4>Personal Accident Insurance</h4></div>
+ <p>दुर्घटना से होने वाली पात्र क्षति के लिए बीमा सहायता।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKInsurance.open('fire')">
+ <div class="card-top"><div class="service-icon">🔥</div><h4>Fire & Allied Perils</h4></div>
+ <p>आग एवं पॉलिसी में शामिल अन्य जोखिमों से संपत्ति की सुरक्षा।</p>
+ <div class="more"><span>Fire Insurance देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKInsurance.open('property')">
+ <div class="card-top"><div class="service-icon">🏠</div><h4>Property / Home Insurance</h4></div>
+ <p>घर, दुकान एवं पात्र संपत्ति का बीमा।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKInsurance.open('farmer-package')">
+ <div class="card-top"><div class="service-icon">🌾</div><h4>Farmer Package Policy</h4></div>
+ <p>किसानों के लिए उपलब्ध पैकेज बीमा विकल्प।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKInsurance.open('pump')">
+ <div class="card-top"><div class="service-icon">🚜</div><h4>Agriculture Pump Set Insurance</h4></div>
+ <p>कृषि पंपसेट के लिए उपलब्ध बीमा सुविधा।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card green-card" onclick="GKInsurance.open('general-renewal')">
+ <div class="card-top"><div class="service-icon">🔄</div><h4>General Policy Renewal</h4></div>
+ <p>Motor, Health एवं अन्य पॉलिसी का रिन्यूअल।</p>
+ <div class="more"><span>रिन्यूअल जानकारी</span><span>›</span></div>
+</button>
+
+</div>
+
+<!-- AGRICULTURE / CROP -->
+<div class="section-heading">
+ <h2>🌾 Agriculture & Crop Insurance</h2>
+ <p>किसानों के लिए फसल बीमा एवं कृषि संबंधी बीमा सेवाएँ</p>
+</div>
+
+<div class="section-banner orange">
+ <div class="banner-icon">🌾</div>
+ <div>
+  <h3>FARMER INSURANCE SERVICES</h3>
+  <p>प्रधानमंत्री फसल बीमा योजना और अन्य उपलब्ध कृषि बीमा सेवाएँ।</p>
+ </div>
+</div>
+
+<div class="service-grid">
+
+<button class="service-card orange-card" onclick="GKInsurance.open('pmfby')">
+ <div class="card-top"><div class="service-icon">🌾</div><h4>PM Fasal Bima Yojana</h4></div>
+ <p>प्रधानमंत्री फसल बीमा योजना के अंतर्गत फसल बीमा आवेदन सहायता।</p>
+ <div class="more"><span>फसल बीमा देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card orange-card" onclick="GKInsurance.open('crop')">
+ <div class="card-top"><div class="service-icon">🚜</div><h4>Other Crop Insurance</h4></div>
+ <p>उपलब्ध अन्य कृषि एवं फसल बीमा योजनाओं की जानकारी।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+<button class="service-card orange-card" onclick="GKInsurance.open('livestock')">
+ <div class="card-top"><div class="service-icon">🐄</div><h4>Cattle / Animal Insurance</h4></div>
+ <p>गाय, भैंस एवं पात्र पशुधन के लिए बीमा सुविधा।</p>
+ <div class="more"><span>पशु बीमा देखें</span><span>›</span></div>
+</button>
+
+<button class="service-card orange-card" onclick="GKInsurance.open('farmer-protection')">
+ <div class="card-top"><div class="service-icon">👨‍🌾</div><h4>Farmer Protection</h4></div>
+ <p>किसान और कृषि से जुड़ी उपलब्ध बीमा योजनाओं की जानकारी।</p>
+ <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
+</button>
+
+</div>
+
+<!-- COMPANY PARTNERS -->
+<div class="section-heading">
+ <h2>🏢 Insurance Companies</h2>
+ <p>CSC VLE Welcome Kit में उल्लिखित प्रमुख बीमा कंपनियों के उदाहरण</p>
+</div>
+
+<div class="section-banner blue">
+ <div class="banner-icon">🏢</div>
+ <div>
+  <h3>OUR INSURANCE COMPANY DIRECTORY</h3>
+  <p>Life एवं General Insurance से संबंधित कंपनियों की वेबसाइट और पहचान।</p>
+ </div>
+</div>
+
+<div class="logo-grid">
+
+<a class="logo-card" href="https://www.bajajgeneralinsurance.com/" target="_blank" rel="noopener">
+ <img src="https://www.indiantelevision.com/sites/default/files/images/tv-images/2019/08/14/bajaj.jpg" alt="Bajaj Allianz General Insurance" onerror="this.style.display='none'">
+ <strong>Bajaj General</strong><small>Formerly Bajaj Allianz</small>
+</a>
+
+<a class="logo-card" href="https://www.sbigeneral.in/" target="_blank" rel="noopener">
+ <img src="https://etimg.etb2bimg.com/thumb/msid-85833151%2Cwidth-1200%2Cheight-900%2Cresizemode-4/.jpg" alt="SBI General Insurance" onerror="this.style.display='none'">
+ <strong>SBI General</strong><small>General Insurance</small>
+</a>
+
+<a class="logo-card" href="https://www.icicilombard.com/" target="_blank" rel="noopener">
+ <img src="https://olawebcdn.com/supply/partner_portal/icici-lombard.png" alt="ICICI Lombard" onerror="this.style.display='none'">
+ <strong>ICICI Lombard</strong><small>General Insurance</small>
+</a>
+
+<a class="logo-card" href="https://www.cholainsurance.com/" target="_blank" rel="noopener">
+ <img src="https://bsmedia.business-standard.com/_media/bs/img/article/2024-07/28/full/1722177539-2459.jpeg" alt="Chola MS" onerror="this.style.display='none'">
+ <strong>Chola MS</strong><small>General Insurance</small>
+</a>
+
+<a class="logo-card" href="https://www.godigit.com/" target="_blank" rel="noopener">
+ <img src="https://images.yourstory.com/cs/images/companies/digit-1588146029360.png?ar=1%3A1&fill=solid&fill-color=fff&fm=auto&format=auto&mode=fill&q=85&w=1920" alt="Go Digit" onerror="this.style.display='none'">
+ <strong>Go Digit</strong><small>General Insurance</small>
+</a>
+
+<a class="logo-card" href="https://www.hdfcergo.com/" target="_blank" rel="noopener">
+ <div class="brand-fallback">HDFC ERGO</div>
+ <strong>HDFC ERGO</strong><small>General Insurance</small>
+</a>
+
+<a class="logo-card" href="https://www.indiafirstlife.com/" target="_blank" rel="noopener">
+ <img src="https://images.livemint.com/img/2021/11/23/1600x900/IndiaFirst_Life_Insurance_1637653879930_1637653880490.png" alt="IndiaFirst Life" onerror="this.style.display='none'">
+ <strong>IndiaFirst Life</strong><small>Life Insurance</small>
+</a>
+
+<a class="logo-card" href="https://licindia.in/" target="_blank" rel="noopener">
+ <img src="https://cdn.zeebiz.com/sites/default/files/2023/01/06/220110-673971654040734818381245619n.jpg?im=Resize%3D%281200%2C900%29" alt="LIC India" onerror="this.style.display='none'">
+ <strong>LIC India</strong><small>Life Insurance</small>
+</a>
+
+<a class="logo-card" href="https://www.sbilife.co.in/" target="_blank" rel="noopener">
+ <div class="brand-fallback">SBI LIFE</div>
+ <strong>SBI Life</strong><small>Life Insurance</small>
+</a>
+
+<a class="logo-card" href="https://www.newindia.co.in/" target="_blank" rel="noopener">
+ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/New_India_Assurance.svg/3840px-New_India_Assurance.svg.png" alt="New India Assurance" onerror="this.style.display='none'">
+ <strong>New India Assurance</strong><small>General Insurance</small>
+</a>
+
+<a class="logo-card" href="https://www.starhealth.in/" target="_blank" rel="noopener">
+ <img src="https://media.newindianexpress.com/newindianexpress%2F2024-06%2F123c98ad-0ba3-4a72-b861-df89efc31337%2FANI_20240629044323.jpg?ar=40%3A21&auto=format%2Ccompress&enlarge=true&mode=crop&ogImage=true&overlay=false&overlay_position=bottom&overlay_width=100&w=1200" alt="Star Health" onerror="this.style.display='none'">
+ <strong>Star Health</strong><small>Health Insurance</small>
+</a>
+
+</div>
+
+<div class="company-list">
+ <span class="company-chip">IFFCO TOKIO</span>
+ <span class="company-chip">Tata AIG</span>
+ <span class="company-chip">Universal Sompo</span>
+ <span class="company-chip">United India</span>
+ <span class="company-chip">Reliance General</span>
+ <span class="company-chip">Shriram Life</span>
+ <span class="company-chip">Tata AIA Life</span>
+ <span class="company-chip">ICICI Prudential Life</span>
+ <span class="company-chip">Max Life</span>
+ <span class="company-chip">Agriculture Insurance Company (AIC)</span>
+</div>
+
+<div class="notice" style="margin-top:14px">
+ <strong>ℹ️ कंपनी संबंधी जानकारी:</strong>
+ ऊपर दिए गए नाम CSC VLE Welcome Kit में उल्लिखित कंपनियों के उदाहरण हैं। ये सभी कंपनियाँ या उनके सभी उत्पाद आपके वर्तमान CSC Login में सक्रिय हों, इसकी गारंटी नहीं है। किसी कंपनी के लोगो का प्रदर्शन भी उसके साथ साझेदारी का प्रमाण नहीं है।
+</div>
+
+<!-- SHOP GALLERY -->
+<div class="section-heading">
+ <h2>📸 Our Insurance Service Gallery</h2>
+ <p>Gramkendra Computers पर उपलब्ध बीमा सेवाओं की झलक</p>
+</div>
+
+<div class="media-grid">
+
+<div class="media-card">
+ <h4>🏢 हमारी दुकान</h4>
+ <div class="photo-slot">
+  <img src="images/gk-insurance-shop.jpg" alt="Gramkendra Computers Insurance Center">
+  <span>यहाँ अपनी दुकान की फोटो लगाएँ<br><small>images/gk-insurance-shop.jpg</small></span>
+ </div>
+</div>
+
+<div class="media-card">
+ <h4>🛡️ Insurance Service Counter</h4>
+ <div class="photo-slot">
+  <img src="images/gk-insurance-counter.jpg" alt="Insurance Service Counter">
+  <span>यहाँ Insurance Counter की फोटो लगाएँ<br><small>images/gk-insurance-counter.jpg</small></span>
+ </div>
+</div>
+
+<div class="media-card">
+ <h4>🌾 Crop / Animal Insurance</h4>
+ <div class="photo-slot">
+  <img src="images/gk-farmer-insurance.jpg" alt="Farmer Insurance">
+  <span>यहाँ किसान / पशु बीमा की फोटो लगाएँ<br><small>images/gk-farmer-insurance.jpg</small></span>
+ </div>
+</div>
+
+</div>
+
+<div class="media-card" style="margin-top:13px">
+ <h4>🎥 Our Insurance Service Video</h4>
+ <div class="video-slot">
+  <div class="play">▶️</div>
+  <p>यहाँ अपना CSC Insurance, Crop Insurance या दुकान का YouTube / Facebook वीडियो लिंक जोड़ें।</p>
+  <a class="video-link" href="YOUR_INSURANCE_VIDEO_LINK" target="_blank" rel="noopener"
+  onclick="if(this.getAttribute('href')==='YOUR_INSURANCE_VIDEO_LINK'){alert('HTML में अपना YouTube या Facebook वीडियो लिंक डालें।');return false;}">
+   ▶ Watch Insurance Video
+  </a>
+ </div>
+</div>
+
+<!-- IMPORTANT PORTAL LINKS -->
+<div class="portal-box">
+ <h3>🌐 Official Insurance Portals</h3>
+ <div class="portal-links">
+  <a class="portal-link" href="https://digitalseva.csc.gov.in/" target="_blank" rel="noopener">🔵 CSC Digital Seva<br>VLE Portal</a>
+  <a class="portal-link" href="https://jaankari.csccloud.in/insurance-main.html" target="_blank" rel="noopener">🛡️ CSC Insurance<br>Information</a>
+  <a class="portal-link" href="https://pmfby.gov.in/" target="_blank" rel="noopener">🌾 PM Fasal Bima<br>Official Portal</a>
+  <a class="portal-link" href="https://pmfby.gov.in/farmerLandingPage" target="_blank" rel="noopener">👨‍🌾 PMFBY Farmer<br>Corner</a>
+  <a class="portal-link" href="https://www.aicofindia.com/" target="_blank" rel="noopener">🐄 Agriculture<br>Insurance Company</a>
+  <a class="portal-link" href="https://irdai.gov.in/" target="_blank" rel="noopener">⚖️ IRDAI<br>Official Website</a>
+ </div>
+</div>
+
+<!-- HIGHLIGHTS -->
+<div class="feature-grid">
+ <div class="feature">
+  <div class="feature-icon">❤️</div>
+  <div><strong>Life Insurance</strong><small>Life Policy & Renewal</small></div>
+ </div>
+ <div class="feature">
+  <div class="feature-icon">🚗</div>
+  <div><strong>General Insurance</strong><small>Motor, Health & Property</small></div>
+ </div>
+ <div class="feature">
+  <div class="feature-icon">🌾</div>
+  <div><strong>Agriculture Insurance</strong><small>Crop, Cattle & Farmer</small></div>
+ </div>
+</div>
+
+<!-- CUSTOMER SAFETY -->
+<div class="security">
+ <h3>🔐 महत्वपूर्ण बीमा संबंधी जानकारी</h3>
+ <p>
+ • पॉलिसी खरीदने से पहले Premium, Sum Insured, Waiting Period और Exclusions अवश्य पढ़ें।<br>
+ • बीमा प्रीमियम का भुगतान केवल अधिकृत CSC / Insurer चैनल से करें।<br>
+ • ग्राहक को Policy Document और Payment Receipt अवश्य दें।<br>
+ • बीमा दावा (Claim) का भुगतान बीमा कंपनी की जाँच और पॉलिसी की शर्तों के अनुसार होगा।<br>
+ • ग्राहक को बीमा के सभी नियम एवं शर्तें स्पष्ट रूप से बताएँ।<br>
+ • बीमा सेवा केवल संबंधित RAP / VLE-INS प्रमाणन और सक्रिय उत्पाद के अंतर्गत प्रदान करें।
+ </p>
+</div>
+
+<!-- CONTACT -->
+<section class="contact">
+ <h2>GRAMKENDRA COMPUTERS</h2>
+ <p>
+ CSC LIFE & GENERAL INSURANCE SERVICES<br>
+ Motor • Health • Fire • Crop • Cattle Insurance<br>
+ Life Insurance • Policy Renewal • Farmer Insurance<br>
+ Near Hospital Mod, Dakbangla Side<br>
+ Pakribarawan, Nawada, Bihar – 805124
+ </p>
+ <div class="contact-buttons">
+  <a href="tel:7970934403" class="contact-btn call-btn">📞 Call Now</a>
+  <a href="https://wa.me/917970934403?text=Namaste%2C%20mujhe%20CSC%20Insurance%20service%20ki%20jankari%20chahiye."
+   target="_blank" rel="noopener" class="contact-btn whatsapp-btn">💬 WhatsApp</a>
+ </div>
+</section>
+
+<div class="footer">
+ © 2026 Gramkendra Computers. All Rights Reserved.<br>
+ CSC Insurance • Life Insurance • General Insurance • Crop & Cattle Insurance
+</div>
+
+</div>
+<!-- INSURANCE PAGE MATTER END -->
+
+
+<!-- DETAIL POPUP -->
+<div id="gk-insurance-modal" onclick="GKInsurance.outside(event)">
+ <div class="modal-box">
+  <div class="modal-head">
+   <h3 id="gki-title">Insurance Details</h3>
+   <button class="modal-close" onclick="GKInsurance.close()">×</button>
+  </div>
+  <div class="modal-body">
+   <p class="modal-description" id="gki-description"></p>
+   <div id="gki-content"></div>
+   <div class="modal-note" id="gki-note"></div>
+   <a class="modal-link" id="gki-link" href="#" target="_blank" rel="noopener" style="display:none">Official Portal खोलें ↗</a>
+   <button class="modal-back" id="gki-back" onclick="GKInsurance.back()" style="display:none">← वापस जाएँ</button>
+   <a class="modal-whatsapp" id="gki-whatsapp" href="#" target="_blank" rel="noopener">💬 WhatsApp पर जानकारी प्राप्त करें</a>
+  </div>
+ </div>
+</div>
+
+<script>
+(function(){
+
+const PHONE="917970934403";
+const modal=document.getElementById("gk-insurance-modal");
+const title=document.getElementById("gki-title");
+const description=document.getElementById("gki-description");
+const content=document.getElementById("gki-content");
+const note=document.getElementById("gki-note");
+const backButton=document.getElementById("gki-back");
+const linkButton=document.getElementById("gki-link");
+const whatsapp=document.getElementById("gki-whatsapp");
+
+let current=null;
+let history=[];
+
+const DATA={
+
+/* LIFE INSURANCE */
+life:{
+ title:"Life Insurance Services",
+ desc:"CSC के माध्यम से उपलब्ध जीवन बीमा कंपनियों की जानकारी और आवेदन सहायता।",
+ actions:[
+  {title:"LIC India",sub:"Life Insurance Corporation",key:"life-lic"},
+  {title:"IndiaFirst Life",sub:"Life Insurance",key:"life-indiafirst"},
+  {title:"SBI Life",sub:"Life Insurance",key:"life-sbi"},
+  {title:"Shriram Life",sub:"Life Insurance",key:"life-shriram"},
+  {title:"Tata AIA Life",sub:"Life Insurance",key:"life-tataaia"}
+ ],
+ note:"कंपनी एवं पॉलिसी की उपलब्धता CSC Insurance Login तथा RAP / VLE-INS प्रमाणन के अनुसार होगी।"
+},
+"life-lic":{
+ title:"LIC – Life Insurance",
+ desc:"Life Insurance Corporation of India की उपलब्ध जीवन बीमा सेवाओं के लिए CSC आवेदन सहायता।",
+ items:["पात्रता के अनुसार Life Insurance योजनाएँ","Micro Insurance योजनाएँ जहाँ उपलब्ध हों","सरकारी जीवन बीमा योजनाएँ जहाँ लागू हों","प्रीमियम जमा एवं Renewal सुविधा जहाँ सक्रिय हो","Nominee और अन्य Policy Service संबंधी सहायता"],
+ note:"सटीक पॉलिसी और उसकी उपलब्धता CSC में सक्रिय LIC उत्पाद पर निर्भर करेगी।",
+ url:"https://licindia.in/"
+},
+"life-indiafirst":{
+ title:"IndiaFirst Life Insurance",
+ desc:"IndiaFirst Life Insurance की उपलब्ध जीवन बीमा योजनाएँ एवं आवेदन सहायता।",
+ items:["Life Insurance योजनाएँ","Micro Insurance जहाँ उपलब्ध हो","Policy Renewal जहाँ सक्रिय हो","पात्रता एवं KYC दस्तावेज"],
+ note:"उत्पाद और आवेदन संबंधित बीमा कंपनी के नियमों पर निर्भर होंगे।",
+ url:"https://www.indiafirstlife.com/"
+},
+"life-sbi":{
+ title:"SBI Life Insurance",
+ desc:"SBI Life की उपलब्ध जीवन बीमा योजनाओं के लिए जानकारी और आवेदन सहायता।",
+ items:["Life Insurance योजनाएँ","सरकारी योजनाएँ जहाँ उपलब्ध हों","Renewal एवं Premium Payment जहाँ सक्रिय हों","KYC और योजना के अनुसार आवश्यक दस्तावेज"],
+ note:"सभी SBI Life उत्पाद CSC चैनल में उपलब्ध हों, यह जरूरी नहीं।",
+ url:"https://www.sbilife.co.in/"
+},
+"life-shriram":{
+ title:"Shriram Life Insurance",
+ desc:"Shriram Life की उपलब्ध योजनाओं एवं पॉलिसी सेवाओं की जानकारी।",
+ items:["Life Insurance विकल्प","Micro Insurance जहाँ उपलब्ध हो","Premium Renewal जहाँ सक्रिय हो","आवश्यक KYC एवं आवेदन जानकारी"],
+ note:"अंतिम उत्पाद CSC पोर्टल पर सक्रिय उपलब्धता के अनुसार होगा।",
+ url:"https://www.shriramlife.com/"
+},
+"life-tataaia":{
+ title:"Tata AIA Life Insurance",
+ desc:"Tata AIA Life के उपलब्ध जीवन बीमा विकल्प और आवेदन सहायता।",
+ items:["Life Insurance योजनाएँ","उपलब्ध पात्र योजनाओं की जानकारी","Policy Renewal जहाँ सक्रिय हो","KYC एवं आवश्यक दस्तावेज"],
+ note:"उत्पाद CSC चैनल में सक्षम होने और पात्रता पर निर्भर करेंगे।",
+ url:"https://www.tataaia.com/"
+},
+"life-micro":{
+ title:"Micro Life Insurance",
+ desc:"पात्र ग्राहकों के लिए सूक्ष्म जीवन बीमा उत्पादों की जानकारी।",
+ items:["छोटे बीमा कवर वाली पात्र योजनाएँ","योजना के अनुसार प्रीमियम","आधार / KYC दस्तावेज","Nominee विवरण"],
+ note:"कवर, Premium, उम्र एवं शर्तें संबंधित Micro Insurance उत्पाद पर निर्भर होंगी।"
+},
+"life-govt":{
+ title:"Government Life Insurance Schemes",
+ desc:"CSC चैनल में उपलब्ध जीवन बीमा कंपनियों द्वारा संचालित सरकारी योजनाओं की जानकारी।",
+ items:["पात्र सरकारी बीमा योजनाएँ","आयु और पात्रता के अनुसार आवेदन","आधार एवं बैंक विवरण जहाँ आवश्यक हों","योजना की वैधता और Premium"],
+ note:"योजना की सक्रियता, नामांकन अवधि और पात्रता की पुष्टि वर्तमान सरकारी दिशा-निर्देशों से करें।"
+},
+"life-renewal":{
+ title:"Life Insurance Premium Renewal",
+ desc:"उपलब्ध बीमा कंपनियों की मौजूदा Life Policies का प्रीमियम जमा करने में सहायता।",
+ items:["LIC Life Policy Renewal","IndiaFirst Life Renewal","Shriram Life Renewal","Tata AIA Life Renewal","SBI Life Renewal","अन्य सक्षम कंपनियों का Renewal जहाँ उपलब्ध हो"],
+ note:"Renewal केवल संबंधित कंपनी के सक्रिय अधिकृत भुगतान चैनल से होगा। Policy Number और Due Date की जाँच जरूरी है।"
+},
+"life-claim":{
+ title:"Life Policy Servicing & Claim Help",
+ desc:"मौजूदा Life Insurance पॉलिसी की सर्विस और दावा संबंधी प्रारंभिक सहायता।",
+ items:["Nominee / Nomination संबंधी जानकारी","Address और विवरण परिवर्तन की प्रक्रिया","Policy Revival की जानकारी","Death / Maturity Claim दस्तावेजों में मार्गदर्शन","संबंधित कंपनी तक शिकायत पहुँचाने में सहायता"],
+ note:"Claim का निर्णय और भुगतान संबंधित Insurance Company करेगी।"
+},
+
+/* GENERAL INSURANCE */
+"motor":{
+ title:"Motor Insurance Services",
+ desc:"पात्र CSC Insurance चैनल के माध्यम से वाहन बीमा संबंधी आवेदन सहायता।",
+ actions:[
+  {title:"Two Wheeler Insurance",sub:"Bike / Scooter Insurance",key:"motor-bike"},
+  {title:"Private Car Insurance",sub:"Car Insurance",key:"motor-car"},
+  {title:"Commercial Vehicle Insurance",sub:"Commercial / Transport Vehicle",key:"motor-commercial"}
+ ],
+ note:"Third Party और Comprehensive विकल्प, बीमा कंपनी और सक्रिय उत्पाद के अनुसार उपलब्ध होंगे।"
+},
+"motor-bike":{
+ title:"Two Wheeler Insurance",
+ desc:"बाइक और स्कूटर के लिए उपलब्ध मोटर बीमा।",
+ items:["वाहन Registration Number","RC विवरण","चेसिस / इंजन जानकारी जहाँ आवश्यक हो","मौजूदा पॉलिसी यदि Renewal है","Third Party / Comprehensive विकल्प"],
+ note:"Premium और Cover वाहन, NCB, उपयोग और Insurer के अनुसार होगा।"
+},
+"motor-car":{
+ title:"Private Car Insurance",
+ desc:"निजी कार के लिए Third Party एवं Comprehensive Motor Insurance की जानकारी।",
+ items:["Vehicle Registration Number","RC और वाहन विवरण","मौजूदा Policy यदि Renewal हो","वाहन निरीक्षण जहाँ आवश्यक हो","उपलब्ध Insurance Cover का चयन"],
+ note:"पॉलिसी खरीदने से पहले IDV, Deductible, Add-ons और Exclusions पढ़ें।"
+},
+"motor-commercial":{
+ title:"Commercial Vehicle Insurance",
+ desc:"व्यावसायिक एवं परिवहन वाहनों के बीमा की जानकारी।",
+ items:["Vehicle Registration","Fitness / Permit जहाँ लागू हो","वाहन एवं मालिक का विवरण","मौजूदा पॉलिसी जहाँ Renewal हो"],
+ note:"वाहन श्रेणी और Insurer की उपलब्धता के अनुसार उत्पाद अलग हो सकते हैं।"
+},
+health:{
+ title:"Health Insurance Services",
+ desc:"स्वास्थ्य संबंधी खर्चों के लिए उपलब्ध बीमा पॉलिसियों की जानकारी।",
+ items:["Individual Health Insurance","Family Floater Plans","उपलब्ध Health Micro Insurance","पात्रता के अनुसार अन्य स्वास्थ्य उत्पाद","Policy Renewal जहाँ सक्षम हो"],
+ note:"Waiting Period, Pre-existing Disease, Room Rent Limit, Co-pay एवं Exclusions अवश्य जाँचें।"
+},
+accident:{
+ title:"Personal Accident Insurance",
+ desc:"दुर्घटना से मृत्यु या पॉलिसी में शामिल पात्र शारीरिक क्षति के लिए बीमा विकल्प।",
+ items:["Personal Accident Policy","Micro Personal Accident योजनाएँ","उम्र और पात्रता के अनुसार आवेदन","KYC और Nominee Details"],
+ note:"दावे का भुगतान दुर्घटना की प्रकृति और पॉलिसी की शर्तों पर निर्भर करता है।"
+},
+fire:{
+ title:"Fire & Allied Perils Insurance",
+ desc:"मकान, दुकान और अन्य पात्र संपत्ति को आग एवं पॉलिसी में शामिल जोखिमों से सुरक्षित करने की जानकारी।",
+ items:["Fire Insurance","Lightning एवं पॉलिसी में शामिल जोखिम","Storm / Flood आदि केवल जहाँ पॉलिसी में शामिल हों","Building और Contents Cover जहाँ उपलब्ध हो","Property की जानकारी और Sum Insured"],
+ note:"हर नुकसान Fire Policy में अपने आप कवर नहीं होता। Exclusions, Add-ons और पॉलिसी की शर्तें जरूर पढ़ें।"
+},
+property:{
+ title:"Property / Home Insurance",
+ desc:"घर, दुकान और पात्र भवन/सामग्री के लिए संपत्ति बीमा सहायता।",
+ items:["Home Building Insurance","Household Contents Cover जहाँ उपलब्ध हो","Shop / Office Property Cover जहाँ उपलब्ध हो","Building / Property का पता","निर्माण एवं संपत्ति का मूल्य"],
+ note:"कवर और Sum Insured उत्पाद और Insurer के अनुसार तय होंगे।"
+},
+"farmer-package":{
+ title:"Farmer Package Policy",
+ desc:"कृषि एवं किसान से संबंधित उपलब्ध पैकेज बीमा सुविधाओं की जानकारी।",
+ items:["Farmer Package Policy जहाँ उपलब्ध हो","कृषि से संबंधित पात्र संपत्ति","उपकरण और अन्य शामिल जोखिम","किसान / भूमि संबंधी आवश्यक विवरण"],
+ note:"पैकेज में शामिल सभी जोखिम और सीमा पॉलिसी के वास्तविक दस्तावेजों के अनुसार होंगे।"
+},
+pump:{
+ title:"Agriculture Pump Set Insurance",
+ desc:"कृषि कार्यों में इस्तेमाल होने वाले पात्र पंपसेट के बीमा की जानकारी।",
+ items:["पंपसेट की जानकारी एवं क्षमता","खरीद बिल जहाँ आवश्यक हो","मालिक एवं स्थान का विवरण","बीमा कंपनी का निरीक्षण जहाँ लागू हो"],
+ note:"पंपसेट की पात्रता, जोखिम और बीमा कवरेज उपलब्ध योजना पर निर्भर करेगा।"
+},
+"general-renewal":{
+ title:"General Insurance Renewal",
+ desc:"उपलब्ध General Insurance Policy का Renewal और Premium भुगतान सहायता।",
+ items:["Motor Insurance Renewal","Health Insurance Renewal","अन्य सक्रिय General Insurance Renewal","Policy Number और Due Date","Premium Payment Receipt"],
+ note:"रिन्यूअल समय पर कराएँ। पॉलिसी समाप्त होने के बाद नियम अलग हो सकते हैं।"
+},
+
+/* CROP AND ANIMAL */
+pmfby:{
+ title:"PM Fasal Bima Yojana – Crop Insurance",
+ desc:"Pradhan Mantri Fasal Bima Yojana के अंतर्गत पात्र किसानों के लिए फसल बीमा आवेदन सहायता।",
+ items:[
+  "अधिसूचित फसल और क्षेत्र के अनुसार आवेदन",
+  "ऋणी एवं गैर-ऋणी किसानों के नियम अलग हो सकते हैं",
+  "Aadhaar / KYC दस्तावेज",
+  "बैंक पासबुक / खाता विवरण",
+  "भूमि या खेती का वैध प्रमाण",
+  "बटाई / किरायेदारी संबंधी आवश्यक दस्तावेज जहाँ लागू हों",
+  "बोई गई फसल और क्षेत्र की जानकारी"
+ ],
+ note:"फसल, जिला, बीमा कंपनी, Premium और आवेदन की अंतिम तारीख हर Crop Season की सरकारी अधिसूचना के अनुसार होती है।",
+ url:"https://pmfby.gov.in/farmerLandingPage"
+},
+crop:{
+ title:"Other Crop / Agriculture Insurance",
+ desc:"CSC में सक्षम अन्य कृषि एवं फसल संबंधी बीमा उत्पादों की जानकारी।",
+ items:["अधिसूचित कृषि बीमा योजनाएँ","फसल और क्षेत्र की पात्रता","किसान एवं खेती संबंधी दस्तावेज","Premium और कवर की जानकारी"],
+ note:"हर क्षेत्र में सभी फसलों के लिए अलग निजी बीमा उपलब्ध हो, यह जरूरी नहीं। वर्तमान CSC Login में सक्रिय उत्पाद जाँचें।",
+ url:"https://pmfby.gov.in/"
+},
+livestock:{
+ title:"Cattle / Animal / Livestock Insurance",
+ desc:"CSC VLE Welcome Kit में Agriculture Insurance Company (AIC) के Cattle Insurance का उल्लेख है। पात्र पशुधन के लिए उपलब्ध बीमा की जानकारी।",
+ items:[
+  "गाय एवं भैंस का बीमा जहाँ योजना उपलब्ध हो",
+  "अन्य पात्र पशुओं की उपलब्धता Insurer पर निर्भर",
+  "पशु का पहचान विवरण / टैगिंग जहाँ आवश्यक हो",
+  "पशु की फोटो और मालिक का KYC",
+  "Veterinary Health Certificate जहाँ आवश्यक हो",
+  "खरीद / स्वामित्व प्रमाण जहाँ आवश्यक हो"
+ ],
+ note:"पशु की प्रजाति, उम्र, मूल्यांकन, टैगिंग और क्षेत्र के अनुसार पॉलिसी उपलब्धता अलग हो सकती है। AIC और CSC पोर्टल पर सक्रिय उत्पाद की पुष्टि करें।",
+ url:"https://www.aicofindia.com/"
+},
+"farmer-protection":{
+ title:"Farmer Protection Insurance",
+ desc:"कृषि, किसान और ग्रामीण संपत्ति से संबंधित पात्र बीमा विकल्पों की जानकारी।",
+ items:["Crop Insurance / Fasal Bima","Cattle / Livestock Insurance","Farmer Package Policy जहाँ उपलब्ध हो","Agricultural Pump Set Insurance","अन्य सक्रिय कृषि बीमा योजनाएँ"],
+ note:"सभी योजनाओं की पात्रता, Premium और अवधि अलग हो सकती है।"
+}
+
+};
+
+/* POPUP ENGINE */
+function render(key,addHistory=true){
+ const item=DATA[key];
+ if(!item)return;
+
+ if(addHistory && current)history.push(current);
+ current=key;
+
+ title.innerText=item.title;
+ description.innerText=item.desc||"";
+ content.innerHTML="";
+
+ if(item.items && item.items.length){
+  const heading=document.createElement("h4");
+  heading.innerText="📋 सेवा एवं आवश्यक जानकारी";
+  content.appendChild(heading);
+
+  const ul=document.createElement("ul");
+  ul.className="modal-list";
+
+  item.items.forEach(function(value){
+   const li=document.createElement("li");
+   li.innerText=value;
+   ul.appendChild(li);
+  });
+  content.appendChild(ul);
+ }
+
+ if(item.actions && item.actions.length){
+  const heading=document.createElement("h4");
+  heading.innerText="🔍 उपलब्ध विकल्प – किसी पर क्लिक करें";
+  content.appendChild(heading);
+
+  const grid=document.createElement("div");
+  grid.className="modal-actions";
+
+  item.actions.forEach(function(action){
+   const btn=document.createElement("button");
+   btn.type="button";
+   btn.className="modal-action";
+
+   const main=document.createElement("span");
+   main.innerText=action.title;
+
+   const small=document.createElement("small");
+   small.innerText=action.sub||"अधिक जानकारी";
+
+   btn.appendChild(main);
+   btn.appendChild(small);
+
+   btn.addEventListener("click",function(){
+    render(action.key,true);
+   });
+
+   grid.appendChild(btn);
+  });
+
+  content.appendChild(grid);
+ }
+
+ note.innerText=item.note||"";
+ note.style.display=item.note?"block":"none";
+
+ if(item.url){
+  linkButton.href=item.url;
+  linkButton.style.display="block";
+ }else{
+  linkButton.style.display="none";
+ }
+
+ backButton.style.display=history.length?"inline-block":"none";
+
+ const message="Namaste, mujhe "+item.title+" ke baare mein jankari chahiye.";
+ whatsapp.href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(message);
+
+ modal.style.display="flex";
+ document.body.style.overflow="hidden";
+}
+
+function back(){
+ if(!history.length)return;
+ const previous=history.pop();
+ render(previous,false);
+}
+
+function close(){
+ modal.style.display="none";
+ document.body.style.overflow="";
+ current=null;
+ history=[];
+}
+
+window.GKInsurance={
+ open:function(key){render(key,true)},
+ back:back,
+ close:close,
+ outside:function(event){
+  if(event.target===modal)close();
+ }
+};
+
+document.addEventListener("keydown",function(event){
+ if(event.key==="Escape" && modal.style.display==="flex"){
+  close();
+ }
+});
+
+})();
+</script>

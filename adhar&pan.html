@@ -1,0 +1,726 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aadhaar & PAN Services | Gramkendra Computers</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+ font-family:Arial,"Noto Sans Devanagari",sans-serif;
+ background:#f1f5fa;
+ color:#19334f;
+}
+
+:root{
+ --navy:#102e50;
+ --blue:#1769aa;
+ --light:#eaf4ff;
+ --orange:#f39825;
+ --green:#168451;
+}
+
+.main{
+ max-width:1200px;
+ margin:18px auto;
+ padding:0 13px;
+}
+
+/* TOP BANNER */
+.hero{
+ background:linear-gradient(120deg,#102d50,#1767a6);
+ color:white;
+ padding:27px 20px;
+ border-radius:15px;
+ text-align:center;
+ position:relative;
+ overflow:hidden;
+ box-shadow:0 5px 18px #183a5b25;
+}
+
+.hero:after{
+ content:"";
+ position:absolute;
+ width:240px;height:240px;
+ border:35px solid #ffffff12;
+ border-radius:50%;
+ right:-70px;top:-110px;
+}
+
+.hero h1{
+ font-size:27px;
+ margin-bottom:9px;
+ position:relative;
+ z-index:1;
+}
+
+.hero p{
+ font-size:14px;
+ line-height:1.7;
+ color:#e2efff;
+ position:relative;
+ z-index:1;
+}
+
+.shop{
+ margin-top:13px;
+ display:inline-block;
+ background:#ffffff18;
+ border:1px solid #ffffff55;
+ border-radius:30px;
+ padding:8px 17px;
+ font-size:13px;
+ position:relative;
+ z-index:1;
+}
+
+/* NOTICE */
+.notice{
+ background:white;
+ border-left:5px solid var(--orange);
+ padding:12px 15px;
+ margin:15px 0;
+ border-radius:8px;
+ box-shadow:0 3px 12px #00000008;
+ font-size:13px;
+ line-height:1.7;
+}
+
+/* SECTION HEADING */
+.heading{
+ text-align:center;
+ margin:27px 0 16px;
+}
+
+.heading h2{
+ font-size:23px;
+ color:var(--navy);
+ margin-bottom:7px;
+}
+
+.heading p{
+ color:#657b91;
+ font-size:13px;
+ line-height:1.6;
+}
+
+/* SERVICE BANNERS */
+.service-banner{
+ border-radius:13px;
+ padding:18px;
+ display:flex;
+ align-items:center;
+ gap:16px;
+ color:white;
+ margin-bottom:15px;
+ box-shadow:0 5px 14px #00000013;
+}
+
+.aadhaar-banner{
+ background:linear-gradient(110deg,#a31e24,#df6237);
+}
+
+.pan-banner{
+ background:linear-gradient(110deg,#124878,#247bb1);
+}
+
+.banner-icon{
+ width:65px;
+ height:65px;
+ min-width:65px;
+ border-radius:14px;
+ background:#ffffff20;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ font-size:35px;
+}
+
+.banner-text h2{
+ font-size:21px;
+ margin-bottom:6px;
+}
+
+.banner-text p{
+ font-size:13px;
+ line-height:1.6;
+ color:#ffffffdf;
+}
+
+/* CARDS */
+.cards{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:13px;
+}
+
+.card{
+ background:white;
+ border-radius:12px;
+ padding:17px 15px;
+ border:1px solid #e2eaf2;
+ box-shadow:0 3px 12px #173c5e0b;
+ transition:.25s;
+ cursor:pointer;
+ min-height:155px;
+ position:relative;
+ overflow:hidden;
+}
+
+.card:hover{
+ transform:translateY(-4px);
+ box-shadow:0 8px 22px #173c5e18;
+ border-color:#9cc7e8;
+}
+
+.card-top{
+ display:flex;
+ align-items:center;
+ gap:12px;
+ margin-bottom:12px;
+}
+
+.card-icon{
+ width:43px;
+ height:43px;
+ border-radius:11px;
+ background:#eaf3ff;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ font-size:23px;
+ flex-shrink:0;
+}
+
+.aadhaar-card .card-icon{
+ background:#fff0ed;
+}
+
+.pan-card .card-icon{
+ background:#eaf4ff;
+}
+
+.card h3{
+ font-size:15px;
+ color:#183a5b;
+ line-height:1.4;
+}
+
+.card p{
+ font-size:12px;
+ color:#708297;
+ line-height:1.6;
+}
+
+.card-bottom{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ margin-top:12px;
+ font-size:12px;
+ color:#1769aa;
+ font-weight:bold;
+}
+
+.card-bottom span:last-child{
+ font-size:17px;
+}
+
+/* INFO STRIP */
+.info-strip{
+ background:white;
+ border-radius:12px;
+ padding:17px;
+ margin-top:20px;
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:12px;
+ border:1px solid #e4eaf1;
+}
+
+.info-item{
+ display:flex;
+ align-items:center;
+ gap:10px;
+}
+
+.info-item .icon{
+ font-size:24px;
+}
+
+.info-item strong{
+ display:block;
+ font-size:13px;
+ margin-bottom:4px;
+}
+
+.info-item small{
+ color:#718297;
+ font-size:11px;
+}
+
+/* CONTACT */
+.contact{
+ margin-top:22px;
+ padding:23px 17px;
+ background:linear-gradient(120deg,#102d50,#205f94);
+ color:white;
+ text-align:center;
+ border-radius:14px;
+}
+
+.contact h2{
+ font-size:21px;
+ margin-bottom:9px;
+}
+
+.contact p{
+ font-size:13px;
+ line-height:1.8;
+ color:#e1efff;
+}
+
+.contact-buttons{
+ display:flex;
+ justify-content:center;
+ gap:10px;
+ flex-wrap:wrap;
+ margin-top:16px;
+}
+
+.btn{
+ padding:11px 19px;
+ border-radius:7px;
+ text-decoration:none;
+ font-size:13px;
+ font-weight:bold;
+ display:inline-block;
+}
+
+.call-btn{
+ background:white;
+ color:#174c7d;
+}
+
+.whatsapp-btn{
+ background:#1fae62;
+ color:white;
+}
+
+/* FOOTER */
+.footer{
+ text-align:center;
+ padding:18px 10px;
+ color:#718297;
+ font-size:12px;
+ line-height:1.8;
+}
+
+/* MODAL */
+.modal{
+ display:none;
+ position:fixed;
+ inset:0;
+ background:#07182bd9;
+ z-index:999;
+ justify-content:center;
+ align-items:center;
+ padding:14px;
+}
+
+.modal-box{
+ width:100%;
+ max-width:470px;
+ background:white;
+ border-radius:14px;
+ overflow:hidden;
+ max-height:90vh;
+ overflow-y:auto;
+ animation:show .2s ease;
+}
+
+@keyframes show{
+ from{transform:translateY(15px);opacity:0}
+ to{transform:translateY(0);opacity:1}
+}
+
+.modal-head{
+ background:linear-gradient(110deg,#14395e,#2474ad);
+ color:white;
+ padding:17px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+
+.modal-head h3{
+ font-size:17px;
+}
+
+.close{
+ background:#ffffff25;
+ color:white;
+ border:0;
+ width:30px;
+ height:30px;
+ border-radius:50%;
+ font-size:21px;
+ cursor:pointer;
+}
+
+.modal-body{
+ padding:18px;
+}
+
+.modal-body h4{
+ font-size:14px;
+ color:#173b5e;
+ margin:15px 0 9px;
+}
+
+.modal-body p{
+ font-size:13px;
+ color:#61758a;
+ line-height:1.7;
+}
+
+.doc-list{
+ padding-left:20px;
+ color:#52677c;
+ font-size:13px;
+ line-height:2;
+}
+
+.modal-note{
+ background:#fff7e8;
+ border-left:4px solid #f0a12e;
+ padding:11px;
+ border-radius:5px;
+ margin-top:15px;
+ font-size:12px;
+ line-height:1.7;
+ color:#78551c;
+}
+
+.modal-contact{
+ display:block;
+ text-align:center;
+ background:#168451;
+ color:white;
+ padding:12px;
+ border-radius:7px;
+ text-decoration:none;
+ margin-top:16px;
+ font-size:13px;
+ font-weight:bold;
+}
+
+/* MOBILE */
+@media(max-width:750px){
+ .cards{grid-template-columns:repeat(2,1fr)}
+ .info-strip{grid-template-columns:1fr}
+}
+
+@media(max-width:480px){
+ .main{padding:0 9px}
+ .hero{padding:23px 12px}
+ .hero h1{font-size:21px}
+ .heading h2{font-size:20px}
+ .service-banner{padding:13px;gap:11px}
+ .banner-icon{width:53px;height:53px;min-width:53px;font-size:27px}
+ .banner-text h2{font-size:17px}
+ .banner-text p{font-size:11px}
+ .cards{gap:9px}
+ .card{padding:12px 10px;min-height:158px}
+ .card-top{gap:8px}
+ .card-icon{width:36px;height:36px;font-size:19px}
+ .card h3{font-size:13px}
+ .card p{font-size:11px}
+ .card-bottom{font-size:11px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="main">
+
+<!-- HERO -->
+<section class="hero">
+ <h1>GRAMKENDRA COMPUTERS</h1>
+ <p>Aadhaar & PAN Card Services</p>
+ <p>आधार कार्ड एवं पैन कार्ड से संबंधित सेवाओं की जानकारी</p>
+ <div class="shop">📍 PAKRIBARAWAN, NAWADA, BIHAR</div>
+</section>
+
+<!-- NOTICE -->
+<div class="notice">
+ <strong>📢 महत्वपूर्ण सूचना:</strong>
+ सभी सेवाओं के लिए आवश्यक दस्तावेज और प्रक्रिया की जानकारी प्राप्त करने के लिए नीचे दिए गए सर्विस कार्ड पर क्लिक करें।
+</div>
+
+<!-- AADHAAR -->
+<div class="heading">
+ <h2>🪪 Aadhaar Card Services</h2>
+ <p>आधार कार्ड से संबंधित सेवाएँ एवं सहायता</p>
+</div>
+
+<div class="service-banner aadhaar-banner">
+ <div class="banner-icon">🪪</div>
+ <div class="banner-text">
+  <h2>AADHAAR SERVICES</h2>
+  <p>आधार कार्ड अपडेट, दस्तावेज एवं अन्य आधार संबंधी सहायता की जानकारी।</p>
+ </div>
+</div>
+
+<div class="cards">
+
+ <div class="card aadhaar-card" onclick="openModal('आधार पता अपडेट','आधार कार्ड में पता बदलने या सही करवाने के लिए सहायता।',['मान्य Address Proof (POA)','आधार नंबर या आधार कार्ड','मोबाइल नंबर (जहाँ आवश्यक हो)'],'पता अपडेट की उपलब्धता और दस्तावेज UIDAI के वर्तमान नियमों के अनुसार जाँचे जाएँगे।')">
+  <div class="card-top">
+   <div class="card-icon">🏠</div>
+   <h3>Address Update</h3>
+  </div>
+  <p>आधार कार्ड में पता बदलवाने की जानकारी।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+ <div class="card aadhaar-card" onclick="openModal('मोबाइल नंबर अपडेट','आधार में मोबाइल नंबर अपडेट कराने की जानकारी।',['आधार नंबर या आधार कार्ड','व्यक्ति की स्वयं उपस्थिति','आवश्यक बायोमेट्रिक सत्यापन'],'मोबाइल नंबर अपडेट के लिए अधिकृत Aadhaar Centre पर जाना आवश्यक हो सकता है।')">
+  <div class="card-top">
+   <div class="card-icon">📱</div>
+   <h3>Mobile Update</h3>
+  </div>
+  <p>आधार में नया मोबाइल नंबर जुड़वाने की जानकारी।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+ <div class="card aadhaar-card" onclick="openModal('ईमेल अपडेट','आधार में ईमेल आईडी अपडेट कराने की जानकारी।',['आधार नंबर','आवश्यक पहचान सत्यापन','व्यक्ति की उपस्थिति जहाँ जरूरी हो'],'ईमेल अपडेट की प्रक्रिया अधिकृत केंद्र और UIDAI के वर्तमान नियमों के अनुसार होगी।')">
+  <div class="card-top">
+   <div class="card-icon">📧</div>
+   <h3>Email Update</h3>
+  </div>
+  <p>आधार में ईमेल आईडी अपडेट कराने की जानकारी।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+ <div class="card aadhaar-card" onclick="openModal('POI Document Update','आधार में पहचान प्रमाण (POI) दस्तावेज अपडेट की जानकारी।',['मान्य पहचान प्रमाण (POI)','आधार नंबर या आधार कार्ड','आवश्यक सत्यापन'],'स्वीकृत दस्तावेजों की सूची UIDAI के वर्तमान नियमों के अनुसार होगी।')">
+  <div class="card-top">
+   <div class="card-icon">📝</div>
+   <h3>POI Document Update</h3>
+  </div>
+  <p>पहचान प्रमाण दस्तावेज से संबंधित सहायता।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+ <div class="card aadhaar-card" onclick="openModal('POA Document Update','आधार में पते के प्रमाण (POA) दस्तावेज से संबंधित सहायता।',['मान्य Address Proof (POA)','आधार नंबर','आवश्यक सत्यापन'],'दस्तावेज UIDAI की स्वीकृत सूची में होना चाहिए।')">
+  <div class="card-top">
+   <div class="card-icon">📄</div>
+   <h3>POA Document Update</h3>
+  </div>
+  <p>पते के प्रमाण से संबंधित दस्तावेज सहायता।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+ <div class="card aadhaar-card" onclick="openModal('Aadhaar Help','आधार कार्ड से जुड़ी अन्य समस्याओं में सहायता।',['आधार नंबर या EID (यदि उपलब्ध हो)','रजिस्टर्ड मोबाइल नंबर (यदि उपलब्ध हो)','समस्या से संबंधित जानकारी'],'आधार नंबर भूलने, EID की जानकारी, डाउनलोड और अन्य सहायता के लिए संपर्क करें।')">
+  <div class="card-top">
+   <div class="card-icon">❓</div>
+   <h3>Aadhaar Related Help</h3>
+  </div>
+  <p>आधार डाउनलोड, EID और अन्य समस्याओं में सहायता।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+</div>
+
+<!-- PAN -->
+<div class="heading">
+ <h2>💳 PAN Card Services</h2>
+ <p>नया पैन कार्ड, सुधार एवं अन्य पैन संबंधी सेवाएँ</p>
+</div>
+
+<div class="service-banner pan-banner">
+ <div class="banner-icon">💳</div>
+ <div class="banner-text">
+  <h2>PAN CARD SERVICES</h2>
+  <p>नया PAN कार्ड, Correction, e-PAN और PAN से जुड़ी अन्य सहायता।</p>
+ </div>
+</div>
+
+<div class="cards">
+
+ <div class="card pan-card" onclick="openModal('New PAN Card','नया PAN कार्ड आवेदन कराने की जानकारी।',['आधार कार्ड (जहाँ स्वीकार्य हो)','जन्मतिथि प्रमाण (जहाँ आवश्यक हो)','मोबाइल नंबर और ईमेल','आवश्यक अन्य दस्तावेज'],'आवेदन की पात्रता और दस्तावेज PAN आवेदन के प्रकार तथा संबंधित प्राधिकरण के नियमों पर निर्भर करेंगे।')">
+  <div class="card-top">
+   <div class="card-icon">🆕</div>
+   <h3>New PAN Card</h3>
+  </div>
+  <p>नया PAN कार्ड बनवाने के लिए आवेदन सहायता।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+ <div class="card pan-card" onclick="openModal('PAN Correction','PAN कार्ड में नाम, जन्मतिथि, फोटो और अन्य विवरण सुधारने की जानकारी।',['मौजूदा PAN नंबर','सही विवरण का प्रमाण','नाम या जन्मतिथि का प्रमाण (जहाँ लागू)','फोटो / हस्ताक्षर (जहाँ आवश्यक हो)'],'Correction के लिए सही जानकारी और संबंधित प्रमाण प्रस्तुत करना जरूरी है।')">
+  <div class="card-top">
+   <div class="card-icon">✏️</div>
+   <h3>PAN Correction</h3>
+  </div>
+  <p>नाम, जन्मतिथि, फोटो एवं अन्य विवरण सुधार।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+ <div class="card pan-card" onclick="openModal('e-PAN Download','ई-पैन कार्ड डाउनलोड करने की जानकारी।',['PAN नंबर या आवेदन की जानकारी','रजिस्टर्ड मोबाइल / ईमेल (जहाँ आवश्यक हो)','OTP सत्यापन'],'e-PAN डाउनलोड संबंधित अधिकृत पोर्टल और पात्रता के अनुसार उपलब्ध होगा।')">
+  <div class="card-top">
+   <div class="card-icon">📥</div>
+   <h3>e-PAN Download</h3>
+  </div>
+  <p>डिजिटल PAN कार्ड डाउनलोड करने में सहायता।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+ <div class="card pan-card" onclick="openModal('PAN Reprint','PAN कार्ड दोबारा प्रिंट कराने की जानकारी।',['PAN नंबर','पहचान और संपर्क विवरण','डिलीवरी के लिए पता'],'Reprint की उपलब्धता और शुल्क संबंधित अधिकृत पोर्टल के अनुसार होंगे।')">
+  <div class="card-top">
+   <div class="card-icon">🖨️</div>
+   <h3>PAN Reprint</h3>
+  </div>
+  <p>मौजूदा PAN कार्ड की दोबारा कॉपी मंगाने की जानकारी।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+ <div class="card pan-card" onclick="openModal('PAN Status Check','PAN आवेदन की स्थिति चेक कराने की जानकारी।',['Acknowledgement Number','PAN आवेदन की जानकारी','आवश्यक मोबाइल या ईमेल'],'आवेदन की स्थिति संबंधित PAN सेवा प्रदाता के पोर्टल पर जाँची जाएगी।')">
+  <div class="card-top">
+   <div class="card-icon">🔍</div>
+   <h3>PAN Status Check</h3>
+  </div>
+  <p>PAN आवेदन का स्टेटस चेक करने की सहायता।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+ <div class="card pan-card" onclick="openModal('PAN Related Help','PAN कार्ड से संबंधित अन्य समस्याओं में सहायता।',['PAN नंबर (यदि उपलब्ध हो)','आवेदन नंबर (यदि उपलब्ध हो)','समस्या से संबंधित जानकारी'],'PAN से जुड़ी अन्य समस्याओं के समाधान के लिए संपर्क करें।')">
+  <div class="card-top">
+   <div class="card-icon">❔</div>
+   <h3>PAN Related Help</h3>
+  </div>
+  <p>PAN से संबंधित अन्य जानकारी और सहायता।</p>
+  <div class="card-bottom"><span>अधिक जानकारी</span><span>›</span></div>
+ </div>
+
+</div>
+
+<!-- INFO -->
+<div class="info-strip">
+ <div class="info-item">
+  <div class="icon">📍</div>
+  <div>
+   <strong>हमारा पता</strong>
+   <small>Pakribarawan, Nawada, Bihar</small>
+  </div>
+ </div>
+
+ <div class="info-item">
+  <div class="icon">🕗</div>
+  <div>
+   <strong>कार्य समय</strong>
+   <small>सुबह 08 बजे – शाम 06 बजे</small>
+  </div>
+ </div>
+
+ <div class="info-item">
+  <div class="icon">🤝</div>
+  <div>
+   <strong>ग्राहक सहायता</strong>
+   <small>जानकारी के लिए संपर्क करें</small>
+  </div>
+ </div>
+</div>
+
+<!-- CONTACT -->
+<section class="contact">
+ <h2>GRAMKENDRA COMPUTERS</h2>
+ <p>
+  Aadhaar & PAN Card Services<br>
+  Near Hospital Mod, Dakbangla Side<br>
+  Pakribarawan, Nawada, Bihar – 805124
+ </p>
+
+ <div class="contact-buttons">
+  <a class="btn call-btn" href="tel:7970934403">📞 Call Now</a>
+  <a class="btn whatsapp-btn" href="https://wa.me/917970934403?text=Namaste%2C%20mujhe%20Aadhaar%20aur%20PAN%20service%20ki%20jankari%20chahiye." target="_blank">💬 WhatsApp</a>
+ </div>
+</section>
+
+<div class="footer">
+ © 2026 Gramkendra Computers. All Rights Reserved.<br>
+ Digital Services • Aadhaar Assistance • PAN Services
+</div>
+
+</div>
+
+<!-- POPUP -->
+<div class="modal" id="serviceModal" onclick="outsideClose(event)">
+ <div class="modal-box">
+
+  <div class="modal-head">
+   <h3 id="modalTitle">Service Details</h3>
+   <button class="close" onclick="closeModal()">×</button>
+  </div>
+
+  <div class="modal-body">
+   <p id="modalDescription"></p>
+
+   <h4>📋 आवश्यक दस्तावेज</h4>
+   <ul class="doc-list" id="modalDocs"></ul>
+
+   <div class="modal-note" id="modalNote"></div>
+
+   <a class="modal-contact" id="modalWhatsApp" href="#" target="_blank">
+    WhatsApp पर जानकारी प्राप्त करें
+   </a>
+  </div>
+
+ </div>
+</div>
+
+<script>
+function openModal(title,description,docs,note){
+
+ document.getElementById("modalTitle").innerText=title;
+ document.getElementById("modalDescription").innerText=description;
+ document.getElementById("modalNote").innerText="ध्यान दें: "+note;
+
+ let list=document.getElementById("modalDocs");
+ list.innerHTML="";
+
+ docs.forEach(function(doc){
+  let li=document.createElement("li");
+  li.innerText=doc;
+  list.appendChild(li);
+ });
+
+ let message="Namaste, mujhe "+title+" ke baare mein jankari chahiye.";
+ document.getElementById("modalWhatsApp").href=
+ "https://wa.me/917970934403?text="+encodeURIComponent(message);
+
+ document.getElementById("serviceModal").style.display="flex";
+ document.body.style.overflow="hidden";
+}
+
+function closeModal(){
+ document.getElementById("serviceModal").style.display="none";
+ document.body.style.overflow="auto";
+}
+
+function outsideClose(event){
+ if(event.target.id==="serviceModal"){
+  closeModal();
+ }
+}
+
+document.addEventListener("keydown",function(e){
+ if(e.key==="Escape"){
+  closeModal();
+ }
+});
+</script>
+
+</body>
+</html>
