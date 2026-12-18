@@ -3,51 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Gramkendra Computers, Pakribarawan, Nawada, Bihar में CSC Digital Seva, Aadhaar व PAN सहायता, Banking, सरकारी ऑनलाइन फॉर्म, RTPS, उपयोगी लिंक और PDF जानकारी पाएं।">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="googlebot" content="index, follow">
-<meta name="author" content="Gramkendra Computers">
-<meta name="theme-color" content="#102849">
-<link rel="canonical" href="https://gramkendrapkb.github.io/home.html">
-<title>Gramkendra Computers Pakribarawan | CSC Digital Seva & Online Services</title>
-<meta property="og:type" content="website">
-<meta property="og:locale" content="hi_IN">
-<meta property="og:site_name" content="Gramkendra Computers">
-<meta property="og:title" content="Gramkendra Computers Pakribarawan | CSC Digital Seva">
-<meta property="og:description" content="CSC Digital Seva, Aadhaar व PAN सहायता, Banking, Bihar RTPS, सरकारी फॉर्म, उपयोगी लिंक और PDF जानकारी।">
-<meta property="og:url" content="https://gramkendrapkb.github.io/home.html">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Gramkendra Computers Pakribarawan | CSC Digital Seva">
-<meta name="twitter:description" content="CSC सेवाएँ, सरकारी ऑनलाइन फॉर्म, Bihar RTPS, उपयोगी लिंक और PDF जानकारी।">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://gramkendrapkb.github.io/home.html#business",
-  "name": "Gramkendra Computers",
-  "url": "https://gramkendrapkb.github.io/",
-  "telephone": "+91-7970934403",
-  "description": "CSC Digital Seva, Aadhaar और PAN संबंधी सहायता, Banking, सरकारी ऑनलाइन फॉर्म, Bihar RTPS और डिजिटल सेवाओं की जानकारी।",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Near Hospital Mod, Dakbangla Side, Pakribarawan",
-    "addressLocality": "Pakribarawan",
-    "addressRegion": "Bihar",
-    "postalCode": "805124",
-    "addressCountry": "IN"
-  },
-  "openingHoursSpecification": [{
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-    "opens": "08:00",
-    "closes": "18:00"
-  }],
-  "sameAs": [
-    "https://www.facebook.com/cscRAHULpkb",
-    "https://www.youtube.com/@rctechinfo"
-  ]
-}
-</script>
+<meta name="description" content="Gramkendra Computers Pakribarawan: CSC digital services, date-wise updates, official useful links, free and paid PDF resources, Facebook Reels, YouTube videos and WhatsApp Channel.">
+<title>Home | Gramkendra Computers – Digital Seva & PDF Hub</title>
 <style>
 :root{
  --ink:#17243b;--muted:#68778c;--navy:#102849;--blue:#1768a6;--cyan:#25a6c7;
@@ -167,6 +124,49 @@ a{color:inherit}
 .contactbox p{font-size:10px;line-height:1.8;color:#d5e4f2;margin:7px 0}
 .contactbox b{color:#ffdb85}
 .foot{padding:14px 0 20px;text-align:center;color:#8290a2;font-size:9px;line-height:1.8}
+
+/* Appointment booking popup */
+.appointment-trigger{cursor:pointer;border:0;font-family:inherit}
+.appointment-trigger.quick{color:var(--ink);text-align:left;width:100%;font:inherit;cursor:pointer}
+.appt-overlay{position:fixed;inset:0;background:rgba(5,18,35,.72);display:none;align-items:center;justify-content:center;padding:16px;z-index:9999;backdrop-filter:blur(5px)}
+.appt-overlay.show{display:flex}
+.appt-modal{width:min(100%,520px);max-height:92vh;overflow:auto;background:#fff;border-radius:18px;box-shadow:0 24px 70px #0005;position:relative;padding:22px}
+.appt-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:16px}
+.appt-top h2{font-size:21px;color:var(--navy);margin:0 0 5px}
+.appt-top p{font-size:10px;color:var(--muted);margin:0;line-height:1.5}
+.appt-close{border:0;background:#edf2f7;color:#30445e;width:34px;height:34px;border-radius:50%;font-size:21px;cursor:pointer;flex-shrink:0}
+.appt-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.appt-field{display:flex;flex-direction:column;gap:6px}
+.appt-field.full{grid-column:1/-1}
+.appt-field label{font-size:10px;font-weight:800;color:#263b56}
+.appt-field input,.appt-field select,.appt-field textarea{width:100%;border:1px solid #dce4ed;border-radius:9px;padding:11px 12px;font:12px Arial,sans-serif;color:#17243b;background:#fbfcfe;outline:none}
+.appt-field input:focus,.appt-field select:focus,.appt-field textarea:focus{border-color:#2584bd;box-shadow:0 0 0 3px #2584bd18}
+.appt-field textarea{resize:vertical;min-height:72px}
+.appt-date-warning{display:none;margin-top:2px;padding:8px 10px;border-radius:8px;background:#fff0ee;color:#a43a2d;border:1px solid #f4c5bf;font-size:10px;line-height:1.45;font-weight:700}
+.appt-date-warning.show{display:block}
+.appt-submit{grid-column:1/-1;border:0;border-radius:10px;padding:13px;background:linear-gradient(120deg,#1768a6,#1594a9);color:#fff;font-size:12px;font-weight:900;cursor:pointer}
+.appt-submit:disabled{opacity:.6;cursor:wait}
+.appt-note{grid-column:1/-1;color:#718096;font-size:9px;line-height:1.5;margin:0}
+.appt-status{display:none;grid-column:1/-1;border-radius:9px;padding:10px;font-size:11px;line-height:1.5}
+.appt-status.show{display:block}.appt-status.info{background:#eef6ff;color:#17558a}.appt-status.success{background:#e9f8f0;color:#116b47}.appt-status.error{background:#fff0ee;color:#a43a2d}
+@media(max-width:520px){.appt-modal{padding:17px}.appt-form{grid-template-columns:1fr}.appt-field.full,.appt-submit,.appt-note,.appt-status{grid-column:1}}
+
+
+/* Appointment status tracking */
+.tracking-panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:0 4px 16px #142d4d07}
+.track-form{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end}
+.track-field{display:flex;flex-direction:column;gap:6px}
+.track-field label{font-size:10px;font-weight:800;color:#263b56}
+.track-field input{width:100%;border:1px solid #dce4ed;border-radius:9px;padding:11px 12px;font:12px Arial,sans-serif;background:#fbfcfe}
+.track-button{border:0;border-radius:9px;padding:12px 17px;background:linear-gradient(120deg,#1768a6,#1594a9);color:#fff;font-size:11px;font-weight:900;cursor:pointer}
+.track-result{display:none;margin-top:12px;padding:12px;border-radius:10px;font-size:11px;line-height:1.7}
+.track-result.show{display:block}.track-result.info{background:#eef6ff;color:#17558a}.track-result.success{background:#e9f8f0;color:#116b47}.track-result.error{background:#fff0ee;color:#a43a2d}
+.track-result b{color:inherit}
+.receipt-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.receipt-btn{border:0;border-radius:8px;padding:9px 13px;background:#1768a6;color:#fff;font-size:11px;font-weight:800;cursor:pointer}
+.receipt-btn.pdf{background:#14784f}
+@media(max-width:650px){.track-form{grid-template-columns:1fr}.track-button{width:100%}}
+
 @media(max-width:900px){.quickbar{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){
  .hero{grid-template-columns:1fr;padding:27px 20px}.hero-side{justify-self:stretch;max-width:none}
@@ -183,7 +183,7 @@ a{color:inherit}
 </style>
 </head>
 <body>
-<div class="topline"><div class="wrap"><span>🇮🇳 <b>GRAMKENDRA COMPUTERS</b> · CSC DIGITAL SEVA · PAKRIBARAWAN</span><span>सेवा समय: 08:00 AM – 06:00 PM · फोन: 7970934403</span></div></div>
+
 
 <main class="wrap">
 <section class="hero">
@@ -194,6 +194,7 @@ a{color:inherit}
   <div class="btns">
    <a class="btn btn-gold" href="#services">सेवाएँ देखें ↓</a>
    <a class="btn btn-glass" href="tel:7970934403">☎ दुकान से संपर्क करें</a>
+   <button class="btn btn-gold appointment-trigger" type="button" onclick="openAppointment()">📅 Appointment Book करें</button>
   </div>
  </div>
  <div class="hero-side">
@@ -210,6 +211,7 @@ a{color:inherit}
  <div class="quick"><i>🏦</i><div><b>Banking & AEPS</b><small>बैंकिंग सेवाएँ</small></div></div>
  <a class="quick" href="#updates" style="text-decoration:none"><i>📢</i><div><b>Latest Updates</b><small>तारीख के अनुसार सूचना</small></div></a>
  <div class="quick"><i>📚</i><div><b>PDF Library</b><small>Free एवं Paid PDF</small></div></div>
+ <button class="quick appointment-trigger" type="button" onclick="openAppointment()"><i>📅</i><div><b>Appointment Booking</b><small>ऑनलाइन समय बुक करें</small></div></button>
 </section>
 
  <section class="section panel updates-panel" id="updates">
@@ -318,12 +320,100 @@ a{color:inherit}
  </section>
 </div>
 
+
+<section class="section tracking-panel" id="appointment-tracking">
+ <div class="head"><div><small>BOOKING STATUS</small><h2>🔎 Appointment Status Check</h2><p>अपना Booking ID और वही मोबाइल नंबर डालकर बुकिंग की स्थिति देखें।</p></div></div>
+ <form class="track-form" id="trackingForm">
+  <div class="track-field"><label for="trackBookingId">Booking ID</label><input id="trackBookingId" type="text" placeholder="उदाहरण: BK-ABC123..." maxlength="40" required></div>
+  <div class="track-field"><label for="trackMobile">रजिस्टर्ड मोबाइल नंबर</label><input id="trackMobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" required></div>
+  <button class="track-button" id="trackButton" type="submit">स्थिति देखें →</button>
+ </form>
+ <div class="track-result" id="trackResult" role="status" aria-live="polite"></div>
+ <p class="appt-note">Booking ID बुकिंग अनुरोध जमा होने के बाद दिखेगी। Appointment Number बुकिंग होते ही जारी होगा; Approval Date केंद्र द्वारा Approved करने पर भरेगी।</p>
+</section>
+
 <section class="section contactbox">
  <h3>🏪 Gramkendra Computers</h3>
  <p><b>पता:</b><br>Near Hospital Mod, Dakbangla Side,<br>Pakribarawan, Nawada, Bihar – 805124</p>
  <p><b>फोन:</b> 7970934403<br><b>समय:</b> 08:00 AM – 06:00 PM</p>
  <div class="btns"><a class="btn btn-gold" href="tel:7970934403">अभी कॉल करें</a><a class="btn btn-glass" href="our-location-46.html" target="mainPage">लोकेशन देखें</a></div>
 </section>
+
+
+<!-- Appointment popup: Apps Script Web App URL setup ke baad yahan add karein -->
+<div class="appt-overlay" id="appointmentOverlay" role="dialog" aria-modal="true" aria-labelledby="apptTitle" onclick="if(event.target===this)closeAppointment()">
+ <div class="appt-modal">
+  <div class="appt-top"><div><h2 id="apptTitle">📅 Appointment Booking</h2><p>Gramkendra Computers · Pakribarawan, Nawada</p></div><button class="appt-close" type="button" aria-label="Close" onclick="closeAppointment()">×</button></div>
+  <form class="appt-form" id="appointmentForm">
+   <div class="appt-field"><label for="apptName">पूरा नाम *</label><input id="apptName" name="name" type="text" placeholder="अपना नाम लिखें" maxlength="80" required></div>
+   <div class="appt-field"><label for="apptMobile">मोबाइल नंबर *</label><input id="apptMobile" name="mobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" required></div>
+   <div class="appt-field full"><label for="apptService">कौन-सी सेवा चाहिए? *</label><select id="apptService" name="service" required><option value="">सेवा चुनें</option><option>आधार सेवा</option><option>PAN Card</option><option>Banking / AEPS / DigiPay</option><option>Insurance</option><option>आय / जाति / निवास प्रमाण पत्र</option><option>Online Form / सरकारी नौकरी</option><option>Bill Payment / Recharge</option><option>Pension / Jeevan Pramaan</option><option>Passport</option><option>ITR / GST / Udyam</option><option>PM-Kisan / सरकारी योजना</option><option>Group Loan / EMI Collection</option><option>Printing / Scanning / PDF</option><option>अन्य सेवा</option></select></div>
+   <div class="appt-field"><label for="apptDate">अपॉइंटमेंट की तारीख *</label><input id="apptDate" name="date" type="date" required><div class="appt-date-warning" id="apptSundayWarning" role="alert">⚠️ रविवार को दुकान बंद रहती है। कृपया सोमवार से शनिवार के बीच की तारीख चुनें।</div></div>
+   <div class="appt-field"><label for="apptTime">पसंदीदा समय *</label><select id="apptTime" name="time" required><option value="">समय चुनें</option><option>08:00 AM – 10:00 AM</option><option>10:00 AM – 12:00 PM</option><option>12:00 PM – 02:00 PM</option><option>02:00 PM – 04:00 PM</option><option>04:00 PM – 06:00 PM</option></select></div>
+   <div class="appt-field full"><label for="apptMessage">अतिरिक्त जानकारी (वैकल्पिक)</label><textarea id="apptMessage" name="message" maxlength="500" placeholder="जरूरी जानकारी लिखें (Aadhaar number या बैंक विवरण न लिखें)"></textarea></div>
+   <div class="appt-status" id="apptStatus" role="status" aria-live="polite"></div>
+   <button class="appt-submit" id="apptSubmit" type="submit">अपॉइंटमेंट Submit करें →</button>
+   <p class="appt-note">यह केवल अपॉइंटमेंट अनुरोध है। केंद्र से पुष्टि मिलने के बाद ही समय निश्चित माना जाएगा। कृपया Aadhaar नंबर, OTP, बैंक विवरण या अन्य संवेदनशील जानकारी यहाँ न भरें।</p>
+  </form>
+ </div>
+</div>
+<iframe name="appointmentResponseFrame" id="appointmentResponseFrame" title="Appointment response" style="display:none"></iframe>
+<script>
+/* Google Apps Script Web App URL */
+const APPOINTMENT_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxkjhgiKv1ViCamtWbqlvL9TYChPbeocecF7iLy-LyQ7b7FrarqIA-bw3iuEbyyqPzL3g/exec';
+function openAppointment(){
+ const box=document.getElementById('appointmentOverlay');box.classList.add('show');document.body.style.overflow='hidden';
+ const dateInput=document.getElementById('apptDate');const today=new Date();const localDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+ dateInput.min=localDate;if(!dateInput.value)dateInput.value=localDate;updateSundayWarning();setTimeout(()=>document.getElementById('apptName').focus(),80);
+}
+function closeAppointment(){document.getElementById('appointmentOverlay').classList.remove('show');document.body.style.overflow='';}
+function isSundayDate(value){if(!value)return false;const a=value.split('-').map(Number);return new Date(a[0],a[1]-1,a[2]).getDay()===0;}
+function updateSundayWarning(){const d=document.getElementById('apptDate'),w=document.getElementById('apptSundayWarning'),sun=isSundayDate(d.value);w.classList.toggle('show',sun);d.setCustomValidity(sun?'रविवार को दुकान बंद रहती है। कृपया सोमवार से शनिवार की तारीख चुनें।':'');return sun;}
+document.getElementById('apptDate').addEventListener('change',()=>{const sun=updateSundayWarning(),st=document.getElementById('apptStatus');if(sun){st.className='appt-status show error';st.textContent='⚠️ Shop Closed: रविवार को Gramkendra Computers बंद रहता है। कृपया सोमवार से शनिवार की तारीख चुनें।';}else if(st.textContent.includes('Shop Closed')){st.className='appt-status';st.textContent='';}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAppointment()});
+function receiptEscape(value){return String(value??'—').replace(/[&<>\"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[ch]));}
+function printAppointmentReceipt(data,asPdf){
+ const w=window.open('','_blank','width=760,height=850');
+ if(!w){alert('Receipt खोलने के लिए Pop-up अनुमति दें।');return;}
+ const rows=[['Booking ID',data.bookingId],['ग्राहक का नाम',data.name],['मोबाइल नंबर',data.mobile],['सेवा',data.service],['Appointment Date',data.date],['समय',data.time],['स्थिति',data.status],['Appointment Number',data.appointmentNumber||'बुकिंग पर जारी होगा'],['Approval Date',data.approvalDate||'—'],['अतिरिक्त जानकारी',data.message||'—']];
+ w.document.write(`<!doctype html><html lang="hi"><head><meta charset="utf-8"><title>Appointment Receipt</title><style>body{font-family:Arial,sans-serif;color:#18283b;margin:28px}.receipt{max-width:680px;margin:auto;border:2px solid #1768a6;border-radius:12px;padding:26px}.brand{text-align:center;border-bottom:2px solid #1768a6;padding-bottom:15px}.brand h1{font-size:25px;margin:0 0 7px;color:#145b91}.brand p{margin:4px 0;font-size:13px}.owner{font-weight:bold;margin-top:8px}.tag{text-align:center;font-weight:bold;letter-spacing:1px;margin:20px 0;color:#145b91}.row{display:grid;grid-template-columns:190px 1fr;gap:12px;padding:10px 6px;border-bottom:1px solid #e2e8f0;font-size:14px}.row b{color:#42536a}.note{font-size:12px;line-height:1.6;margin-top:20px}.foot{text-align:center;margin-top:22px;font-size:12px;color:#526174}@media print{body{margin:0}.receipt{border:1px solid #1768a6;border-radius:0}}</style></head><body><div class="receipt"><div class="brand"><h1>GRAMKENDRA COMPUTERS</h1><p>Near Hospital Mod, Dakbangla Side, Pakribarawan, Nawada, Bihar – 805124</p><p class="owner">Pro:- Rahul Chouhan</p><p>फोन: 7970934403</p></div><div class="tag">APPOINTMENT BOOKING RECEIPT</div>${rows.map(([k,v])=>`<div class="row"><b>${receiptEscape(k)}</b><span>${receiptEscape(v)}</span></div>`).join('')}<p class="note">नोट: यह अपॉइंटमेंट अनुरोध की रसीद है। Appointment Number बुकिंग के समय जारी होता है; केंद्र द्वारा Approved किए जाने पर Approval Date अपडेट होगी। कृपया निर्धारित समय से पहले केंद्र से संपर्क कर पुष्टि कर लें।</p><div class="foot">धन्यवाद! — Gramkendra Computers, Pakribarawan</div></div><script>window.onload=()=>setTimeout(()=>window.print(),350);<\/script></body></html>`);
+ w.document.close();
+}
+function addReceiptButtons(container,data){
+ const wrap=document.createElement('div');wrap.className='receipt-actions';
+ const print=document.createElement('button');print.type='button';print.className='receipt-btn';print.textContent='🖨️ Print Receipt';print.addEventListener('click',()=>printAppointmentReceipt(data,false));
+ const pdf=document.createElement('button');pdf.type='button';pdf.className='receipt-btn pdf';pdf.textContent='📄 Download PDF';pdf.addEventListener('click',()=>printAppointmentReceipt(data,true));
+ wrap.append(print,pdf);container.appendChild(wrap);
+}
+function showBookingLookup(bookingId,mobile,onDone){
+ const cb='gkcCb'+Date.now()+Math.floor(Math.random()*10000);let finished=false;
+ const cleanup=()=>{if(finished)return;finished=true;delete window[cb];const el=document.getElementById(cb);if(el)el.remove();};
+ window[cb]=data=>{cleanup();onDone(data);};
+ const sc=document.createElement('script');sc.id=cb;sc.src=APPOINTMENT_SCRIPT_URL+'?action=lookup&bookingId='+encodeURIComponent(bookingId)+'&mobile='+encodeURIComponent(mobile)+'&callback='+encodeURIComponent(cb);
+ sc.onerror=()=>{cleanup();onDone({ok:false,message:'स्थिति प्राप्त नहीं हो सकी। कुछ देर बाद फिर प्रयास करें।'});};document.body.appendChild(sc);
+ setTimeout(()=>{if(!finished){cleanup();onDone({ok:false,message:'सर्वर से जवाब नहीं मिला। Booking ID सुरक्षित रखें और बाद में स्थिति जाँचें।'});}},12000);
+}
+(function(){
+ const form=document.getElementById('appointmentForm'),status=document.getElementById('apptStatus'),submit=document.getElementById('apptSubmit'),frame=document.getElementById('appointmentResponseFrame');
+ let pending=null,frameTimer=null;
+ frame.addEventListener('load',()=>{if(!pending)return;const job=pending;pending=null;clearTimeout(frameTimer);showBookingLookup(job.bookingId,job.mobile,data=>{
+  submit.disabled=false;submit.textContent='अपॉइंटमेंट Submit करें →';
+  if(data&&data.ok&&data.found){status.className='appt-status show success';status.textContent='बुकिंग अनुरोध सफलतापूर्वक दर्ज हो गया। आपकी Booking ID: '+job.bookingId+' । नीचे से रसीद Print या PDF में सेव करें।';const receipt={bookingId:job.bookingId,name:job.name,mobile:job.mobile,service:job.service,date:job.date,time:job.time,message:job.message,status:data.booking.status||'Pending',appointmentNumber:data.booking.appointmentNumber||'',approvalDate:data.booking.approvalDate||''};addReceiptButtons(status,receipt);document.getElementById('trackBookingId').value=job.bookingId;document.getElementById('trackMobile').value=job.mobile;form.reset();}
+  else{status.className='appt-status show error';status.textContent=(data&&data.message)||'बुकिंग की पुष्टि नहीं हो सकी। कृपया कुछ देर बाद Booking ID और मोबाइल से स्थिति जाँचें: '+job.bookingId;}
+ });});
+ form.addEventListener('submit',e=>{e.preventDefault();if(updateSundayWarning()){status.className='appt-status show error';status.textContent='⚠️ Shop Closed: रविवार को Gramkendra Computers बंद रहता है।';document.getElementById('apptDate').focus();return;}if(!form.reportValidity())return;
+ if(!APPOINTMENT_SCRIPT_URL.startsWith('https://script.google.com/macros/s/')){status.className='appt-status show error';status.textContent='Google Apps Script Web App URL सही से सेट नहीं है।';return;}
+ const bookingId='BK-'+crypto.randomUUID().replace(/-/g,'').toUpperCase();const payload=new FormData(form);payload.append('bookingId',bookingId);const mobile=String(payload.get('mobile')).trim();
+ const postForm=document.createElement('form');postForm.method='POST';postForm.action=APPOINTMENT_SCRIPT_URL;postForm.target='appointmentResponseFrame';postForm.style.display='none';for(const [k,v] of payload.entries()){const i=document.createElement('input');i.type='hidden';i.name=k;i.value=v;postForm.appendChild(i);}document.body.appendChild(postForm);
+ pending={bookingId,mobile,name:String(payload.get('name')||''),service:String(payload.get('service')||''),date:String(payload.get('date')||''),time:String(payload.get('time')||''),message:String(payload.get('message')||'')};submit.disabled=true;submit.textContent='भेजा जा रहा है…';status.className='appt-status show info';status.textContent='आपकी बुकिंग सुरक्षित रूप से भेजी जा रही है…';postForm.submit();setTimeout(()=>postForm.remove(),1500);
+ frameTimer=setTimeout(()=>{if(pending){pending=null;submit.disabled=false;submit.textContent='अपॉइंटमेंट Submit करें →';status.className='appt-status show error';status.textContent='सर्वर से पुष्टि नहीं मिली। कृपया दोबारा स्थिति जाँचें या केंद्र से संपर्क करें।';}},18000);
+ });
+})();
+(function(){
+ const f=document.getElementById('trackingForm'),out=document.getElementById('trackResult'),btn=document.getElementById('trackButton');
+ f.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;const id=document.getElementById('trackBookingId').value.trim().toUpperCase(),mobile=document.getElementById('trackMobile').value.trim();if(!/^BK-[A-F0-9]{32}$/.test(id)){out.className='track-result show error';out.textContent='कृपया सही Booking ID डालें।';return;}btn.disabled=true;btn.textContent='जाँच हो रही है…';out.className='track-result show info';out.textContent='आपकी बुकिंग खोजी जा रही है…';showBookingLookup(id,mobile,data=>{btn.disabled=false;btn.textContent='स्थिति देखें →';if(!data||!data.ok||!data.found){out.className='track-result show error';out.textContent=(data&&data.message)||'इस Booking ID और मोबाइल नंबर से कोई बुकिंग नहीं मिली।';return;}const d=data.booking;out.className='track-result show success';out.replaceChildren();const lines=[['Booking ID',d.bookingId],['सेवा',d.service],['Appointment Date',d.date],['समय',d.time],['स्थिति',d.status],['Appointment Number',d.appointmentNumber||'बुकिंग पर जारी होगा'],['Approval Date',d.approvalDate||'—']];lines.forEach(([k,v])=>{const div=document.createElement('div'),b=document.createElement('b');b.textContent=k+': ';div.append(b,document.createTextNode(v));out.appendChild(div);});addReceiptButtons(out,{bookingId:d.bookingId,name:'—',mobile:mobile,service:d.service,date:d.date,time:d.time,status:d.status,appointmentNumber:d.appointmentNumber||'',approvalDate:d.approvalDate||'',message:'—'});});});
+})();
+</script>
 
 <footer class="foot">© Gramkendra Computers · Pakribarawan, Nawada, Bihar<br>यह एक स्वतंत्र डिजिटल सेवा सूचना पेज है। यह किसी सरकारी विभाग की आधिकारिक वेबसाइट नहीं है। सभी सरकारी आवेदन, पात्रता, शुल्क और अंतिम निर्णय संबंधित विभाग/संस्था के नियमों के अनुसार होंगे।</footer>
 </main>
