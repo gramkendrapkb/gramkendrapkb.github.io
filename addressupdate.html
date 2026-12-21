@@ -1,704 +1,228 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07172d">
+<title>Aadhaar Services | Gramkendra Computers</title>
 <style>
-/* ==========================================
-   GRAMKENDRA COMPUTERS - CSC AADHAAR UCL ADDRESS UPDATE
-   HEADER AND MENU NOT INCLUDED
-   ========================================== */
-#gk-ucl-address {
-  max-width: 1200px;
-  margin: 15px auto;
-  padding: 0 12px;
-  font-family: Arial, sans-serif;
-  color: #19334f;
-}
-#gk-ucl-address * { box-sizing: border-box; }
-#gk-ucl-address button { font-family: inherit; }
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Hind:wght@400;500;600;700&display=swap');
+:root{--navy:#07172d;--navy2:#0d2a4c;--cyan:#39d7ec;--lime:#c8f36b;--ink:#10243d;--muted:#64758b;--bg:#f3f7fb;--line:#dce6ef;--white:#fff;--orange:#ffb15e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans","Hind",sans-serif}button{font:inherit}.wrap{max-width:1440px;margin:auto;padding:0 34px}.topline{height:6px;background:linear-gradient(90deg,#36d7e9,#5377ff 55%,#c8f36b)}
+.brandbar{height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px}.brandmark{height:46px;width:46px;border-radius:14px;background:linear-gradient(145deg,#1be0e8,#315dff);display:grid;place-items:center;color:#06172c;font-weight:900;font-size:20px;box-shadow:0 8px 24px #1c9bc544}.brandname{font-size:15px;font-weight:900;letter-spacing:1.2px}.brandloc{font-size:11px;color:#6c7c91;letter-spacing:1.5px;margin-top:3px}.brandright{display:flex;align-items:center;gap:10px}.status{font-size:11px;color:#456079;border:1px solid #d7e4ee;background:#fff;border-radius:99px;padding:9px 13px}.status i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#31bd81;margin-right:7px}.wahead{background:#0eae76;color:#fff;padding:11px 17px;border-radius:10px;font-size:12px;font-weight:800}
+.hero{position:relative;overflow:hidden;border-radius:25px;min-height:440px;background:radial-gradient(ellipse at 80% 20%,#174c85 0,transparent 35%),linear-gradient(115deg,#06152b 0%,#0b2850 58%,#123e6a 100%);color:#fff;isolation:isolate;box-shadow:0 24px 55px #0a25401c}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 35px,#ffffff06 36px 37px);z-index:-1}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #54d9f32b;border-radius:50%;right:14%;top:-290px;box-shadow:0 0 0 45px #54d9f30a,0 0 0 95px #54d9f308;z-index:-1}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;min-height:440px;align-items:center;padding:42px 48px 38px;gap:18px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#a9f6ff;font-size:11px;letter-spacing:2.1px;font-weight:800;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--lime)}.hero h1{font-size:clamp(36px,4.4vw,61px);line-height:1.05;letter-spacing:-2.4px;margin:20px 0 14px;max-width:630px}.hero h1 em{font-style:normal;color:var(--lime)}.hero p{font-family:"Hind",sans-serif;font-size:17px;line-height:1.75;color:#c5d5e8;max-width:560px;margin:0}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn-main,.btn-ghost{display:inline-flex;align-items:center;gap:9px;padding:13px 18px;border-radius:10px;font-weight:800;font-size:12px}.btn-main{background:var(--lime);color:#102238;box-shadow:0 10px 24px #c8f36b30}.btn-ghost{border:1px solid #ffffff42;color:#fff;background:#ffffff0b}.hero-art{position:relative;min-height:320px;display:flex;align-items:center;justify-content:center}.hero-art img{width:112%;max-width:650px;height:350px;object-fit:cover;object-position:68% center;border-radius:18px;mask-image:linear-gradient(90deg,transparent 0%,#000 13%,#000 100%);opacity:.97}.art-tag{position:absolute;left:0;bottom:15px;background:#0b2442e8;border:1px solid #4bd6e755;border-radius:12px;padding:11px 14px;backdrop-filter:blur(12px);font-size:11px;color:#d9f9ff}.art-tag b{display:block;color:var(--lime);font-size:14px;margin-bottom:2px}
+.quickfacts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:17px 0 54px}.fact{display:flex;align-items:center;gap:13px;padding:16px 19px;background:#fff;border:1px solid var(--line);border-radius:13px}.facticon{height:39px;width:39px;flex:0 0 39px;border-radius:12px;background:#e9faff;color:#087f9c;display:grid;place-items:center;font-size:18px}.fact b{display:block;font-size:12px}.fact small{font-size:11px;color:var(--muted)}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}.kicker{font-size:10px;font-weight:900;letter-spacing:2.3px;color:#008ba5;text-transform:uppercase}.sectionhead h2{font-size:clamp(27px,3vw,38px);letter-spacing:-1.4px;margin:7px 0 0}.sectionhead p{font-family:"Hind";color:var(--muted);margin:0;font-size:14px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{position:relative;text-align:left;border:1px solid var(--line);border-radius:17px;background:#fff;padding:21px 21px 19px;min-height:178px;cursor:pointer;overflow:hidden;transition:.25s ease;box-shadow:0 7px 20px #10243d06}.service:hover{transform:translateY(-5px);border-color:#8edce7;box-shadow:0 18px 35px #0b496015}.service:after{content:"";position:absolute;width:90px;height:90px;border-radius:50%;background:var(--glow,#e6f9fb);right:-35px;top:-37px;transition:.25s}.service:hover:after{transform:scale(1.45)}.service-top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}.service-icon{width:45px;height:45px;border-radius:13px;background:var(--glow,#e6f9fb);display:grid;place-items:center;font-size:22px}.arrow{width:29px;height:29px;border:1px solid #dce6ef;border-radius:50%;display:grid;place-items:center;color:#6c7e92;font-size:15px}.service h3{font-size:16px;margin:18px 0 5px;position:relative;z-index:1}.service p{font-family:"Hind";font-size:12px;color:var(--muted);margin:0;line-height:1.55;position:relative;z-index:1}.service .read{font-size:10px;font-weight:900;letter-spacing:.8px;color:#078aa2;margin-top:14px;display:block;position:relative;z-index:1}
+.notegrid{display:grid;grid-template-columns:1.15fr .85fr;gap:15px;margin:54px 0}.note{border-radius:19px;padding:25px 27px;background:#e8f6fa;border:1px solid #d4edf1;position:relative;overflow:hidden}.note.dark{background:linear-gradient(125deg,#0b1d35,#143b5e);color:#fff;border:0}.note h3{font-size:20px;margin:0 0 9px;letter-spacing:-.4px}.note p{font-family:"Hind";font-size:13px;line-height:1.7;color:#5a7186;margin:0}.note.dark p{color:#c6d7e8}.note .mini{font-size:10px;letter-spacing:1.8px;font-weight:900;color:#008ba5;margin-bottom:10px}.note.dark .mini{color:var(--lime)}.note .watermark{position:absolute;right:17px;bottom:-29px;font-size:120px;opacity:.07;line-height:1}
+.footer{background:#07172d;color:#c7d6e7;margin-top:58px;padding:28px 0}.footerin{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer strong{color:#fff;letter-spacing:1px}.footer small{display:block;color:#849ab2;font-size:11px;margin-top:5px}.footcontact{font-size:12px;text-align:right}
+.modalback{position:fixed;inset:0;background:#061326b8;backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;padding:18px;z-index:99}.modalback.show{display:flex}.modal{width:min(680px,100%);max-height:88vh;overflow:auto;background:#fff;border-radius:21px;box-shadow:0 30px 90px #0005;animation:rise .22s ease}.modalhead{padding:23px 25px 18px;background:linear-gradient(120deg,#07172d,#123b62);color:#fff;position:relative}.modalhead .micon{font-size:25px}.modalhead h2{margin:8px 40px 4px 0;font-size:24px}.modalhead p{font-family:"Hind";font-size:12px;color:#c5d7e8;margin:0}.close{position:absolute;right:17px;top:17px;border:1px solid #ffffff55;background:#ffffff12;color:#fff;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer}.modalbody{padding:22px 25px 25px}.modalbody h3{font-size:13px;margin:0 0 11px;color:#087f9c;letter-spacing:.7px;text-transform:uppercase}.doclist{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}.doclist li{position:relative;padding:10px 12px 10px 36px;border:1px solid #e5edf3;border-radius:10px;font-family:"Hind";font-size:13px;line-height:1.5}.doclist li:before{content:"✓";position:absolute;left:12px;top:9px;width:17px;height:17px;border-radius:50%;display:grid;place-items:center;background:#e4f8ed;color:#15955b;font-size:11px;font-weight:900}.alert{background:#fff7e9;border-left:3px solid #f2a33b;border-radius:8px;padding:12px 14px;font-family:"Hind";font-size:12px;line-height:1.6;color:#6d4a1c}.modalfoot{padding:0 25px 23px}.modalfoot a{display:inline-flex;background:#0eae76;color:#fff;padding:11px 15px;border-radius:9px;font-size:12px;font-weight:800}
+@keyframes rise{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+@media(max-width:900px){.wrap{padding:0 20px}.hero-inner{grid-template-columns:1fr  .8fr;padding:35px 28px}.hero-art img{height:300px}.services{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.wrap{padding:0 14px}.brandbar{height:70px}.brandmark{width:40px;height:40px}.brandname{font-size:13px}.brandloc{font-size:9px}.status{display:none}.wahead{padding:10px 12px;font-size:10px}.hero{border-radius:18px}.hero-inner{display:block;padding:30px 22px 18px}.hero h1{font-size:39px;letter-spacing:-1.7px}.hero p{font-size:15px}.hero-art{min-height:190px;margin-top:12px}.hero-art img{height:205px;width:110%;object-position:70% center}.art-tag{left:2px;bottom:2px}.quickfacts{grid-template-columns:1fr;gap:8px;margin-bottom:42px}.fact{padding:11px 13px}.sectionhead{display:block}.sectionhead p{margin-top:7px}.services{grid-template-columns:1fr 1fr;gap:9px}.service{padding:15px 13px;min-height:170px}.service h3{font-size:14px;margin-top:15px}.service p{font-size:11px}.service-icon{width:39px;height:39px}.notegrid{grid-template-columns:1fr;margin:42px 0}.footerin{display:block}.footcontact{text-align:left;margin-top:14px}.modalhead,.modalbody{padding-left:18px;padding-right:18px}.modalfoot{padding-left:18px}.modalhead h2{font-size:21px}}
+@media(max-width:390px){.services{grid-template-columns:1fr}.service{min-height:145px}.hero h1{font-size:34px}}
 
-/* HERO BANNER */
-#gk-ucl-address .hero {
-  background: linear-gradient(115deg, #0f3460, #16697a);
-  color: white;
-  padding: 28px 18px;
-  text-align: center;
-  border-radius: 15px;
-  box-shadow: 0 5px 18px #0f346025;
-}
-#gk-ucl-address .hero-badge {
-  display: inline-block;
-  background: #ff9f1c;
-  color: #111;
-  font-weight: bold;
-  font-size: 11px;
-  padding: 5px 14px;
-  border-radius: 20px;
-  margin-bottom: 10px;
-  letter-spacing: 0.5px;
-}
-#gk-ucl-address .hero h1 { font-size: 25px; margin: 0 0 8px; }
-#gk-ucl-address .hero p { font-size: 13px; line-height: 1.7; color: #e6f4f1; margin: 4px 0; }
-#gk-ucl-address .hero-tag {
-  display: inline-block;
-  margin-top: 12px;
-  padding: 7px 16px;
-  border: 1px solid #ffffff55;
-  border-radius: 30px;
-  background: #ffffff15;
-  font-size: 12px;
-}
+/* Appointment booking and tracking additions from home.html */
+/* Appointment booking popup */
+.appointment-trigger{cursor:pointer;border:0;font-family:inherit}
+.appointment-trigger.quick{color:var(--ink);text-align:left;width:100%;font:inherit;cursor:pointer}
+.appt-overlay{position:fixed;inset:0;background:rgba(5,18,35,.72);display:none;align-items:center;justify-content:center;padding:16px;z-index:9999;backdrop-filter:blur(5px)}
+.appt-overlay.show{display:flex}
+.appt-modal{width:min(100%,520px);max-height:92vh;overflow:auto;background:#fff;border-radius:18px;box-shadow:0 24px 70px #0005;position:relative;padding:22px}
+.appt-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:16px}
+.appt-top h2{font-size:21px;color:var(--navy);margin:0 0 5px}
+.appt-top p{font-size:10px;color:var(--muted);margin:0;line-height:1.5}
+.appt-close{border:0;background:#edf2f7;color:#30445e;width:34px;height:34px;border-radius:50%;font-size:21px;cursor:pointer;flex-shrink:0}
+.appt-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.appt-field{display:flex;flex-direction:column;gap:6px}
+.appt-field.full{grid-column:1/-1}
+.appt-field label{font-size:10px;font-weight:800;color:#263b56}
+.appt-field input,.appt-field select,.appt-field textarea{width:100%;border:1px solid #dce4ed;border-radius:9px;padding:11px 12px;font:12px Arial,sans-serif;color:#17243b;background:#fbfcfe;outline:none}
+.appt-field input:focus,.appt-field select:focus,.appt-field textarea:focus{border-color:#2584bd;box-shadow:0 0 0 3px #2584bd18}
+.appt-field textarea{resize:vertical;min-height:72px}
+.appt-date-warning{display:none;margin-top:2px;padding:8px 10px;border-radius:8px;background:#fff0ee;color:#a43a2d;border:1px solid #f4c5bf;font-size:10px;line-height:1.45;font-weight:700}
+.appt-date-warning.show{display:block}
+.appt-submit{grid-column:1/-1;border:0;border-radius:10px;padding:13px;background:linear-gradient(120deg,#1768a6,#1594a9);color:#fff;font-size:12px;font-weight:900;cursor:pointer}
+.appt-submit:disabled{opacity:.6;cursor:wait}
+.appt-note{grid-column:1/-1;color:#718096;font-size:9px;line-height:1.5;margin:0}
+.appt-status{display:none;grid-column:1/-1;border-radius:9px;padding:10px;font-size:11px;line-height:1.5}
+.appt-status.show{display:block}.appt-status.info{background:#eef6ff;color:#17558a}.appt-status.success{background:#e9f8f0;color:#116b47}.appt-status.error{background:#fff0ee;color:#a43a2d}
+@media(max-width:520px){.appt-modal{padding:17px}.appt-form{grid-template-columns:1fr}.appt-field.full,.appt-submit,.appt-note,.appt-status{grid-column:1}}
 
-/* PRACHAR / ADVERTISEMENT BANNER SPACE */
-#gk-ucl-address .ad-space-section {
-  margin: 18px 0;
-  background: #ffffff;
-  border: 1px solid #dce6f0;
-  border-radius: 12px;
-  padding: 14px;
-  box-shadow: 0 3px 10px #00000008;
-}
-#gk-ucl-address .ad-label {
-  font-size: 11px;
-  color: #6c8299;
-  font-weight: bold;
-  margin-bottom: 8px;
-  display: flex;
-  justify-content: space-between;
-}
-#gk-ucl-address .ad-banner-slot {
-  width: 100%;
-  min-height: 180px;
-  border: 2px dashed #8ab4d8;
-  background: #f4f9fd;
-  border-radius: 10px;
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: #4a6b88;
-}
-#gk-ucl-address .ad-banner-slot img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  position: absolute;
-  inset: 0;
-}
-#gk-ucl-address .ad-placeholder-text {
-  padding: 15px;
-  font-size: 13px;
-  line-height: 1.7;
-}
 
-/* NOTICE BOX */
-#gk-ucl-address .notice {
-  background: #fff9eb;
-  border-left: 5px solid #f59e0b;
-  padding: 13px 15px;
-  margin: 15px 0;
-  border-radius: 8px;
-  font-size: 13px;
-  line-height: 1.8;
-  color: #5c4314;
-}
+/* Appointment status tracking */
+.tracking-panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:0 4px 16px #142d4d07}
+.track-form{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end}
+.track-field{display:flex;flex-direction:column;gap:6px}
+.track-field label{font-size:10px;font-weight:800;color:#263b56}
+.track-field input{width:100%;border:1px solid #dce4ed;border-radius:9px;padding:11px 12px;font:12px Arial,sans-serif;background:#fbfcfe}
+.track-button{border:0;border-radius:9px;padding:12px 17px;background:linear-gradient(120deg,#1768a6,#1594a9);color:#fff;font-size:11px;font-weight:900;cursor:pointer}
+.track-result{display:none;margin-top:12px;padding:12px;border-radius:10px;font-size:11px;line-height:1.7}
+.track-result.show{display:block}.track-result.info{background:#eef6ff;color:#17558a}.track-result.success{background:#e9f8f0;color:#116b47}.track-result.error{background:#fff0ee;color:#a43a2d}
+.track-result b{color:inherit}
+.receipt-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.receipt-btn{border:0;border-radius:8px;padding:9px 13px;background:#1768a6;color:#fff;font-size:11px;font-weight:800;cursor:pointer}
+.receipt-btn.pdf{background:#14784f}
+@media(max-width:650px){.track-form{grid-template-columns:1fr}.track-button{width:100%}}
 
-/* SECTION HEADING */
-#gk-ucl-address .section-heading {
-  text-align: center;
-  margin: 28px 0 15px;
-}
-#gk-ucl-address .section-heading h2 { font-size: 21px; color: #123c69; margin: 0 0 6px; }
-#gk-ucl-address .section-heading p { font-size: 13px; color: #6e8196; margin: 0; }
 
-/* SERVICE CARDS */
-#gk-ucl-address .service-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 13px;
-}
-#gk-ucl-address .service-card {
-  width: 100%;
-  background: white;
-  border: 1px solid #e1eaf2;
-  border-radius: 12px;
-  padding: 15px;
-  cursor: pointer;
-  transition: 0.25s;
-  box-shadow: 0 3px 12px #173c5e09;
-  text-align: left;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-#gk-ucl-address .service-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 20px #173c5e19;
-  border-color: #7cc0e8;
-}
-#gk-ucl-address .card-top {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  margin-bottom: 10px;
-}
-#gk-ucl-address .service-icon {
-  height: 42px;
-  width: 42px;
-  min-width: 42px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 10px;
-  background: #e6f4f1;
-  font-size: 22px;
-}
-#gk-ucl-address .service-card h4 { font-size: 14px; color: #143a5e; margin: 0; line-height: 1.4; }
-#gk-ucl-address .service-card p { color: #697d94; font-size: 12px; line-height: 1.6; margin: 0; }
-#gk-ucl-address .more {
-  display: flex;
-  justify-content: space-between;
-  margin-top: 12px;
-  font-size: 12px;
-  font-weight: bold;
-  color: #16697a;
-}
-
-/* PROCESS STEPS */
-#gk-ucl-address .steps-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-  margin-top: 12px;
-}
-#gk-ucl-address .step-box {
-  background: white;
-  border: 1px solid #e2ecf4;
-  border-radius: 11px;
-  padding: 15px 12px;
-  text-align: center;
-}
-#gk-ucl-address .step-num {
-  width: 30px;
-  height: 30px;
-  background: #0f3460;
-  color: white;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 13px;
-  font-weight: bold;
-  margin-bottom: 9px;
-}
-#gk-ucl-address .step-box h4 { font-size: 13px; margin: 0 0 6px; color: #143a5e; }
-#gk-ucl-address .step-box p { font-size: 11.5px; color: #6b7f94; margin: 0; line-height: 1.6; }
-
-/* INFO & FEE TABLE */
-#gk-ucl-address .info-card {
-  background: white;
-  border: 1px solid #e1eaf2;
-  border-radius: 12px;
-  padding: 16px;
-  margin-top: 16px;
-}
-#gk-ucl-address .info-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 13px;
-}
-#gk-ucl-address .info-table td {
-  padding: 10px 8px;
-  border-bottom: 1px solid #edf2f7;
-}
-#gk-ucl-address .info-table tr:last-child td { border-bottom: none; }
-#gk-ucl-address .info-table td:first-child { font-weight: bold; color: #143a5e; width: 42%; }
-
-/* AUTHORIZED BANNERS & GALLERY */
-#gk-ucl-address .media-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 13px;
-}
-#gk-ucl-address .media-card {
-  background: white;
-  border: 1px solid #e1eaf2;
-  padding: 10px;
-  border-radius: 11px;
-}
-#gk-ucl-address .media-card h4 { font-size: 13px; margin: 4px 0 9px; color: #143a5e; }
-#gk-ucl-address .photo-slot {
-  height: 165px;
-  border: 2px dashed #a8bfd5;
-  background: #f3f8fd;
-  border-radius: 8px;
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: #58738e;
-}
-#gk-ucl-address .photo-slot img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  position: absolute;
-  inset: 0;
-}
-#gk-ucl-address .photo-slot span { padding: 10px; font-size: 12px; line-height: 1.6; }
-
-/* OFFICIAL PORTALS */
-#gk-ucl-address .portal-box {
-  background: white;
-  padding: 16px;
-  border: 1px solid #e1eaf2;
-  border-radius: 12px;
-  margin-top: 18px;
-}
-#gk-ucl-address .portal-box h3 { text-align: center; font-size: 16px; color: #143a5e; margin: 0 0 12px; }
-#gk-ucl-address .portal-links {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
-}
-#gk-ucl-address .portal-link {
-  display: block;
-  text-decoration: none;
-  text-align: center;
-  background: #eef6fb;
-  border: 1px solid #d6e7f5;
-  color: #124873;
-  padding: 11px 8px;
-  border-radius: 8px;
-  font-size: 12px;
-  font-weight: bold;
-  line-height: 1.5;
-}
-#gk-ucl-address .portal-link:hover { background: #dfeef9; }
-
-/* GUIDELINES */
-#gk-ucl-address .security {
-  background: #f0f7ff;
-  border: 1px solid #cbe0f5;
-  padding: 15px;
-  border-radius: 10px;
-  margin-top: 18px;
-}
-#gk-ucl-address .security h3 { font-size: 15px; color: #123c69; margin: 0 0 8px; }
-#gk-ucl-address .security p { font-size: 12.5px; line-height: 1.9; color: #36526e; margin: 0; }
-
-/* CONTACT */
-#gk-ucl-address .contact {
-  background: linear-gradient(110deg, #0f3460, #16697a);
-  border-radius: 13px;
-  padding: 22px 15px;
-  margin-top: 20px;
-  text-align: center;
-  color: white;
-}
-#gk-ucl-address .contact h2 { font-size: 20px; margin: 0 0 8px; }
-#gk-ucl-address .contact p { font-size: 13px; line-height: 1.8; color: #e4f2f7; margin: 0; }
-#gk-ucl-address .contact-buttons {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 14px;
-}
-#gk-ucl-address .contact-btn {
-  padding: 11px 20px;
-  border-radius: 7px;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: bold;
-}
-#gk-ucl-address .call-btn { background: white; color: #0f3460; }
-#gk-ucl-address .whatsapp-btn { background: #19a95e; color: white; }
-
-#gk-ucl-address .footer {
-  text-align: center;
-  padding: 16px 5px;
-  font-size: 12px;
-  color: #718297;
-  line-height: 1.7;
-}
-
-/* POPUP MODAL */
-#gk-ucl-addr-modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  z-index: 999999;
-  background: #07182bdc;
-  justify-content: center;
-  align-items: center;
-  padding: 13px;
-}
-#gk-ucl-addr-modal .modal-box {
-  width: 100%;
-  max-width: 480px;
-  max-height: 85vh;
-  overflow-y: auto;
-  background: white;
-  border-radius: 13px;
-  box-shadow: 0 15px 50px #00000050;
-}
-#gk-ucl-addr-modal .modal-head {
-  position: sticky;
-  top: 0;
-  background: linear-gradient(110deg, #0f3460, #16697a);
-  color: white;
-  padding: 14px 15px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-#gk-ucl-addr-modal .modal-head h3 { font-size: 16px; margin: 0; }
-#gk-ucl-addr-modal .modal-close {
-  width: 30px;
-  height: 30px;
-  border: 0;
-  border-radius: 50%;
-  background: #ffffff25;
-  color: white;
-  font-size: 20px;
-  cursor: pointer;
-}
-#gk-ucl-addr-modal .modal-body { padding: 16px; }
-#gk-ucl-addr-modal .modal-desc { font-size: 13px; color: #546b82; line-height: 1.7; margin: 0 0 12px; }
-#gk-ucl-addr-modal .modal-list { padding-left: 18px; color: #3d546b; font-size: 12.5px; line-height: 1.9; margin: 0 0 12px; }
-#gk-ucl-addr-modal .modal-note {
-  background: #fff7e8;
-  border-left: 4px solid #f59e0b;
-  padding: 10px;
-  border-radius: 5px;
-  font-size: 12px;
-  line-height: 1.7;
-  color: #78551c;
-}
-#gk-ucl-addr-modal .modal-whatsapp {
-  display: block;
-  text-align: center;
-  background: #168451;
-  color: white;
-  padding: 11px;
-  border-radius: 7px;
-  text-decoration: none;
-  margin-top: 13px;
-  font-size: 13px;
-  font-weight: bold;
-}
-
-/* RESPONSIVE */
-@media (max-width: 768px) {
-  #gk-ucl-address .service-grid { grid-template-columns: repeat(2, 1fr); }
-  #gk-ucl-address .steps-grid { grid-template-columns: repeat(2, 1fr); }
-  #gk-ucl-address .media-grid { grid-template-columns: repeat(2, 1fr); }
-  #gk-ucl-address .portal-links { grid-template-columns: repeat(2, 1fr); }
-}
-@media (max-width: 480px) {
-  #gk-ucl-address .hero h1 { font-size: 20px; }
-  #gk-ucl-address .service-grid { grid-template-columns: 1fr; }
-  #gk-ucl-address .steps-grid { grid-template-columns: 1fr; }
-  #gk-ucl-address .media-grid { grid-template-columns: 1fr; }
-  #gk-ucl-address .portal-links { grid-template-columns: 1fr; }
-}
 </style>
-
-<!-- ===================================
-     CSC AADHAAR UCL ADDRESS UPDATE START
-     =================================== -->
-<div id="gk-ucl-address">
-
-  <!-- HERO SECTION -->
-  <section class="hero">
-    <div class="hero-badge">CSC AADHAAR UCL • DEMOGRAPHIC UPDATE CENTER</div>
-    <h1>AADHAAR ADDRESS UPDATE</h1>
-    <p>आधार कार्ड में नया पता (Address) अपडेट करें — वैध Proof of Address (PoA) दस्तावेज के साथ</p>
-    <p>बैंक खाता, गैस कनेक्शन, पासपोर्ट, राशन कार्ड और सरकारी योजनाओं के लिए सही पता आवश्यक है</p>
-    <div class="hero-tag">GRAMKENDRA COMPUTERS • PAKRIBARAWAN, NAWADA, BIHAR</div>
-  </section>
-
-  <!-- PRACHAR / ADVERTISEMENT BANNER SLOT -->
-  <div class="ad-space-section">
-    <div class="ad-label">
-      <span>📢 विशेष सूचना एवं प्रचार बैनर (Advertisement / Notice)</span>
-      <span>Gramkendra Computers</span>
-    </div>
-    <div class="ad-banner-slot">
-      <!-- अपनी प्रचार फोटो का सही पथ (Path) नीचे src में डालें -->
-      <img src="images/gk-address-update-banner.jpg" alt="Gramkendra Computers Aadhaar Address Update Banner" onerror="this.style.display='none'">
-      <div class="ad-placeholder-text">
-        <strong>🖼️ यहाँ अपना प्रचार पोस्टर / विज्ञापन बैनर लगाएँ</strong><br>
-        फाइल का नाम: <code>images/gk-address-update-banner.jpg</code> (Recommended Size: 1200x300 px)
-      </div>
-    </div>
-  </div>
-
-  <!-- IMPORTANT NOTICE -->
-  <div class="notice">
-    <strong>⚠️ आवश्यक सूचना:</strong> आधार कार्ड में पता (Address) बदलवाने के लिए आवेदक (Applicant) का स्वयं केंद्र पर उपस्थित होना तथा UIDAI द्वारा मान्य मूल Proof of Address (PoA) दस्तावेज लाना अनिवार्य है। दस्तावेज पर आवेदक का नाम और नया पता स्पष्ट रूप से अंकित होना चाहिए।
-  </div>
-
-  <!-- SERVICES SECTION -->
-  <div class="section-heading">
-    <h2>🏠 Aadhaar Address Update Options</h2>
-    <p>CSC Aadhaar UCL के माध्यम से उपलब्ध पता सुधार एवं अपडेट विकल्प</p>
-  </div>
-
-  <div class="service-grid">
-    <button class="service-card" onclick="GKUCLAddress.open('poa-update')">
-      <div>
-        <div class="card-top">
-          <div class="service-icon">📄</div>
-          <h4>PoA Document Address Update</h4>
+</head>
+<body>
+<div class="topline"></div>
+<div class="wrap">
+  <!-- Existing website menu remains outside this page. -->
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">Digital identity assistance</div>
+          <h1>आपका आधार,<br><em>आपकी पहचान।</em></h1>
+          <p>आधार से जुड़ी demographic update सेवाओं की जानकारी, जरूरी दस्तावेज और सही प्रक्रिया — एक ही जगह पर।</p>
+          <div class="hero-actions"><a class="btn-main" href="#services">सेवाएँ देखें <span>↘</span></a><a class="btn-ghost" href="https://wa.me/918084866606" target="_blank" rel="noopener">सहायता के लिए संपर्क करें ↗</a><button class="btn-main appointment-trigger" type="button" onclick="openAppointment()">📅 Appointment Book करें</button></div>
         </div>
-        <p>वैध निवास प्रमाण पत्र (जैसे निवास प्रमाण, पासपोर्ट, बैंक पासबुक आदि) से पता बदलवाएँ।</p>
-      </div>
-      <div class="more"><span>दस्तावेज और नियम देखें</span><span>›</span></div>
-    </button>
-
-    <button class="service-card" onclick="GKUCLAddress.open('care-of')">
-      <div>
-        <div class="card-top">
-          <div class="service-icon">👨‍👩‍👦</div>
-          <h4>C/O (Care Of) & House Details</h4>
+        <div class="hero-art">
+          <!-- Replace this image later: images/aadhaar-service-hero.jpg -->
+          <img src="images/aadhaar-service-hero.jpg" alt="Aadhaar service assistance illustration" onerror="this.style.display='none'">
+          <div class="art-tag"><b>GRAMKENDRA COMPUTERS</b>Authorised service guidance · Pakribarawan</div>
         </div>
-        <p>पिता/पति का नाम (C/O), मकान नंबर, गली, मोहल्ला, वार्ड, पोस्ट और पिनकोड दुरुस्त करवाएँ।</p>
       </div>
-      <div class="more"><span>अधिक जानकारी</span><span>›</span></div>
-    </button>
+    </section>
 
-    <button class="service-card" onclick="GKUCLAddress.open('address-status')">
-      <div>
-        <div class="card-top">
-          <div class="service-icon">🧾</div>
-          <h4>URN Slip & Status Guidance</h4>
-        </div>
-        <p>आवेदन के बाद मिलने वाली URN रसीद और ऑनलाइन Status जांचने की जानकारी।</p>
+    <section class="quickfacts" aria-label="Service highlights">
+      <div class="fact"><div class="facticon">⌖</div><div><b>स्थानीय सहायता केंद्र</b><small>Pakribarawan, Nawada, Bihar</small></div></div>
+      <div class="fact"><div class="facticon">▤</div><div><b>दस्तावेज़ पहले जाँचें</b><small>हर सेवा के लिए अलग requirements</small></div></div>
+      <div class="fact"><div class="facticon">◉</div><div><b>सुरक्षित प्रक्रिया</b><small>OTP और biometric खुद verify करें</small></div></div>
+    </section>
+
+    <section id="services">
+      <div class="sectionhead"><div><div class="kicker">Explore services / 01</div><h2>आधार सेवाएँ</h2></div><p>किसी सेवा पर क्लिक करें और जरूरी दस्तावेज देखें।</p></div>
+      <div class="services">
+        <button class="service" style="--glow:#e2f7ff" data-key="address"><span class="service-top"><span class="service-icon">⌖</span><span class="arrow">↗</span></span><h3>Address Update</h3><p>आधार में वर्तमान पता अपडेट कराने के लिए।</p><span class="read">DOCUMENT CHECK →</span></button>
+        <button class="service" style="--glow:#e8f9ee" data-key="mobile"><span class="service-top"><span class="service-icon">▣</span><span class="arrow">↗</span></span><h3>Mobile Update</h3><p>नया या बदला हुआ मोबाइल नंबर लिंक कराने के लिए।</p><span class="read">DOCUMENT CHECK →</span></button>
+        <button class="service" style="--glow:#fff3e5" data-key="email"><span class="service-top"><span class="service-icon">✉</span><span class="arrow">↗</span></span><h3>Email ID Update</h3><p>आधार में ईमेल आईडी दर्ज या अपडेट कराने के लिए।</p><span class="read">DOCUMENT CHECK →</span></button>
+        <button class="service" style="--glow:#f0eaff" data-key="poi"><span class="service-top"><span class="service-icon">▤</span><span class="arrow">↗</span></span><h3>POI &amp; POA Update</h3><p>पहचान और पते के प्रमाण से जुड़ी जानकारी।</p><span class="read">DOCUMENT CHECK →</span></button>
+        <button class="service" style="--glow:#fff0f0" data-key="lost"><span class="service-top"><span class="service-icon">⌕</span><span class="arrow">↗</span></span><h3>खोया आधार खोजने में सहायता</h3><p>Aadhaar number या EID वापस पाने की जानकारी।</p><span class="read">HELP &amp; PROCESS →</span></button>
+        <button class="service" style="--glow:#e7f5ff" data-key="security"><span class="service-top"><span class="service-icon">⛨</span><span class="arrow">↗</span></span><h3>आधार सुरक्षा मार्गदर्शन</h3><p>OTP, biometric और Aadhaar misuse से बचाव।</p><span class="read">SAFETY TIPS →</span></button>
       </div>
-      <div class="more"><span>विवरण देखें</span><span>›</span></div>
-    </button>
-  </div>
+    </section>
 
-  <!-- PROCESS STEPS -->
-  <div class="section-heading">
-    <h2>⚙️ पता अपडेट करने की प्रक्रिया</h2>
-    <p>केंद्र पर आने के बाद केवल 4 आसान चरणों में आवेदन पूरा होता है</p>
-  </div>
+<section class="tracking-panel" id="appointment-tracking">
+ <div class="head"><div><small>BOOKING STATUS</small><h2>🔎 Appointment Status Check</h2><p>अपना Booking ID और वही मोबाइल नंबर डालकर बुकिंग की स्थिति देखें।</p></div></div>
+ <form class="track-form" id="trackingForm">
+  <div class="track-field"><label for="trackBookingId">Booking ID</label><input id="trackBookingId" type="text" placeholder="उदाहरण: BK-ABC123..." maxlength="40" required></div>
+  <div class="track-field"><label for="trackMobile">रजिस्टर्ड मोबाइल नंबर</label><input id="trackMobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" required></div>
+  <button class="track-button" id="trackButton" type="submit">स्थिति देखें →</button>
+ </form>
+ <div class="track-result" id="trackResult" role="status" aria-live="polite"></div>
+ <p class="appt-note">Booking ID बुकिंग अनुरोध जमा होने के बाद दिखेगी। Appointment Number बुकिंग होते ही जारी होगा; Approval Date केंद्र द्वारा Approved करने पर भरेगी।</p>
+</section>
 
-  <div class="steps-grid">
-    <div class="step-box">
-      <div class="step-num">1</div>
-      <h4>आधार व PoA दस्तावेज दें</h4>
-      <p>अपना आधार नंबर और मान्य Proof of Address (PoA) दस्तावेज ऑपरेटर को दिखाएं।</p>
-    </div>
-    <div class="step-box">
-      <div class="step-num">2</div>
-      <h4>नया पता दर्ज व मिलान</h4>
-      <p>दस्तावेज के अनुसार नया पता फीड होगा और आप स्क्रीन/प्रिंट पर विवरण जांचेंगे।</p>
-    </div>
-    <div class="step-box">
-      <div class="step-num">3</div>
-      <h4>Biometric Verification</h4>
-      <p>आवेदक के अंगूठे/उंगली (Fingerprint) या आईरिस (Iris) से पहचान सत्यापित होगी।</p>
-    </div>
-    <div class="step-box">
-      <div class="step-num">4</div>
-      <h4>Acknowledgement Slip</h4>
-      <p>आवेदन पूरा होने पर URN नंबर वाली रसीद (Slip) प्राप्त करें और सुरक्षित रखें।</p>
-    </div>
-  </div>
-
-  <!-- FEE & TIMELINE TABLE -->
-  <div class="section-heading">
-    <h2>📋 शुल्क, दस्तावेज और समय-सीमा</h2>
-    <p>UIDAI द्वारा निर्धारित मानक जानकारी</p>
-  </div>
-
-  <div class="info-card">
-    <table class="info-table">
-      <tr>
-        <td>आवश्यक दस्तावेज (PoA)</td>
-        <td>UIDAI द्वारा मान्य Proof of Address (जैसे निवास प्रमाण पत्र, पासपोर्ट, बैंक पासबुक आदि) साथ लाएं।</td>
-      </tr>
-      <tr>
-        <td>आवेदक की उपस्थिति</td>
-        <td>स्वयं उपस्थित होना अनिवार्य (Biometric Authentication के लिए)।</td>
-      </tr>
-      <tr>
-        <td>सरकारी निर्धारित शुल्क (Fee)</td>
-        <td>₹50/- (डेमोग्राफिक अपडेट के लिए UIDAI निर्धारित शुल्क)।</td>
-      </tr>
-      <tr>
-        <td>अपडेट होने का समय</td>
-        <td>सामान्यतः 3 से 7 कार्यदिवस (अधिकतम 30 दिन तक UIDAI प्रक्रिया अनुसार)।</td>
-      </tr>
-    </table>
-  </div>
-
-  <!-- UIDAI / CSC AUTHORIZED BANNERS & CENTER PHOTOS -->
-  <div class="section-heading">
-    <h2>🏛️ UIDAI / CSC अधिकृत बैनर एवं केंद्र</h2>
-    <p>CSC Aadhaar UCL सेंटर की आधिकारिक झलक</p>
-  </div>
-
-  <div class="media-grid">
-    <div class="media-card">
-      <h4>🛡️ UIDAI / CSC UCL अधिकृत बैनर</h4>
-      <div class="photo-slot">
-        <img src="images/uidai-csc-ucl-banner.jpg" alt="UIDAI CSC UCL Authorized Banner" onerror="this.style.display='none'">
-        <span>यहाँ UIDAI / CSC UCL का आधिकारिक रेट लिस्ट व बैनर लगाएँ<br><small>images/uidai-csc-ucl-banner.jpg</small></span>
-      </div>
-    </div>
-
-    <div class="media-card">
-      <h4>🏢 Gramkendra Computers सेंटर</h4>
-      <div class="photo-slot">
-        <img src="images/gk-ucl-shop.jpg" alt="Gramkendra Computers Center" onerror="this.style.display='none'">
-        <span>यहाँ अपने CSC सेंटर की फोटो लगाएँ<br><small>images/gk-ucl-shop.jpg</small></span>
-      </div>
-    </div>
-
-    <div class="media-card">
-      <h4>🖥️ Aadhaar UCL काउंटर</h4>
-      <div class="photo-slot">
-        <img src="images/gk-ucl-counter.jpg" alt="Aadhaar UCL Counter" onerror="this.style.display='none'">
-        <span>यहाँ Biometric / UCL काउंटर की फोटो लगाएँ<br><small>images/gk-ucl-counter.jpg</small></span>
-      </div>
-    </div>
-  </div>
-
-  <!-- OFFICIAL PORTAL LINKS -->
-  <div class="portal-box">
-    <h3>🌐 महत्वपूर्ण आधिकारिक पोर्टल (Official Links)</h3>
-    <div class="portal-links">
-      <a class="portal-link" href="https://myaadhaar.uidai.gov.in/" target="_blank" rel="noopener">🆔 myAadhaar Portal<br>Status व Download</a>
-      <a class="portal-link" href="https://myaadhaar.uidai.gov.in/CheckAadhaarStatus" target="_blank" rel="noopener">🔍 Check Update Status<br>URN नंबर से स्थिति देखें</a>
-      <a class="portal-link" href="https://uidai.gov.in/images/commiss/uidai_supported_documents_list.pdf" target="_blank" rel="noopener">📄 UIDAI Document List<br>मान्य दस्तावेजों की सूची</a>
-    </div>
-  </div>
-
-  <!-- CUSTOMER GUIDELINES -->
-  <div class="security">
-    <h3>🔐 ग्राहकों के लिए महत्वपूर्ण निर्देश</h3>
-    <p>
-      • पता अपडेट कराने के लिए केवल UIDAI की मान्य दस्तावेज सूची के अनुसार ही Proof of Address साथ लाएं।<br>
-      • दस्तावेज पर नाम और पता साफ दिखना चाहिए; फटे या अधूरे दस्तावेज मान्य नहीं होते।<br>
-      • अपडेट कराने के बाद ऑपरेटर से प्रिंटेड रसीद (Acknowledgement Slip) अवश्य लें।<br>
-      • अपडेट पूरा होने के बाद myAadhaar पोर्टल से नया आधार डाउनलोड कर विवरण जांच लें।
-    </p>
-  </div>
-
-  <!-- CONTACT SECTION -->
-  <section class="contact">
-    <h2>GRAMKENDRA COMPUTERS</h2>
-    <p>
-      CSC AADHAAR UCL • DEMOGRAPHIC UPDATE CENTER<br>
-      Aadhaar Address Update • PoA Verification • Print & Status Check<br>
-      Near Hospital Mod, Dakbangla Side, Pakribarawan, Nawada, Bihar – 805124
-    </p>
-    <div class="contact-buttons">
-      <a href="tel:7970934403" class="contact-btn call-btn">📞 Call Now: 7970934403</a>
-      <a href="https://wa.me/917970934403?text=Namaste%2C%20mujhe%20Aadhaar%20card%20mein%20Address%20update%20karwana%20hai." target="_blank" rel="noopener" class="contact-btn whatsapp-btn">💬 WhatsApp पर संपर्क करें</a>
-    </div>
-  </section>
-
-  <div class="footer">
-    © 2026 Gramkendra Computers. All Rights Reserved.<br>
-    CSC Digital Seva Kendra • Aadhaar UCL Address Update Service
-  </div>
-
+    <section class="notegrid">
+      <article class="note dark"><div class="mini">BE AWARE / 02</div><h3>फर्जी आधार केंद्रों से सावधान रहें।</h3><p>आधार से जुड़ा काम हमेशा अधिकृत केंद्र या UIDAI के आधिकारिक माध्यम से ही कराएँ। किसी अनजान व्यक्ति को OTP, बायोमेट्रिक या निजी जानकारी न दें।</p><div class="watermark">盾</div></article>
+      <article class="note"><div class="mini">NEED ASSISTANCE / 03</div><h3>दस्तावेज़ को लेकर उलझन है?</h3><p>केंद्र आने से पहले अपनी सेवा और दस्तावेज़ की जानकारी WhatsApp पर पूछ सकते हैं। अंतिम स्वीकृति UIDAI के नियमों और सत्यापन पर निर्भर करती है।</p><div style="margin-top:17px"><a class="btn-main" style="background:#0eae76;color:#fff" href="https://chat.whatsapp.com/BH9iBsH39ZWLPD54QJSiZX?s=cl&p=a&iam=2" target="_blank" rel="noopener">WhatsApp पर पूछें ↗</a></div></article>
+    </section>
+  </main>
 </div>
-<!-- ===================================
-     CSC AADHAAR UCL ADDRESS UPDATE END
-     =================================== -->
 
-<!-- DETAIL POPUP MODAL -->
-<div id="gk-ucl-addr-modal" onclick="GKUCLAddress.outside(event)">
-  <div class="modal-box">
-    <div class="modal-head">
-      <h3 id="gkua-title">Service Details</h3>
-      <button class="modal-close" onclick="GKUCLAddress.close()">×</button>
-    </div>
-    <div class="modal-body">
-      <p class="modal-desc" id="gkua-desc"></p>
-      <ul class="modal-list" id="gkua-list"></ul>
-      <div class="modal-note" id="gkua-note"></div>
-      <a class="modal-whatsapp" id="gkua-wa" href="#" target="_blank" rel="noopener">💬 WhatsApp पर समय व जानकारी पूछें</a>
-    </div>
+<footer class="footer"><div class="wrap footerin"><div><strong>GRAMKENDRA COMPUTERS</strong><small>Near Hospital Mod, Dakbangla Side, Pakribarawan, District – Nawada, Bihar – 805124, India</small><small>Proprietor: Rahul Chouhan</small></div><div class="footcontact">WhatsApp: 8084866606<br><small>सोमवार–शनिवार · 08 AM–06 PM</small></div></div></footer>
+
+<div class="modalback" id="modalback" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <div class="modalhead"><button class="close" id="closeModal" aria-label="Close">×</button><div class="micon" id="modalIcon">⌖</div><h2 id="modalTitle">Address Update</h2><p id="modalSub">जरूरी दस्तावेज़ और प्रक्रिया</p></div>
+    <div class="modalbody"><h3 id="docHeading">Required documents</h3><ul class="doclist" id="docList"></ul><div class="alert" id="modalAlert"></div></div>
+    <div class="modalfoot"><a href="https://uidai.gov.in/" target="_blank" rel="noopener">UIDAI की आधिकारिक वेबसाइट ↗</a></div>
   </div>
 </div>
+<!-- Appointment popup: Apps Script Web App URL setup ke baad yahan add karein -->
+<div class="appt-overlay" id="appointmentOverlay" role="dialog" aria-modal="true" aria-labelledby="apptTitle" onclick="if(event.target===this)closeAppointment()">
+ <div class="appt-modal">
+  <div class="appt-top"><div><h2 id="apptTitle">📅 Appointment Booking</h2><p>Gramkendra Computers · Pakribarawan, Nawada</p></div><button class="appt-close" type="button" aria-label="Close" onclick="closeAppointment()">×</button></div>
+  <form class="appt-form" id="appointmentForm">
+   <div class="appt-field"><label for="apptName">पूरा नाम *</label><input id="apptName" name="name" type="text" placeholder="अपना नाम लिखें" maxlength="80" required></div>
+   <div class="appt-field"><label for="apptMobile">मोबाइल नंबर *</label><input id="apptMobile" name="mobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" required></div>
+   <div class="appt-field full"><label for="apptService">कौन-सी सेवा चाहिए? *</label><select id="apptService" name="service" required><option value="">सेवा चुनें</option><option>आधार सेवा</option><option>PAN Card</option><option>Banking / AEPS / DigiPay</option><option>Insurance</option><option>आय / जाति / निवास प्रमाण पत्र</option><option>Online Form / सरकारी नौकरी</option><option>Bill Payment / Recharge</option><option>Pension / Jeevan Pramaan</option><option>Passport</option><option>ITR / GST / Udyam</option><option>PM-Kisan / सरकारी योजना</option><option>Group Loan / EMI Collection</option><option>Printing / Scanning / PDF</option><option>अन्य सेवा</option></select></div>
+   <div class="appt-field"><label for="apptDate">अपॉइंटमेंट की तारीख *</label><input id="apptDate" name="date" type="date" required><div class="appt-date-warning" id="apptSundayWarning" role="alert">⚠️ रविवार को दुकान बंद रहती है। कृपया सोमवार से शनिवार के बीच की तारीख चुनें।</div></div>
+   <div class="appt-field"><label for="apptTime">पसंदीदा समय *</label><select id="apptTime" name="time" required><option value="">समय चुनें</option><option>08:00 AM – 10:00 AM</option><option>10:00 AM – 12:00 PM</option><option>12:00 PM – 02:00 PM</option><option>02:00 PM – 04:00 PM</option><option>04:00 PM – 06:00 PM</option></select></div>
+   <div class="appt-field full"><label for="apptMessage">अतिरिक्त जानकारी (वैकल्पिक)</label><textarea id="apptMessage" name="message" maxlength="500" placeholder="जरूरी जानकारी लिखें (Aadhaar number या बैंक विवरण न लिखें)"></textarea></div>
+   <div class="appt-status" id="apptStatus" role="status" aria-live="polite"></div>
+   <button class="appt-submit" id="apptSubmit" type="submit">अपॉइंटमेंट Submit करें →</button>
+   <p class="appt-note">यह केवल अपॉइंटमेंट अनुरोध है। केंद्र से पुष्टि मिलने के बाद ही समय निश्चित माना जाएगा। कृपया Aadhaar नंबर, OTP, बैंक विवरण या अन्य संवेदनशील जानकारी यहाँ न भरें।</p>
+  </form>
+ </div>
+</div>
+<iframe name="appointmentResponseFrame" id="appointmentResponseFrame" title="Appointment response" style="display:none"></iframe>
 
 <script>
+/* Google Apps Script Web App URL */
+const APPOINTMENT_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxkjhgiKv1ViCamtWbqlvL9TYChPbeocecF7iLy-LyQ7b7FrarqIA-bw3iuEbyyqPzL3g/exec';
+function openAppointment(){
+ const box=document.getElementById('appointmentOverlay');box.classList.add('show');document.body.style.overflow='hidden';
+ const dateInput=document.getElementById('apptDate');const today=new Date();const localDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+ dateInput.min=localDate;if(!dateInput.value)dateInput.value=localDate;updateSundayWarning();setTimeout(()=>document.getElementById('apptName').focus(),80);
+}
+function closeAppointment(){document.getElementById('appointmentOverlay').classList.remove('show');document.body.style.overflow='';}
+function isSundayDate(value){if(!value)return false;const a=value.split('-').map(Number);return new Date(a[0],a[1]-1,a[2]).getDay()===0;}
+function updateSundayWarning(){const d=document.getElementById('apptDate'),w=document.getElementById('apptSundayWarning'),sun=isSundayDate(d.value);w.classList.toggle('show',sun);d.setCustomValidity(sun?'रविवार को दुकान बंद रहती है। कृपया सोमवार से शनिवार की तारीख चुनें।':'');return sun;}
+document.getElementById('apptDate').addEventListener('change',()=>{const sun=updateSundayWarning(),st=document.getElementById('apptStatus');if(sun){st.className='appt-status show error';st.textContent='⚠️ Shop Closed: रविवार को Gramkendra Computers बंद रहता है। कृपया सोमवार से शनिवार की तारीख चुनें।';}else if(st.textContent.includes('Shop Closed')){st.className='appt-status';st.textContent='';}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAppointment()});
+function receiptEscape(value){return String(value??'—').replace(/[&<>\"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[ch]));}
+function printAppointmentReceipt(data,asPdf){
+ const w=window.open('','_blank','width=760,height=850');
+ if(!w){alert('Receipt खोलने के लिए Pop-up अनुमति दें।');return;}
+ const rows=[['Booking ID',data.bookingId],['ग्राहक का नाम',data.name],['मोबाइल नंबर',data.mobile],['सेवा',data.service],['Appointment Date',data.date],['समय',data.time],['स्थिति',data.status],['Appointment Number',data.appointmentNumber||'बुकिंग पर जारी होगा'],['Approval Date',data.approvalDate||'—'],['अतिरिक्त जानकारी',data.message||'—']];
+ w.document.write(`<!doctype html><html lang="hi"><head><meta charset="utf-8"><title>Appointment Receipt</title><style>body{font-family:Arial,sans-serif;color:#18283b;margin:28px}.receipt{max-width:680px;margin:auto;border:2px solid #1768a6;border-radius:12px;padding:26px}.brand{text-align:center;border-bottom:2px solid #1768a6;padding-bottom:15px}.brand h1{font-size:25px;margin:0 0 7px;color:#145b91}.brand p{margin:4px 0;font-size:13px}.owner{font-weight:bold;margin-top:8px}.tag{text-align:center;font-weight:bold;letter-spacing:1px;margin:20px 0;color:#145b91}.row{display:grid;grid-template-columns:190px 1fr;gap:12px;padding:10px 6px;border-bottom:1px solid #e2e8f0;font-size:14px}.row b{color:#42536a}.note{font-size:12px;line-height:1.6;margin-top:20px}.foot{text-align:center;margin-top:22px;font-size:12px;color:#526174}@media print{body{margin:0}.receipt{border:1px solid #1768a6;border-radius:0}}</style></head><body><div class="receipt"><div class="brand"><h1>GRAMKENDRA COMPUTERS</h1><p>Near Hospital Mod, Dakbangla Side, Pakribarawan, Nawada, Bihar – 805124</p><p class="owner">Pro:- Rahul Chouhan</p><p>फोन: 7970934403</p></div><div class="tag">APPOINTMENT BOOKING RECEIPT</div>${rows.map(([k,v])=>`<div class="row"><b>${receiptEscape(k)}</b><span>${receiptEscape(v)}</span></div>`).join('')}<p class="note">नोट: यह अपॉइंटमेंट अनुरोध की रसीद है। Appointment Number बुकिंग के समय जारी होता है; केंद्र द्वारा Approved किए जाने पर Approval Date अपडेट होगी। कृपया निर्धारित समय से पहले केंद्र से संपर्क कर पुष्टि कर लें।</p><div class="foot">धन्यवाद! — Gramkendra Computers, Pakribarawan</div></div><script>window.onload=()=>setTimeout(()=>window.print(),350);<\/script></body></html>`);
+ w.document.close();
+}
+function addReceiptButtons(container,data){
+ const wrap=document.createElement('div');wrap.className='receipt-actions';
+ const print=document.createElement('button');print.type='button';print.className='receipt-btn';print.textContent='🖨️ Print Receipt';print.addEventListener('click',()=>printAppointmentReceipt(data,false));
+ const pdf=document.createElement('button');pdf.type='button';pdf.className='receipt-btn pdf';pdf.textContent='📄 Download PDF';pdf.addEventListener('click',()=>printAppointmentReceipt(data,true));
+ wrap.append(print,pdf);container.appendChild(wrap);
+}
+function showBookingLookup(bookingId,mobile,onDone){
+ const cb='gkcCb'+Date.now()+Math.floor(Math.random()*10000);let finished=false;
+ const cleanup=()=>{if(finished)return;finished=true;delete window[cb];const el=document.getElementById(cb);if(el)el.remove();};
+ window[cb]=data=>{cleanup();onDone(data);};
+ const sc=document.createElement('script');sc.id=cb;sc.src=APPOINTMENT_SCRIPT_URL+'?action=lookup&bookingId='+encodeURIComponent(bookingId)+'&mobile='+encodeURIComponent(mobile)+'&callback='+encodeURIComponent(cb);
+ sc.onerror=()=>{cleanup();onDone({ok:false,message:'स्थिति प्राप्त नहीं हो सकी। कुछ देर बाद फिर प्रयास करें।'});};document.body.appendChild(sc);
+ setTimeout(()=>{if(!finished){cleanup();onDone({ok:false,message:'सर्वर से जवाब नहीं मिला। Booking ID सुरक्षित रखें और बाद में स्थिति जाँचें।'});}},12000);
+}
 (function(){
-  const PHONE = "917970934403";
-  const modal = document.getElementById("gk-ucl-addr-modal");
-  const title = document.getElementById("gkua-title");
-  const desc = document.getElementById("gkua-desc");
-  const list = document.getElementById("gkua-list");
-  const note = document.getElementById("gkua-note");
-  const wa = document.getElementById("gkua-wa");
-
-  const DATA = {
-    "poa-update": {
-      title: "PoA Document Address Update",
-      desc: "वैध Proof of Address (PoA) दस्तावेज के आधार पर आधार कार्ड में नया पता अपडेट कराने की जानकारी:",
-      items: [
-        "12 अंकों का आधार नंबर और आवेदक की स्वयं की उपस्थिति आवश्यक है।",
-        "UIDAI द्वारा स्वीकृत मान्य निवास प्रमाण पत्र (जैसे निवास प्रमाण, पासपोर्ट, बैंक पासबुक आदि) साथ लाएं।",
-        "दस्तावेज पर आवेदक का नाम और नया पता स्पष्ट व सुपाठ्य होना चाहिए।",
-        "बायोमेट्रिक सत्यापन (Fingerprint / Iris) के बाद आवेदन सबमिट किया जाएगा।"
-      ],
-      note: "अमान्य या अधूरे दस्तावेज होने पर आवेदन रिजेक्ट हो सकता है, इसलिए मान्य PoA साथ लेकर आएं।"
-    },
-    "care-of": {
-      title: "C/O (Care Of) & House Details Update",
-      desc: "पते के भीतर Care Of (पिता/पति का नाम), मकान/घर संख्या, ग्राम/मोहल्ला, पोस्ट और पिनकोड सुधारने की जानकारी:",
-      items: [
-        "पते में बदलाव करते समय पूरा पता एक साथ सही क्रम में दर्ज किया जाता है।",
-        "दस्तावेज में दिए गए विवरण के अनुसार ही C/O और पते की लाइन लिखी जाती है।",
-        "सही पिनकोड और जिला/राज्य चुनना अनिवार्य है।",
-        "आवेदन के बाद रसीद पर दर्ज विवरण का मिलान अवश्य करें।"
-      ],
-      note: "निर्धारित सरकारी शुल्क ₹50/- जमा कर Acknowledgement Slip अवश्य प्राप्त करें।"
-    },
-    "address-status": {
-      title: "URN Slip & Status Guidance",
-      desc: "पता अपडेट आवेदन के बाद URN रसीद और स्थिति जांचने से जुड़ी महत्वपूर्ण बातें:",
-      items: [
-        "आवेदन पूरा होने पर आपको URN (Update Request Number) वाली पर्ची मिलती है।",
-        "URN नंबर की मदद से myAadhaar पोर्टल पर अपडेट की स्थिति देखी जा सकती है।",
-        "आधार अपडेट होने के बाद नया ई-आधार डाउनलोड कर पता जांच लें।",
-        "किसी भी समस्या के लिए अपनी URN रसीद संभालकर रखें।"
-      ],
-      note: "प्रक्रिया पूरी होने में सामान्यतः कुछ कार्यदिवस लगते हैं; समय-समय पर पोर्टल पर स्थिति जांचें।"
-    }
-  };
-
-  window.GKUCLAddress = {
-    open: function(key) {
-      const item = DATA[key];
-      if (!item) return;
-      title.innerText = item.title;
-      desc.innerText = item.desc;
-      list.innerHTML = "";
-      item.items.forEach(function(text) {
-        const li = document.createElement("li");
-        li.innerText = text;
-        list.appendChild(li);
-      });
-      note.innerText = item.note;
-      const msg = "Namaste, mujhe " + item.title + " ke baare mein jankari chahiye.";
-      wa.href = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg);
-      modal.style.display = "flex";
-    },
-    close: function() {
-      modal.style.display = "none";
-    },
-    outside: function(e) {
-      if (e.target === modal) modal.style.display = "none";
-    }
-  };
+ const form=document.getElementById('appointmentForm'),status=document.getElementById('apptStatus'),submit=document.getElementById('apptSubmit'),frame=document.getElementById('appointmentResponseFrame');
+ let pending=null,frameTimer=null;
+ frame.addEventListener('load',()=>{if(!pending)return;const job=pending;pending=null;clearTimeout(frameTimer);showBookingLookup(job.bookingId,job.mobile,data=>{
+  submit.disabled=false;submit.textContent='अपॉइंटमेंट Submit करें →';
+  if(data&&data.ok&&data.found){status.className='appt-status show success';status.textContent='बुकिंग अनुरोध सफलतापूर्वक दर्ज हो गया। आपकी Booking ID: '+job.bookingId+' । नीचे से रसीद Print या PDF में सेव करें।';const receipt={bookingId:job.bookingId,name:job.name,mobile:job.mobile,service:job.service,date:job.date,time:job.time,message:job.message,status:data.booking.status||'Pending',appointmentNumber:data.booking.appointmentNumber||'',approvalDate:data.booking.approvalDate||''};addReceiptButtons(status,receipt);document.getElementById('trackBookingId').value=job.bookingId;document.getElementById('trackMobile').value=job.mobile;form.reset();}
+  else{status.className='appt-status show error';status.textContent=(data&&data.message)||'बुकिंग की पुष्टि नहीं हो सकी। कृपया कुछ देर बाद Booking ID और मोबाइल से स्थिति जाँचें: '+job.bookingId;}
+ });});
+ form.addEventListener('submit',e=>{e.preventDefault();if(updateSundayWarning()){status.className='appt-status show error';status.textContent='⚠️ Shop Closed: रविवार को Gramkendra Computers बंद रहता है।';document.getElementById('apptDate').focus();return;}if(!form.reportValidity())return;
+ if(!APPOINTMENT_SCRIPT_URL.startsWith('https://script.google.com/macros/s/')){status.className='appt-status show error';status.textContent='Google Apps Script Web App URL सही से सेट नहीं है।';return;}
+ const bookingId='BK-'+crypto.randomUUID().replace(/-/g,'').toUpperCase();const payload=new FormData(form);payload.append('bookingId',bookingId);const mobile=String(payload.get('mobile')).trim();
+ const postForm=document.createElement('form');postForm.method='POST';postForm.action=APPOINTMENT_SCRIPT_URL;postForm.target='appointmentResponseFrame';postForm.style.display='none';for(const [k,v] of payload.entries()){const i=document.createElement('input');i.type='hidden';i.name=k;i.value=v;postForm.appendChild(i);}document.body.appendChild(postForm);
+ pending={bookingId,mobile,name:String(payload.get('name')||''),service:String(payload.get('service')||''),date:String(payload.get('date')||''),time:String(payload.get('time')||''),message:String(payload.get('message')||'')};submit.disabled=true;submit.textContent='भेजा जा रहा है…';status.className='appt-status show info';status.textContent='आपकी बुकिंग सुरक्षित रूप से भेजी जा रही है…';postForm.submit();setTimeout(()=>postForm.remove(),1500);
+ frameTimer=setTimeout(()=>{if(pending){pending=null;submit.disabled=false;submit.textContent='अपॉइंटमेंट Submit करें →';status.className='appt-status show error';status.textContent='सर्वर से पुष्टि नहीं मिली। कृपया दोबारा स्थिति जाँचें या केंद्र से संपर्क करें।';}},18000);
+ });
 })();
+(function(){
+ const f=document.getElementById('trackingForm'),out=document.getElementById('trackResult'),btn=document.getElementById('trackButton');
+ f.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;const id=document.getElementById('trackBookingId').value.trim().toUpperCase(),mobile=document.getElementById('trackMobile').value.trim();if(!/^BK-[A-F0-9]{32}$/.test(id)){out.className='track-result show error';out.textContent='कृपया सही Booking ID डालें।';return;}btn.disabled=true;btn.textContent='जाँच हो रही है…';out.className='track-result show info';out.textContent='आपकी बुकिंग खोजी जा रही है…';showBookingLookup(id,mobile,data=>{btn.disabled=false;btn.textContent='स्थिति देखें →';if(!data||!data.ok||!data.found){out.className='track-result show error';out.textContent=(data&&data.message)||'इस Booking ID और मोबाइल नंबर से कोई बुकिंग नहीं मिली।';return;}const d=data.booking;out.className='track-result show success';out.replaceChildren();const lines=[['Booking ID',d.bookingId],['सेवा',d.service],['Appointment Date',d.date],['समय',d.time],['स्थिति',d.status],['Appointment Number',d.appointmentNumber||'बुकिंग पर जारी होगा'],['Approval Date',d.approvalDate||'—']];lines.forEach(([k,v])=>{const div=document.createElement('div'),b=document.createElement('b');b.textContent=k+': ';div.append(b,document.createTextNode(v));out.appendChild(div);});addReceiptButtons(out,{bookingId:d.bookingId,name:'—',mobile:mobile,service:d.service,date:d.date,time:d.time,status:d.status,appointmentNumber:d.appointmentNumber||'',approvalDate:d.approvalDate||'',message:'—'});});});
+})();
+
+const info={
+ address:{icon:"⌖",title:"Address Update",sub:"पते में बदलाव के लिए",heading:"आमतौर पर स्वीकार किए जाने वाले PoA दस्तावेज़",docs:["UIDAI की वर्तमान मान्य सूची में शामिल Proof of Address (PoA) दस्तावेज़ — जैसे पासपोर्ट।","बैंक / पोस्ट ऑफिस की फोटोयुक्त पासबुक या निर्धारित प्रारूप का स्टेटमेंट।","राशन कार्ड या सरकार द्वारा जारी मान्य फोटो पहचान/पता दस्तावेज़, यदि UIDAI सूची में स्वीकार्य हो।","बिजली, पानी, गैस या टेलीफोन/मोबाइल बिल जैसे दस्तावेज़ — केवल UIDAI की सूची में दी गई वैधता अवधि और शर्तों के अनुसार।","यदि अपने नाम का PoA उपलब्ध नहीं है, तो UIDAI के निर्धारित Head of Family (HoF) आधारित विकल्प की पात्रता जाँचें।"],alert:"मूल दस्तावेज़ साथ लाएँ। दस्तावेज़ पर नाम और पता स्पष्ट तथा आवेदन की जानकारी से मेल खाना चाहिए। अंतिम सूची और स्वीकार्यता UIDAI की नवीनतम Document List से जाँचें।"},
+ mobile:{icon:"▣",title:"Mobile Update",sub:"मोबाइल नंबर बदलने या जोड़ने के लिए",heading:"क्या साथ लाना है?",docs:["आधार नंबर / Aadhaar कार्ड या उपलब्ध Aadhaar विवरण।","आवेदक को स्वयं केंद्र पर उपस्थित होना होगा ताकि पहचान का biometric verification किया जा सके।","नया चालू मोबाइल नंबर साथ रखें; उसी नंबर पर आगे OTP आधारित सेवाएँ मिल सकती हैं।"],alert:"मोबाइल नंबर अपडेट के लिए सामान्यतः पुराने मोबाइल नंबर या अलग PoI/PoA दस्तावेज़ की आवश्यकता नहीं होती। केंद्र पर biometric authentication आवश्यक हो सकता है।"},
+ email:{icon:"✉",title:"Email ID Update",sub:"ईमेल आईडी दर्ज या बदलने के लिए",heading:"क्या साथ लाना है?",docs:["आधार नंबर / Aadhaar कार्ड या उपलब्ध Aadhaar विवरण।","आवेदक को स्वयं उपस्थित रहकर आवश्यक biometric verification कराना होगा।","सही और सक्रिय ईमेल आईडी, जिसकी spelling ध्यान से जाँच लें।"],alert:"ईमेल अपडेट के लिए सामान्यतः अलग PoI/PoA दस्तावेज़ की आवश्यकता नहीं होती। सेवा की उपलब्धता और सत्यापन प्रक्रिया केंद्र पर जाँचें।"},
+ poi:{icon:"▤",title:"POI & POA Update",sub:"पहचान और पते के प्रमाण के लिए",heading:"दस्तावेज़ के प्रकार",docs:["POI (Proof of Identity): UIDAI की सूची में शामिल पहचान प्रमाण, जैसे पासपोर्ट, PAN कार्ड या अन्य स्वीकार्य सरकारी फोटो पहचान दस्तावेज़।","POA (Proof of Address): UIDAI की सूची में शामिल पता प्रमाण, जैसे पासपोर्ट, मान्य बैंक पासबुक/स्टेटमेंट या अन्य स्वीकार्य दस्तावेज़।","दस्तावेज़ में नाम, फोटो/पता स्पष्ट होना चाहिए और दस्तावेज़ वैध होना चाहिए।","नाम या जन्मतिथि में बदलाव के लिए संबंधित update category के अनुसार अलग supporting document लग सकता है।"],alert:"हर दस्तावेज़ हर update के लिए स्वीकार्य नहीं होता। UIDAI की नवीनतम List of Supporting Documents में संबंधित category और शर्तें अवश्य जाँचें।"},
+ lost:{icon:"⌕",title:"खोया आधार खोजने में सहायता",sub:"Aadhaar number या EID वापस पाने के विकल्प",heading:"आपको क्या चाहिए?",docs:["UIDAI की वेबसाइट पर “Retrieve Lost or Forgotten EID/UID” सेवा खोलें।","रजिस्टर्ड मोबाइल नंबर या ईमेल उपलब्ध हो तो OTP से Aadhaar number / EID प्राप्त करने का प्रयास करें।","यदि रजिस्टर्ड मोबाइल/ईमेल उपलब्ध नहीं है, तो UIDAI हेल्पलाइन 1947 या अधिकृत Aadhaar केंद्र से सहायता लें।","केंद्र जाते समय उपलब्ध पहचान/आधार संबंधी पुराना विवरण साथ रखें।"],alert:"अपना OTP किसी को न बताएँ। किसी अनजान वेबसाइट या व्यक्ति को Aadhaar details न दें।"},
+ security:{icon:"⛨",title:"आधार सुरक्षा मार्गदर्शन",sub:"अपनी पहचान और डेटा सुरक्षित रखें",heading:"सुरक्षा के जरूरी नियम",docs:["OTP, mAadhaar PIN या अन्य authentication जानकारी किसी के साथ साझा न करें।","जहाँ संभव हो, Aadhaar number साझा करने के बजाय VID या Masked Aadhaar का उपयोग करें।","UIDAI की आधिकारिक वेबसाइट से Aadhaar authentication history जाँचें।","जरूरत न होने पर biometric lock सुविधा का उपयोग करें; आवश्यकता पड़ने पर स्वयं unlock करें।","संदिग्ध गतिविधि या सहायता के लिए UIDAI हेल्पलाइन 1947 का उपयोग करें।"],alert:"Aadhaar की photocopy या डिजिटल प्रति केवल भरोसेमंद और आवश्यक जगह पर दें। सार्वजनिक पोस्ट या सोशल मीडिया पर Aadhaar नंबर/कार्ड साझा न करें।"}
+};
+const back=document.getElementById("modalback"),list=document.getElementById("docList");
+document.querySelectorAll(".service").forEach(btn=>btn.addEventListener("click",()=>{const d=info[btn.dataset.key];document.getElementById("modalIcon").textContent=d.icon;document.getElementById("modalTitle").textContent=d.title;document.getElementById("modalSub").textContent=d.sub;document.getElementById("docHeading").textContent=d.heading;list.innerHTML=d.docs.map(x=>`<li>${x}</li>`).join("");document.getElementById("modalAlert").textContent=d.alert;back.classList.add("show");document.body.style.overflow="hidden"}));
+function close(){back.classList.remove("show");document.body.style.overflow=""}
+document.getElementById("closeModal").addEventListener("click",close);back.addEventListener("click",e=>{if(e.target===back)close()});document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
 </script>
+</body>
+</html>
