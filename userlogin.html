@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Login | Gramkendra Computers</title>
+<meta name="theme-color" content="#102b55">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ font-family:Arial,"Noto Sans Devanagari",sans-serif;
+ min-height:100vh;display:flex;align-items:center;
+ justify-content:center;padding:20px;
+ background:linear-gradient(135deg,#071b38,#123d70,#087c9c);
+}
+.wrapper{width:100%;max-width:440px}
+.brand{text-align:center;color:white;margin-bottom:23px}
+.logo{
+ width:75px;height:75px;border-radius:22px;
+ display:flex;align-items:center;justify-content:center;
+ margin:auto auto 13px;
+ background:linear-gradient(135deg,#ffb52e,#ff762e);
+ color:#102b55;font-size:30px;font-weight:900;
+}
+.brand h1{font-size:23px}
+.brand p{font-size:13px;color:#c9e6ff;margin-top:7px}
+.card{
+ background:white;border-radius:22px;padding:30px 27px;
+ box-shadow:0 20px 60px #00152e66;
+}
+.tag{
+ display:inline-block;background:#eaf2ff;color:#164b91;
+ padding:7px 13px;border-radius:30px;font-size:12px;
+ font-weight:bold;margin-bottom:15px;
+}
+h2{font-size:25px;color:#142b49;margin-bottom:8px}
+.sub{font-size:13px;color:#718096;margin-bottom:23px}
+.field{margin-bottom:17px}
+label{display:block;font-size:13px;font-weight:bold;
+ color:#34445a;margin-bottom:8px}
+.input-box{position:relative}
+input{
+ width:100%;padding:14px;border:1px solid #d9e1ec;
+ border-radius:10px;font-size:14px;outline:none;
+}
+input:focus{border-color:#1476d0;box-shadow:0 0 0 3px #1476d01a}
+.password{padding-right:60px}
+.toggle{
+ position:absolute;right:12px;top:50%;
+ transform:translateY(-50%);border:0;
+ background:none;color:#1764a5;font-size:12px;
+ font-weight:bold;cursor:pointer;
+}
+.btn{
+ width:100%;padding:14px;border:0;border-radius:11px;
+ color:white;font-size:15px;font-weight:bold;
+ background:linear-gradient(100deg,#1458a5,#087eaa);
+ cursor:pointer;margin-top:5px;
+}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.switch{text-align:center;margin-top:19px;color:#65758a;font-size:13px}
+.switch button,.forgot button{
+ background:none;border:0;color:#1265b1;
+ font-weight:bold;cursor:pointer;font-size:13px;
+}
+.forgot{text-align:right;margin:0 0 17px}
+.message{display:none;margin-top:15px;padding:12px;
+ border-radius:9px;font-size:13px;line-height:1.5}
+.message.error{display:block;background:#fff0f0;color:#b42318}
+.message.success{display:block;background:#eafaf0;color:#16703b}
+.security{
+ margin-top:20px;padding:12px;background:#f5f8fc;
+ border-radius:10px;text-align:center;
+ color:#62738a;font-size:12px;line-height:1.6;
+}
+.footer{text-align:center;color:#c8def3;font-size:12px;
+ margin-top:21px;line-height:1.8}
+.footer strong{color:white}
+.hidden{display:none}
+@media(max-width:420px){
+ .card{padding:25px 20px}
+ .brand h1{font-size:20px}
+}
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+
+ <div class="brand">
+  <div class="logo">GK</div>
+  <h1>GRAMKENDRA COMPUTERS</h1>
+  <p>PAKRIBARAWAN • NAWADA • BIHAR</p>
+ </div>
+
+ <div class="card">
+  <div class="tag">👤 CUSTOMER ACCOUNT</div>
+
+  <!-- LOGIN -->
+  <section id="loginSection">
+   <h2>User Login</h2>
+   <p class="sub">अपने Customer Account में लॉगिन करें।</p>
+
+   <form id="loginForm">
+    <div class="field">
+     <label>Email Address</label>
+     <input type="email" id="loginEmail"
+      placeholder="अपना Email दर्ज करें" required>
+    </div>
+
+    <div class="field">
+     <label>Password</label>
+     <div class="input-box">
+      <input type="password" id="loginPassword"
+       class="password" placeholder="Password दर्ज करें" required>
+      <button type="button" class="toggle"
+       data-target="loginPassword">SHOW</button>
+     </div>
+    </div>
+
+    <div class="forgot">
+     <button type="button" id="forgotBtn">Forgot Password?</button>
+    </div>
+
+    <button class="btn" id="loginBtn" type="submit">
+     LOGIN →
+    </button>
+   </form>
+
+   <div class="switch">
+    नया अकाउंट है?
+    <button type="button" id="showRegister">Create Account</button>
+   </div>
+  </section>
+
+  <!-- REGISTRATION -->
+  <section id="registerSection" class="hidden">
+   <h2>Create Account</h2>
+   <p class="sub">अपना नया Customer Account बनाएँ।</p>
+
+   <form id="registerForm">
+    <div class="field">
+     <label>पूरा नाम</label>
+     <input type="text" id="fullName"
+      placeholder="अपना नाम लिखें" required maxlength="80">
+    </div>
+
+    <div class="field">
+     <label>Mobile Number</label>
+     <input type="tel" id="mobile"
+      placeholder="10 अंकों का मोबाइल नंबर"
+      pattern="[6-9][0-9]{9}" maxlength="10" required>
+    </div>
+
+    <div class="field">
+     <label>Email Address</label>
+     <input type="email" id="registerEmail"
+      placeholder="अपना Email दर्ज करें" required>
+    </div>
+
+    <div class="field">
+     <label>Password</label>
+     <div class="input-box">
+      <input type="password" id="registerPassword"
+       class="password" minlength="8"
+       placeholder="कम से कम 8 अक्षर" required>
+      <button type="button" class="toggle"
+       data-target="registerPassword">SHOW</button>
+     </div>
+    </div>
+
+    <div class="field">
+     <label>Confirm Password</label>
+     <input type="password" id="confirmPassword"
+      placeholder="Password दोबारा लिखें" required>
+    </div>
+
+    <button class="btn" id="registerBtn" type="submit">
+     CREATE ACCOUNT
+    </button>
+   </form>
+
+   <div class="switch">
+    पहले से अकाउंट है?
+    <button type="button" id="showLogin">Login करें</button>
+   </div>
+  </section>
+
+  <div id="message" class="message" role="status"></div>
+
+  <div class="security">
+   🔒 आपका अकाउंट सुरक्षित है।<br>
+   यह Customer Login केवल Gramkendra Computers की सेवाओं के लिए है।
+  </div>
+ </div>
+
+ <div class="footer">
+  © 2026 <strong>Gramkendra Computers</strong><br>
+  Digital Services • Pakribarawan, Nawada
+ </div>
+</div>
+
+<script type="module">
+import { initializeApp }
+ from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+
+import {
+ getAuth,createUserWithEmailAndPassword,
+ signInWithEmailAndPassword,sendPasswordResetEmail,
+ updateProfile,signOut
+} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+import {
+ getFirestore,doc,setDoc,getDoc,serverTimestamp
+} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+/* अपनी Firebase Config यहाँ डालें */
+const firebaseConfig = {
+ apiKey:"YOUR_API_KEY",
+ authDomain:"YOUR_PROJECT.firebaseapp.com",
+ projectId:"YOUR_PROJECT_ID",
+ storageBucket:"YOUR_PROJECT.appspot.com",
+ messagingSenderId:"YOUR_MESSAGING_SENDER_ID",
+ appId:"YOUR_APP_ID"
+};
+
+const app=initializeApp(firebaseConfig);
+const auth=getAuth(app);
+const db=getFirestore(app);
+
+const $=id=>document.getElementById(id);
+const message=$("message");
+
+function showMessage(text,type){
+ message.textContent=text;
+ message.className="message "+type;
+}
+function clearMessage(){
+ message.textContent="";
+ message.className="message";
+}
+function showLogin(){
+ $("loginSection").classList.remove("hidden");
+ $("registerSection").classList.add("hidden");
+ clearMessage();
+}
+function showRegister(){
+ $("registerSection").classList.remove("hidden");
+ $("loginSection").classList.add("hidden");
+ clearMessage();
+}
+
+$("showRegister").onclick=showRegister;
+$("showLogin").onclick=showLogin;
+
+/* Password Show/Hide */
+document.querySelectorAll(".toggle").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  const input=$(btn.dataset.target);
+  input.type=input.type==="password"?"text":"password";
+  btn.textContent=input.type==="password"?"SHOW":"HIDE";
+ });
+});
+
+/* Firebase Error Messages */
+function errorText(error){
+ const errors={
+  "auth/invalid-email":"Email सही नहीं है।",
+  "auth/user-not-found":"यह अकाउंट नहीं मिला।",
+  "auth/wrong-password":"Password गलत है।",
+  "auth/invalid-credential":"Email या Password गलत है।",
+  "auth/email-already-in-use":"यह Email पहले से Registered है।",
+  "auth/weak-password":"Password कम से कम 8 अक्षर का रखें।",
+  "auth/too-many-requests":"बहुत बार प्रयास हुआ। कुछ देर बाद कोशिश करें।",
+  "auth/network-request-failed":"Internet Connection जाँचें।",
+  "auth/unauthorized-domain":"Firebase में इस Domain को Authorized करें।"
+ };
+ return errors[error.code]||"कुछ समस्या हुई। कृपया दोबारा प्रयास करें।";
+}
+
+/* Customer Registration */
+$("registerForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ clearMessage();
+
+ const name=$("fullName").value.trim();
+ const mobile=$("mobile").value.trim();
+ const email=$("registerEmail").value.trim();
+ const password=$("registerPassword").value;
+ const confirm=$("confirmPassword").value;
+ const btn=$("registerBtn");
+
+ if(!/^[6-9][0-9]{9}$/.test(mobile)){
+  showMessage("सही 10 अंकों का Mobile Number दर्ज करें।","error");
+  return;
+ }
+ if(password!==confirm){
+  showMessage("दोनों Password एक जैसे नहीं हैं।","error");
+  return;
+ }
+ if(password.length<8){
+  showMessage("Password कम से कम 8 अक्षर का होना चाहिए।","error");
+  return;
+ }
+
+ btn.disabled=true;
+ btn.textContent="ACCOUNT CREATING...";
+
+ let credential=null;
+ try{
+  credential=await createUserWithEmailAndPassword(auth,email,password);
+
+  await updateProfile(credential.user,{displayName:name});
+
+  // Customer को केवल customer role दिया जाएगा।
+  await setDoc(doc(db,"users",credential.user.uid),{
+   uid:credential.user.uid,
+   name:name,
+   mobile:mobile,
+   email:email,
+   role:"customer",
+   createdAt:serverTimestamp()
+  });
+
+  showMessage("आपका अकाउंट बन गया है। अब लॉगिन करें।","success");
+  $("registerForm").reset();
+  await signOut(auth);
+  $("loginEmail").value=email;
+  showLogin();
+
+ }catch(error){
+  // Firestore में प्रोफाइल सेव न हो तो अधूरा Auth अकाउंट हटाएँ।
+  if(credential && auth.currentUser?.uid===credential.user.uid){
+   try{await credential.user.delete();}catch(e){}
+  }
+  showMessage(errorText(error),"error");
+ }finally{
+  btn.disabled=false;
+  btn.textContent="CREATE ACCOUNT";
+ }
+});
+
+/* Customer Login */
+$("loginForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ clearMessage();
+
+ const email=$("loginEmail").value.trim();
+ const password=$("loginPassword").value;
+ const btn=$("loginBtn");
+
+ btn.disabled=true;
+ btn.textContent="PLEASE WAIT...";
+
+ try{
+  const credential=await signInWithEmailAndPassword(auth,email,password);
+  const user=credential.user;
+
+  // Admin account को Customer Dashboard में प्रवेश न दें।
+  const adminSnap=await getDoc(doc(db,"admins",user.uid));
+  if(adminSnap.exists()){
+   await signOut(auth);
+   throw new Error("ADMIN_ACCOUNT");
+  }
+
+  // Customer profile की जाँच
+  const userSnap=await getDoc(doc(db,"users",user.uid));
+  if(!userSnap.exists() || userSnap.data().role!=="customer"){
+   await signOut(auth);
+   throw new Error("PROFILE_NOT_FOUND");
+  }
+
+  showMessage("Login सफल! आपका Dashboard खोला जा रहा है।","success");
+  setTimeout(()=>{
+   window.location.href="user-dashboard.html";
+  },900);
+
+ }catch(error){
+  if(error.message==="ADMIN_ACCOUNT"){
+   showMessage("यह Admin Account है। कृपया Admin Login Page का उपयोग करें।","error");
+  }else if(error.message==="PROFILE_NOT_FOUND"){
+   showMessage("Customer Profile नहीं मिली। कृपया सहायता केंद्र से संपर्क करें।","error");
+  }else{
+   showMessage(errorText(error),"error");
+  }
+ }finally{
+  btn.disabled=false;
+  btn.textContent="LOGIN →";
+ }
+});
+
+/* Forgot Password */
+$("forgotBtn").addEventListener("click",async()=>{
+ const email=$("loginEmail").value.trim();
+ if(!email){
+  showMessage("पहले अपना Email Address दर्ज करें।","error");
+  $("loginEmail").focus();
+  return;
+ }
+ try{
+  await sendPasswordResetEmail(auth,email);
+  showMessage("यदि यह Email Registered है, तो Password Reset Link भेज दिया गया है। Inbox जाँचें।","success");
+ }catch(error){
+  showMessage(errorText(error),"error");
+ }
+});
+</script>
+</body>
+</html>
