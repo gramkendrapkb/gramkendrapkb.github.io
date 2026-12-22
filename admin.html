@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login | Gramkendra Computers</title>
+<meta name="theme-color" content="#102b55">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ font-family:Arial,"Noto Sans Devanagari",sans-serif;
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:20px;
+ background:linear-gradient(135deg,#071b38,#123d70,#087c9c);
+}
+.login-wrapper{width:100%;max-width:430px}
+.brand{text-align:center;color:white;margin-bottom:25px}
+.logo{
+ width:75px;height:75px;border-radius:22px;
+ display:flex;align-items:center;justify-content:center;
+ margin:0 auto 13px;background:linear-gradient(135deg,#ffb52e,#ff762e);
+ color:#102b55;font-size:30px;font-weight:900;
+ box-shadow:0 8px 25px #0005;
+}
+.brand h1{font-size:24px;letter-spacing:1px}
+.brand p{font-size:13px;color:#c9e6ff;margin-top:7px}
+.login-card{
+ background:#fff;border-radius:22px;padding:32px 28px;
+ box-shadow:0 20px 60px #00152e66;
+}
+.admin-label{
+ display:inline-block;background:#eaf2ff;color:#164b91;
+ padding:7px 13px;border-radius:30px;font-size:12px;
+ font-weight:bold;margin-bottom:15px;
+}
+h2{font-size:25px;color:#142b49;margin-bottom:8px}
+.subtitle{color:#718096;font-size:13px;margin-bottom:25px}
+.field{margin-bottom:18px}
+label{display:block;font-size:13px;font-weight:bold;color:#34445a;margin-bottom:8px}
+.input-box{position:relative}
+input{
+ width:100%;padding:14px 45px 14px 14px;
+ border:1px solid #d9e1ec;border-radius:11px;
+ font-size:14px;outline:none;transition:.2s;
+}
+input:focus{border-color:#1476d0;box-shadow:0 0 0 3px #1476d01a}
+.toggle{
+ position:absolute;right:13px;top:50%;transform:translateY(-50%);
+ border:0;background:none;cursor:pointer;font-size:12px;color:#1764a5;
+}
+.forgot{text-align:right;margin-top:-7px;margin-bottom:20px}
+.forgot button{
+ border:0;background:none;color:#1265b1;font-size:13px;
+ cursor:pointer;font-weight:bold;
+}
+.login-btn{
+ width:100%;padding:15px;border:0;border-radius:11px;
+ background:linear-gradient(100deg,#1458a5,#087eaa);
+ color:white;font-size:16px;font-weight:bold;cursor:pointer;
+ box-shadow:0 7px 18px #1261a533;
+}
+.login-btn:hover{filter:brightness(1.08)}
+.login-btn:disabled{opacity:.6;cursor:not-allowed}
+.message{
+ display:none;margin-top:16px;padding:12px;border-radius:9px;
+ font-size:13px;line-height:1.5;
+}
+.message.error{display:block;background:#fff0f0;color:#b42318}
+.message.success{display:block;background:#eafaf0;color:#16703b}
+.security{
+ margin-top:22px;padding:13px;background:#f5f8fc;
+ border-radius:10px;text-align:center;color:#62738a;
+ font-size:12px;line-height:1.6;
+}
+.footer{text-align:center;color:#c8def3;font-size:12px;margin-top:22px;line-height:1.8}
+.footer strong{color:white}
+@media(max-width:420px){
+ .login-card{padding:27px 21px}
+ .brand h1{font-size:21px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-wrapper">
+
+ <div class="brand">
+  <div class="logo">GK</div>
+  <h1>GRAMKENDRA COMPUTERS</h1>
+  <p>PAKRIBARAWAN • NAWADA • BIHAR</p>
+ </div>
+
+ <div class="login-card">
+  <div class="admin-label">🔐 SECURE ADMIN PANEL</div>
+  <h2>Admin Login</h2>
+  <p class="subtitle">अपने Admin Account से लॉगिन करें।</p>
+
+  <form id="loginForm">
+   <div class="field">
+    <label for="email">Admin Email Address</label>
+    <input type="email" id="email" placeholder="Admin Email दर्ज करें"
+     autocomplete="username" required>
+   </div>
+
+   <div class="field">
+    <label for="password">Password</label>
+    <div class="input-box">
+     <input type="password" id="password"
+      placeholder="अपना Password दर्ज करें"
+      autocomplete="current-password" required>
+     <button type="button" class="toggle" id="togglePassword">SHOW</button>
+    </div>
+   </div>
+
+   <div class="forgot">
+    <button type="button" id="forgotBtn">Forgot Password?</button>
+   </div>
+
+   <button type="submit" class="login-btn" id="loginBtn">
+    LOGIN TO ADMIN PANEL →
+   </button>
+
+   <div id="message" class="message" role="status"></div>
+  </form>
+
+  <div class="security">
+   🛡️ सुरक्षित Admin Login<br>
+   केवल अधिकृत Admin Account को प्रवेश मिलेगा।
+  </div>
+ </div>
+
+ <div class="footer">
+  © 2026 <strong>Gramkendra Computers</strong><br>
+  Digital Services • Pakribarawan, Nawada
+ </div>
+
+</div>
+
+<script type="module">
+import { initializeApp }
+ from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+
+import {
+ getAuth,
+ signInWithEmailAndPassword,
+ sendPasswordResetEmail,
+ signOut
+} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+import {
+ getFirestore,
+ doc,
+ getDoc
+} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+/* =====================================
+   STEP 1: अपनी Firebase Config यहाँ डालें
+===================================== */
+
+const firebaseConfig = {
+ apiKey: "YOUR_API_KEY",
+ authDomain: "YOUR_PROJECT.firebaseapp.com",
+ projectId: "YOUR_PROJECT_ID",
+ storageBucket: "YOUR_PROJECT.appspot.com",
+ messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+ appId: "YOUR_APP_ID"
+};
+
+/* =====================================
+   STEP 2: Firebase Initialize
+===================================== */
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+const form = document.getElementById("loginForm");
+const emailInput = document.getElementById("email");
+const passwordInput = document.getElementById("password");
+const loginBtn = document.getElementById("loginBtn");
+const message = document.getElementById("message");
+
+function showMessage(text,type){
+ message.textContent = text;
+ message.className = "message " + type;
+}
+
+function getErrorMessage(error){
+ const code = error.code || "";
+ const errors = {
+  "auth/invalid-email":"Email Address सही नहीं है।",
+  "auth/user-not-found":"यह Admin Account नहीं मिला।",
+  "auth/wrong-password":"Password गलत है।",
+  "auth/invalid-credential":"Email या Password गलत है।",
+  "auth/too-many-requests":"बहुत बार प्रयास हुआ है। कुछ देर बाद कोशिश करें।",
+  "auth/network-request-failed":"Internet Connection जाँचें।",
+  "auth/unauthorized-domain":"यह वेबसाइट Firebase में Authorized नहीं है।"
+ };
+ return errors[code] || "लॉगिन नहीं हो सका। कृपया दोबारा प्रयास करें।";
+}
+
+/* Password Show / Hide */
+
+document.getElementById("togglePassword").addEventListener("click",()=>{
+ const visible = passwordInput.type === "password";
+ passwordInput.type = visible ? "text" : "password";
+ document.getElementById("togglePassword").textContent =
+  visible ? "HIDE" : "SHOW";
+});
+
+/* Admin Login */
+
+form.addEventListener("submit",async(e)=>{
+ e.preventDefault();
+
+ const email = emailInput.value.trim();
+ const password = passwordInput.value;
+
+ if(!email || !password){
+  showMessage("Email और Password दोनों भरें।","error");
+  return;
+ }
+
+ loginBtn.disabled = true;
+ loginBtn.textContent = "PLEASE WAIT...";
+ message.className = "message";
+
+ try{
+  const credential = await signInWithEmailAndPassword(
+   auth,email,password
+  );
+
+  const user = credential.user;
+
+  // Firestore में Admin की अनुमति जाँचें
+  const adminRef = doc(db,"admins",user.uid);
+  const adminSnap = await getDoc(adminRef);
+
+  if(!adminSnap.exists()){
+   await signOut(auth);
+   throw new Error("NOT_ADMIN");
+  }
+
+  const adminData = adminSnap.data();
+
+  if(adminData.active !== true || adminData.role !== "admin"){
+   await signOut(auth);
+   throw new Error("NOT_ADMIN");
+  }
+
+  showMessage("Admin Login सफल! Dashboard खोला जा रहा है...","success");
+
+  // Dashboard अगला चरण होगा
+  setTimeout(()=>{
+   window.location.href = "admin-dashboard.html";
+  },1000);
+
+ }catch(error){
+  if(error.message === "NOT_ADMIN"){
+   showMessage("आपके Account को Admin की अनुमति नहीं है।","error");
+  }else{
+   showMessage(getErrorMessage(error),"error");
+  }
+ }finally{
+  loginBtn.disabled = false;
+  loginBtn.textContent = "LOGIN TO ADMIN PANEL →";
+ }
+});
+
+/* Forgot Password */
+
+document.getElementById("forgotBtn").addEventListener("click",async()=>{
+ const email = emailInput.value.trim();
+
+ if(!email){
+  showMessage("पहले अपना Admin Email दर्ज करें।","error");
+  emailInput.focus();
+  return;
+ }
+
+ try{
+  await sendPasswordResetEmail(auth,email);
+  showMessage("यदि यह Email Registered है, तो Password Reset Link भेज दिया गया है। अपना Inbox जाँचें।","success");
+ }catch(error){
+  showMessage(getErrorMessage(error),"error");
+ }
+});
+</script>
+
+</body>
+</html>
