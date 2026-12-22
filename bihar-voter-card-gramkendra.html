@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b55">
+<title>Bihar Voter Card Services | Gramkendra Computers</title>
+<style>
+:root{--navy:#102b55;--blue:#1769aa;--cyan:#14a6b8;--ink:#18243a;--muted:#66758b;--paper:#f3f7fc;--line:#e2eaf4;--white:#fff;--gold:#f4b942}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:inherit;text-decoration:none}.topline{background:#0a1e3b;color:#dce8f7;font-size:13px;padding:8px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:linear-gradient(115deg,#102b55,#1769aa);color:white;padding:22px 5% 25px}
+.head{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:13px}.logo{width:54px;height:54px;border-radius:16px;background:#fff;color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:21px;box-shadow:0 8px 20px #001b3d44}.brand h1{font-size:21px;line-height:1.2;margin:0}.brand p{margin:5px 0 0;color:#d9eaff;font-size:13px}.headtag{border:1px solid #ffffff55;border-radius:30px;padding:9px 15px;font-size:13px}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;box-shadow:0 4px 15px #102b550b}nav .navin{max-width:1180px;margin:auto;padding:0 5%;display:flex;gap:20px;overflow-x:auto;white-space:nowrap}nav a{padding:14px 0;font-weight:700;font-size:13px;color:#34445c}nav a:hover{color:var(--blue)}
+main{max-width:1180px;margin:26px auto;padding:0 18px}.hero{background:linear-gradient(120deg,#e5f2ff,#f5fbff);border:1px solid #d4e6f8;border-radius:22px;padding:28px;display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:center}.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.4px}.hero h2{font-size:clamp(25px,4vw,38px);line-height:1.18;margin:8px 0 12px;color:var(--navy)}.hero p{margin:0;color:#52647d;max-width:690px}.heroart{background:var(--navy);color:white;border-radius:18px;padding:22px;text-align:center}.heroart .big{font-size:42px}.heroart strong{display:block;font-size:18px}.heroart small{color:#c8dcf5}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 30px}.quick a{background:white;border:1px solid var(--line);border-radius:14px;padding:15px;font-size:14px;font-weight:700;display:flex;gap:10px;align-items:center;box-shadow:0 4px 14px #122b5007}.quick a:hover,.service:hover{transform:translateY(-2px);border-color:#9dc5eb}.qicon{font-size:22px}
+.section{margin:30px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:15px}.sectionhead h2{margin:0;color:var(--navy);font-size:23px}.sectionhead p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{background:white;border:1px solid var(--line);border-radius:17px;padding:18px;transition:.2s;display:flex;flex-direction:column;min-height:185px}.service .ico{font-size:25px}.service h3{margin:9px 0 5px;font-size:17px;color:#1b355c}.service p{font-size:13px;color:var(--muted);margin:0 0 15px;flex:1}.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:0;border-radius:10px;padding:10px 14px;background:var(--blue);color:white;font-weight:700;font-size:13px;cursor:pointer}.btn:hover{filter:brightness(.94)}.btn.alt{background:#eaf3fc;color:#15548e}.btn.dark{background:var(--navy)}.btn.green{background:#12845b}.btnrow{display:flex;gap:8px;flex-wrap:wrap}
+.notice{background:#fff8e8;border:1px solid #f3dfae;border-radius:14px;padding:15px 17px;color:#74531a;font-size:13px;margin:18px 0}
+.loginGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.loginbox{background:white;border:1px solid var(--line);border-radius:16px;padding:18px}.loginbox h3{margin:0 0 6px;color:var(--navy)}.loginbox p{font-size:13px;color:var(--muted);min-height:40px;margin:0 0 14px}
+.contact{background:linear-gradient(120deg,#102b55,#174c7c);color:white;border-radius:20px;padding:25px;display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:center}.contact h2{margin:0 0 8px}.contact p{color:#d5e5f7;margin:0 0 13px;font-size:14px}.contact .btn{margin:4px 6px 4px 0}
+footer{background:#091b35;color:#c5d3e6;padding:22px 5%;text-align:center;font-size:12px;margin-top:35px}footer strong{color:white}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.quick{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.loginGrid{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.headtag{display:none}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.quick{gap:8px}.quick a{padding:12px;font-size:12px}.brand h1{font-size:17px}.brand p{font-size:11px}.hero{padding:21px}.sectionhead h2{font-size:20px}}
+
+/* Appointment booking popup */
+.appointment-trigger{cursor:pointer;border:0;font-family:inherit}
+.appointment-trigger.quick{color:var(--ink);text-align:left;width:100%;font:inherit;cursor:pointer}
+.appt-overlay{position:fixed;inset:0;background:rgba(5,18,35,.72);display:none;align-items:center;justify-content:center;padding:16px;z-index:9999;backdrop-filter:blur(5px)}
+.appt-overlay.show{display:flex}
+.appt-modal{width:min(100%,520px);max-height:92vh;overflow:auto;background:#fff;border-radius:18px;box-shadow:0 24px 70px #0005;position:relative;padding:22px}
+.appt-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:16px}
+.appt-top h2{font-size:21px;color:var(--navy);margin:0 0 5px}
+.appt-top p{font-size:10px;color:var(--muted);margin:0;line-height:1.5}
+.appt-close{border:0;background:#edf2f7;color:#30445e;width:34px;height:34px;border-radius:50%;font-size:21px;cursor:pointer;flex-shrink:0}
+.appt-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.appt-field{display:flex;flex-direction:column;gap:6px}
+.appt-field.full{grid-column:1/-1}
+.appt-field label{font-size:10px;font-weight:800;color:#263b56}
+.appt-field input,.appt-field select,.appt-field textarea{width:100%;border:1px solid #dce4ed;border-radius:9px;padding:11px 12px;font:12px Arial,sans-serif;color:#17243b;background:#fbfcfe;outline:none}
+.appt-field input:focus,.appt-field select:focus,.appt-field textarea:focus{border-color:#2584bd;box-shadow:0 0 0 3px #2584bd18}
+.appt-field textarea{resize:vertical;min-height:72px}
+.appt-date-warning{display:none;margin-top:2px;padding:8px 10px;border-radius:8px;background:#fff0ee;color:#a43a2d;border:1px solid #f4c5bf;font-size:10px;line-height:1.45;font-weight:700}
+.appt-date-warning.show{display:block}
+.appt-submit{grid-column:1/-1;border:0;border-radius:10px;padding:13px;background:linear-gradient(120deg,#1768a6,#1594a9);color:#fff;font-size:12px;font-weight:900;cursor:pointer}
+.appt-submit:disabled{opacity:.6;cursor:wait}
+.appt-note{grid-column:1/-1;color:#718096;font-size:9px;line-height:1.5;margin:0}
+.appt-status{display:none;grid-column:1/-1;border-radius:9px;padding:10px;font-size:11px;line-height:1.5}
+.appt-status.show{display:block}.appt-status.info{background:#eef6ff;color:#17558a}.appt-status.success{background:#e9f8f0;color:#116b47}.appt-status.error{background:#fff0ee;color:#a43a2d}
+@media(max-width:520px){.appt-modal{padding:17px}.appt-form{grid-template-columns:1fr}.appt-field.full,.appt-submit,.appt-note,.appt-status{grid-column:1}}
+
+
+/* Appointment status tracking */
+.tracking-panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:0 4px 16px #142d4d07}
+.track-form{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end}
+.track-field{display:flex;flex-direction:column;gap:6px}
+.track-field label{font-size:10px;font-weight:800;color:#263b56}
+.track-field input{width:100%;border:1px solid #dce4ed;border-radius:9px;padding:11px 12px;font:12px Arial,sans-serif;background:#fbfcfe}
+.track-button{border:0;border-radius:9px;padding:12px 17px;background:linear-gradient(120deg,#1768a6,#1594a9);color:#fff;font-size:11px;font-weight:900;cursor:pointer}
+.track-result{display:none;margin-top:12px;padding:12px;border-radius:10px;font-size:11px;line-height:1.7}
+.track-result.show{display:block}.track-result.info{background:#eef6ff;color:#17558a}.track-result.success{background:#e9f8f0;color:#116b47}.track-result.error{background:#fff0ee;color:#a43a2d}
+.track-result b{color:inherit}
+.receipt-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.receipt-btn{border:0;border-radius:8px;padding:9px 13px;background:#1768a6;color:#fff;font-size:11px;font-weight:800;cursor:pointer}
+.receipt-btn.pdf{background:#14784f}
+@media(max-width:650px){.track-form{grid-template-columns:1fr}.track-button{width:100%}}
+
+
+</style>
+</head>
+<body>
+<nav aria-label="मुख्य नेविगेशन">
+ <div class="navin">
+  <a href="#home">होम</a>
+  <a href="#services">Voter Card सेवाएँ</a>
+  <a href="#track">आवेदन ट्रैक करें</a>
+  <a href="#appointment-tracking">अपॉइंटमेंट ट्रैक करें</a>
+  <a href="#download">e-EPIC डाउनलोड</a>
+  <a href="#login">लॉगिन पोर्टल</a>
+  <a href="#appointment" onclick="openAppointment();return false;">अपॉइंटमेंट</a>
+  <a href="#appointment">संपर्क</a>
+ </div>
+</nav>
+<main id="home">
+<section class="hero">
+ <div><div class="eyebrow">BIHAR VOTER CARD & ELECTION SERVICE HELP DESK</div><h2>बिहार वोटर कार्ड सेवाएँ — अब एक ही जगह से</h2>
+ <p>नया वोटर कार्ड, नाम जोड़ना, नाम/पता/जन्मतिथि में सुधार, पता बदलना, डुप्लीकेट EPIC, e-EPIC डाउनलोड और मतदाता सूची में नाम खोजने के लिए आधिकारिक निर्वाचन आयोग पोर्टल तक आसान पहुँच। स्वयं आवेदन करें या Gramkendra Computers पर सहायता के लिए अपॉइंटमेंट लें।</p>
+ <div class="btnrow" style="margin-top:18px"><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Voter Portal पर आवेदन करें ↗</a><a class="btn alt" href="#appointment" onclick="openAppointment();return false;">केंद्र पर अपॉइंटमेंट</a></div></div>
+ <div class="heroart"><div class="big">🗳️ 🪪</div><strong>Voter Card सहायता केंद्र</strong><small>Gramkendra Computers • Pakribarawan</small></div>
+</section>
+<div class="quick">
+ <a href="https://voters.eci.gov.in/" target="_blank" rel="noopener"><span class="qicon">📝</span>नया वोटर आवेदन</a>
+ <a href="https://electoralsearch.eci.gov.in/" target="_blank" rel="noopener"><span class="qicon">🔎</span>मतदाता सूची में नाम खोजें</a>
+ <a href="https://voters.eci.gov.in/" target="_blank" rel="noopener"><span class="qicon">⬇️</span>e-EPIC डाउनलोड</a>
+ <a href="#appointment" onclick="openAppointment();return false;"><span class="qicon">📅</span>अपॉइंटमेंट बुक करें</a>
+</div>
+
+<section class="section" id="services">
+ <div class="sectionhead"><div><h2>बिहार वोटर कार्ड एवं मतदाता सेवाएँ</h2><p>सेवा चुनें — ऑनलाइन आवेदन आधिकारिक Election Commission of India पोर्टल पर खुलेगा।</p></div></div>
+ <div class="grid">
+  <article class="service"><div class="ico">🆕</div><h3>नया वोटर कार्ड — Form 6</h3><p>पात्र भारतीय नागरिक का नाम पहली बार मतदाता सूची में शामिल कराने के लिए।</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Form 6 आवेदन करें ↗</a></article>
+  <article class="service"><div class="ico">🌍</div><h3>NRI वोटर पंजीकरण — Form 6A</h3><p>विदेश में रहने वाले भारतीय नागरिक के मतदाता सूची में पंजीकरण के लिए।</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Form 6A आवेदन करें ↗</a></article>
+  <article class="service"><div class="ico">🗑️</div><h3>नाम हटाना / आपत्ति — Form 7</h3><p>निर्वाचक नामावली में प्रस्तावित नाम शामिल करने पर आपत्ति या मौजूदा नाम हटाने के लिए।</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Form 7 आवेदन करें ↗</a></article>
+  <article class="service"><div class="ico">✏️</div><h3>वोटर कार्ड में सुधार — Form 8</h3><p>नाम, फोटो या अन्य प्रविष्टियों में सुधार तथा मतदाता विवरण अपडेट कराने के लिए।</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Form 8 आवेदन करें ↗</a></article>
+  <article class="service"><div class="ico">🏠</div><h3>पता बदलना / स्थानांतरण — Form 8</h3><p>निवास स्थान बदलने पर मतदाता सूची में नया पता दर्ज कराने के लिए।</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">पता बदलने हेतु आवेदन ↗</a></article>
+  <article class="service"><div class="ico">🪪</div><h3>डुप्लीकेट / Replacement EPIC — Form 8</h3><p>वोटर कार्ड खोने, खराब होने या बदलवाने की स्थिति में उपलब्ध विकल्प देखें।</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Replacement आवेदन ↗</a></article>
+  <article class="service"><div class="ico">📲</div><h3>Digital Voter ID — e-EPIC</h3><p>पात्र मतदाता अपने डिजिटल EPIC कार्ड को आधिकारिक पोर्टल से डाउनलोड कर सकते हैं।</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">e-EPIC डाउनलोड ↗</a></article>
+  <article class="service"><div class="ico">🔍</div><h3>मतदाता सूची में नाम खोजें</h3><p>EPIC नंबर या व्यक्तिगत विवरण से अपना नाम और मतदान संबंधी जानकारी खोजें।</p><a class="btn" href="https://electoralsearch.eci.gov.in/" target="_blank" rel="noopener">नाम खोजें ↗</a></article>
+  <article class="service"><div class="ico">♿</div><h3>दिव्यांग मतदाता चिन्हांकन</h3><p>Form 8 के माध्यम से PwD marking और संबंधित सुविधा के लिए आवेदन विकल्प देखें।</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Form 8 खोलें ↗</a></article>
+ </div>
+ <div class="notice"><strong>जरूरी जानकारी:</strong> Form 6 नया पंजीकरण, Form 6A overseas elector, Form 7 deletion/objection और Form 8 correction, shifting, replacement EPIC तथा PwD marking के लिए है। आवेदन की पात्रता, दस्तावेज और अंतिम स्वीकृति निर्वाचन पंजीकरण अधिकारी (ERO) के नियमों के अनुसार होगी। यह Gramkendra Computers की स्वतंत्र सहायता वेबसाइट है, सरकारी वेबसाइट नहीं।</div>
+</section>
+
+<section class="section" id="track">
+ <div class="sectionhead"><div><h2>वोटर आवेदन स्थिति, e-EPIC और फॉर्म</h2><p>अपना Reference Number / मोबाइल लॉगिन विवरण तैयार रखें।</p></div></div>
+ <div class="grid">
+  <article class="service"><div class="ico">🔍</div><h3>Track Application Status</h3><p>Voters’ Service Portal में लॉगिन करके जमा किए गए आवेदन की स्थिति देखें।</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">आवेदन ट्रैक करें ↗</a></article>
+  <article class="service" id="download"><div class="ico">📥</div><h3>e-EPIC / Digital Voter ID डाउनलोड</h3><p>पोर्टल पर लॉगिन करके उपलब्ध e-EPIC डाउनलोड विकल्प चुनें।</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">e-EPIC डाउनलोड ↗</a></article>
+  <article class="service"><div class="ico">📄</div><h3>सभी वोटर फॉर्म डाउनलोड</h3><p>Form 6, 6A, 6B, 7, 8 तथा अन्य आधिकारिक प्रपत्र हिंदी/अंग्रेजी में देखें।</p><a class="btn alt" href="https://ceoelection.bihar.gov.in/forms.html" target="_blank" rel="noopener">Bihar CEO Form सूची ↗</a></article>
+ </div>
+</section>
+
+<section class="section" id="login">
+ <div class="sectionhead"><div><h2>आधिकारिक लॉगिन एवं निर्वाचन पोर्टल</h2><p>लॉगिन और आवेदन केवल संबंधित आधिकारिक वेबसाइट पर करें।</p></div></div>
+ <div class="loginGrid">
+  <div class="loginbox"><h3>👤 Voters’ Service Portal Login</h3><p>नागरिक लॉगिन/Sign-Up करके वोटर कार्ड से जुड़ी ऑनलाइन सेवाएँ प्राप्त करें।</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Citizen Login ↗</a></div>
+  <div class="loginbox"><h3>🏛️ CEO Bihar Portal</h3><p>बिहार मुख्य निर्वाचन पदाधिकारी की वेबसाइट पर मतदाता सूची, निर्वाचन सूचना और अधिकारी विवरण देखें।</p><a class="btn dark" href="https://ceoelection.bihar.gov.in/" target="_blank" rel="noopener">CEO Bihar ↗</a></div>
+  <div class="loginbox"><h3>🖥️ CSC Digital Seva Login</h3><p>CSC VLE अपने Digital Seva / CSC Connect पोर्टल पर लॉगिन करें।</p><a class="btn green" href="https://digitalseva.csc.gov.in/" target="_blank" rel="noopener">CSC लॉगिन ↗</a></div>
+ </div>
+ <div class="notice">मतदाता सेवाओं के लिए निर्वाचन आयोग का Voters’ Service Portal उपयोग करें। बिहार CEO वेबसाइट पर राज्य-विशेष मतदाता सूची और निर्वाचन संबंधी जानकारी उपलब्ध है। OTP, पासवर्ड या निजी लॉगिन विवरण किसी के साथ साझा न करें।</div>
+</section>
+
+<section class="section" id="helpline">
+ <div class="sectionhead"><div><h2>मतदाता सहायता एवं हेल्पलाइन</h2><p>निर्वाचन संबंधी आधिकारिक जानकारी और शिकायत के लिए।</p></div></div>
+ <div class="grid">
+  <article class="service"><div class="ico">☎️</div><h3>Voter Helpline — 1950</h3><p>मतदाता सूची, EPIC, पंजीकरण और शिकायत संबंधी जानकारी के लिए 1950 पर संपर्क करें।</p><a class="btn" href="https://ceoelection.bihar.gov.in/helpline.html" target="_blank" rel="noopener">हेल्पलाइन विवरण ↗</a></article>
+  <article class="service"><div class="ico">📍</div><h3>Bihar Electoral Roll Search</h3><p>बिहार CEO की वेबसाइट पर मतदाता सूची खोज और संबंधित लिंक देखें।</p><a class="btn" href="https://ceoelection.bihar.gov.in/searchinroll.html" target="_blank" rel="noopener">Bihar Roll Search ↗</a></article>
+  <article class="service"><div class="ico">🗳️</div><h3>मतदाता जागरूकता / जानकारी</h3><p>निर्वाचन आयोग की आधिकारिक वेबसाइट पर मतदाता संबंधी दिशा-निर्देश पढ़ें।</p><a class="btn alt" href="https://www.eci.gov.in/" target="_blank" rel="noopener">ECI वेबसाइट ↗</a></article>
+ </div>
+</section>
+
+<section class="section tracking-panel" id="appointment-tracking">
+ <div class="sectionhead"><div><h2>🔎 Appointment Status Check</h2><p>अपना Booking ID और वही मोबाइल नंबर डालकर बुकिंग की स्थिति देखें।</p></div></div>
+ <form class="track-form" id="trackingForm">
+  <div class="track-field"><label for="trackBookingId">Booking ID</label><input id="trackBookingId" type="text" placeholder="अपनी Booking ID डालें" maxlength="40" required></div>
+  <div class="track-field"><label for="trackMobile">रजिस्टर्ड मोबाइल नंबर</label><input id="trackMobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" required></div>
+  <button class="track-button" id="trackButton" type="submit">स्थिति देखें →</button>
+ </form>
+ <div class="track-result" id="trackResult" role="status" aria-live="polite"></div>
+ <p class="appt-note">Booking ID बुकिंग अनुरोध जमा होने के बाद मिलेगी। केंद्र द्वारा पुष्टि के बाद ही अपॉइंटमेंट निश्चित माना जाएगा।</p>
+</section>
+
+<section class="section contact" id="appointment">
+ <div><h2>वोटर कार्ड सेवा के लिए अपॉइंटमेंट बुक करें</h2><p>नया वोटर पंजीकरण, Form 6/7/8, सुधार, पता बदलना, e-EPIC डाउनलोड और मतदाता सूची संबंधी ऑनलाइन सहायता के लिए Gramkendra Computers से समय तय करें। आवश्यक मूल दस्तावेज साथ लाएँ।</p>
+ <button class="btn green appointment-trigger" type="button" onclick="openAppointment()">📅 अपॉइंटमेंट बुक करें</button>
+ <a class="btn alt" href="mailto:rahul99nawada@gmail.com?subject=Voter%20Card%20Appointment%20Request">ईमेल से बुक करें</a></div>
+ <div><h3 style="margin:0 0 8px">Gramkendra Computers</h3><p>Pakribarawan, Near Hospital Mod, Dakbangla Side, Nawada, Bihar – 805124<br>समय: सुबह 08:00 से शाम 06:00 बजे</p>
+ <a class="btn" href="https://chat.whatsapp.com/BH9iBsH39ZWLPD54QJSiZX?s=cl&p=a&iam=2" target="_blank" rel="noopener">WhatsApp चैनल / ग्रुप से जुड़ें ↗</a>
+ <a class="btn alt" href="mailto:rahul99nawada@gmail.com">rahul99nawada@gmail.com</a></div>
+</section>
+<!-- Appointment popup: Apps Script Web App URL setup ke baad yahan add karein -->
+<div class="appt-overlay" id="appointmentOverlay" role="dialog" aria-modal="true" aria-labelledby="apptTitle" onclick="if(event.target===this)closeAppointment()">
+ <div class="appt-modal">
+  <div class="appt-top"><div><h2 id="apptTitle">📅 Appointment Booking</h2><p>Gramkendra Computers · Bihar Voter Card सहायता · Pakribarawan, Nawada</p></div><button class="appt-close" type="button" aria-label="Close" onclick="closeAppointment()">×</button></div>
+  <form class="appt-form" id="appointmentForm">
+   <div class="appt-field"><label for="apptName">पूरा नाम *</label><input id="apptName" name="name" type="text" placeholder="अपना नाम लिखें" maxlength="80" required></div>
+   <div class="appt-field"><label for="apptMobile">मोबाइल नंबर *</label><input id="apptMobile" name="mobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" required></div>
+   <div class="appt-field full"><label for="apptService">कौन-सी सेवा चाहिए? *</label><select id="apptService" name="service" required><option value="">सेवा चुनें</option><option>आधार सेवा</option><option>PAN Card</option><option>Banking / AEPS / DigiPay</option><option>Insurance</option><option>नया वोटर कार्ड — Form 6</option><option>NRI वोटर पंजीकरण — Form 6A</option><option>नाम हटाना / आपत्ति — Form 7</option><option>वोटर कार्ड सुधार — Form 8</option><option>पता बदलना — Form 8</option><option>Replacement EPIC — Form 8</option><option>e-EPIC डाउनलोड</option><option>मतदाता सूची में नाम खोजें</option><option>अन्य Voter Card सेवा</option><option>Online Form / सरकारी नौकरी</option><option>Bill Payment / Recharge</option><option>Pension / Jeevan Pramaan</option><option>Passport</option><option>ITR / GST / Udyam</option><option>PM-Kisan / सरकारी योजना</option><option>Group Loan / EMI Collection</option><option>Printing / Scanning / PDF</option><option>अन्य सेवा</option></select></div>
+   <div class="appt-field"><label for="apptDate">अपॉइंटमेंट की तारीख *</label><input id="apptDate" name="date" type="date" required><div class="appt-date-warning" id="apptSundayWarning" role="alert">⚠️ रविवार को दुकान बंद रहती है। कृपया सोमवार से शनिवार के बीच की तारीख चुनें।</div></div>
+   <div class="appt-field"><label for="apptTime">पसंदीदा समय *</label><select id="apptTime" name="time" required><option value="">समय चुनें</option><option>08:00 AM – 10:00 AM</option><option>10:00 AM – 12:00 PM</option><option>12:00 PM – 02:00 PM</option><option>02:00 PM – 04:00 PM</option><option>04:00 PM – 06:00 PM</option></select></div>
+   <div class="appt-field full"><label for="apptMessage">अतिरिक्त जानकारी (वैकल्पिक)</label><textarea id="apptMessage" name="message" maxlength="500" placeholder="जरूरी जानकारी लिखें (Aadhaar number या बैंक विवरण न लिखें)"></textarea></div>
+   <div class="appt-status" id="apptStatus" role="status" aria-live="polite"></div>
+   <button class="appt-submit" id="apptSubmit" type="submit">अपॉइंटमेंट Submit करें →</button>
+   <p class="appt-note">यह केवल अपॉइंटमेंट अनुरोध है। केंद्र से पुष्टि मिलने के बाद ही समय निश्चित माना जाएगा। कृपया Aadhaar नंबर, OTP, बैंक विवरण या अन्य संवेदनशील जानकारी यहाँ न भरें।</p>
+  </form>
+ </div>
+</div>
+
+<iframe name="appointmentResponseFrame" id="appointmentResponseFrame" title="Appointment response" style="display:none"></iframe>
+<script>
+/* Google Apps Script Web App URL */
+const APPOINTMENT_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxkjhgiKv1ViCamtWbqlvL9TYChPbeocecF7iLy-LyQ7b7FrarqIA-bw3iuEbyyqPzL3g/exec';
+function openAppointment(){
+ const box=document.getElementById('appointmentOverlay');box.classList.add('show');document.body.style.overflow='hidden';
+ const dateInput=document.getElementById('apptDate');const today=new Date();const localDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+ dateInput.min=localDate;if(!dateInput.value)dateInput.value=localDate;updateSundayWarning();setTimeout(()=>document.getElementById('apptName').focus(),80);
+}
+function closeAppointment(){document.getElementById('appointmentOverlay').classList.remove('show');document.body.style.overflow='';}
+function isSundayDate(value){if(!value)return false;const a=value.split('-').map(Number);return new Date(a[0],a[1]-1,a[2]).getDay()===0;}
+function updateSundayWarning(){const d=document.getElementById('apptDate'),w=document.getElementById('apptSundayWarning'),sun=isSundayDate(d.value);w.classList.toggle('show',sun);d.setCustomValidity(sun?'रविवार को दुकान बंद रहती है। कृपया सोमवार से शनिवार की तारीख चुनें।':'');return sun;}
+document.getElementById('apptDate').addEventListener('change',()=>{const sun=updateSundayWarning(),st=document.getElementById('apptStatus');if(sun){st.className='appt-status show error';st.textContent='⚠️ Shop Closed: रविवार को Gramkendra Computers बंद रहता है। कृपया सोमवार से शनिवार की तारीख चुनें।';}else if(st.textContent.includes('Shop Closed')){st.className='appt-status';st.textContent='';}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAppointment()});
+function receiptEscape(value){return String(value??'—').replace(/[&<>\"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[ch]));}
+function printAppointmentReceipt(data,asPdf){
+ const w=window.open('','_blank','width=760,height=850');
+ if(!w){alert('Receipt खोलने के लिए Pop-up अनुमति दें।');return;}
+ const rows=[['Booking ID',data.bookingId],['ग्राहक का नाम',data.name],['मोबाइल नंबर',data.mobile],['सेवा',data.service],['Appointment Date',data.date],['समय',data.time],['स्थिति',data.status],['Appointment Number',data.appointmentNumber||'बुकिंग पर जारी होगा'],['Approval Date',data.approvalDate||'—'],['अतिरिक्त जानकारी',data.message||'—']];
+ w.document.write(`<!doctype html><html lang="hi"><head><meta charset="utf-8"><title>Appointment Receipt</title><style>body{font-family:Arial,sans-serif;color:#18283b;margin:28px}.receipt{max-width:680px;margin:auto;border:2px solid #1768a6;border-radius:12px;padding:26px}.brand{text-align:center;border-bottom:2px solid #1768a6;padding-bottom:15px}.brand h1{font-size:25px;margin:0 0 7px;color:#145b91}.brand p{margin:4px 0;font-size:13px}.owner{font-weight:bold;margin-top:8px}.tag{text-align:center;font-weight:bold;letter-spacing:1px;margin:20px 0;color:#145b91}.row{display:grid;grid-template-columns:190px 1fr;gap:12px;padding:10px 6px;border-bottom:1px solid #e2e8f0;font-size:14px}.row b{color:#42536a}.note{font-size:12px;line-height:1.6;margin-top:20px}.foot{text-align:center;margin-top:22px;font-size:12px;color:#526174}@media print{body{margin:0}.receipt{border:1px solid #1768a6;border-radius:0}}</style></head><body><div class="receipt"><div class="brand"><h1>GRAMKENDRA COMPUTERS</h1><p>Near Hospital Mod, Dakbangla Side, Pakribarawan, Nawada, Bihar – 805124</p><p class="owner">Pro:- Rahul Chouhan</p><p>फोन: 7970934403</p></div><div class="tag">VOTER CARD APPOINTMENT BOOKING RECEIPT</div>${rows.map(([k,v])=>`<div class="row"><b>${receiptEscape(k)}</b><span>${receiptEscape(v)}</span></div>`).join('')}<p class="note">नोट: यह अपॉइंटमेंट अनुरोध की रसीद है। Appointment Number बुकिंग के समय जारी होता है; केंद्र द्वारा Approved किए जाने पर Approval Date अपडेट होगी। कृपया निर्धारित समय से पहले केंद्र से संपर्क कर पुष्टि कर लें।</p><div class="foot">धन्यवाद! — Gramkendra Computers, Pakribarawan</div></div><script>window.onload=()=>setTimeout(()=>window.print(),350);<\/script></body></html>`);
+ w.document.close();
+}
+function addReceiptButtons(container,data){
+ const wrap=document.createElement('div');wrap.className='receipt-actions';
+ const print=document.createElement('button');print.type='button';print.className='receipt-btn';print.textContent='🖨️ Print Receipt';print.addEventListener('click',()=>printAppointmentReceipt(data,false));
+ const pdf=document.createElement('button');pdf.type='button';pdf.className='receipt-btn pdf';pdf.textContent='📄 Download PDF';pdf.addEventListener('click',()=>printAppointmentReceipt(data,true));
+ wrap.append(print,pdf);container.appendChild(wrap);
+}
+function showBookingLookup(bookingId,mobile,onDone){
+ const cb='gkcCb'+Date.now()+Math.floor(Math.random()*10000);let finished=false;
+ const cleanup=()=>{if(finished)return;finished=true;delete window[cb];const el=document.getElementById(cb);if(el)el.remove();};
+ window[cb]=data=>{cleanup();onDone(data);};
+ const sc=document.createElement('script');sc.id=cb;sc.src=APPOINTMENT_SCRIPT_URL+'?action=lookup&bookingId='+encodeURIComponent(bookingId)+'&mobile='+encodeURIComponent(mobile)+'&callback='+encodeURIComponent(cb);
+ sc.onerror=()=>{cleanup();onDone({ok:false,message:'स्थिति प्राप्त नहीं हो सकी। कुछ देर बाद फिर प्रयास करें।'});};document.body.appendChild(sc);
+ setTimeout(()=>{if(!finished){cleanup();onDone({ok:false,message:'सर्वर से जवाब नहीं मिला। Booking ID सुरक्षित रखें और बाद में स्थिति जाँचें।'});}},12000);
+}
+(function(){
+ const form=document.getElementById('appointmentForm'),status=document.getElementById('apptStatus'),submit=document.getElementById('apptSubmit'),frame=document.getElementById('appointmentResponseFrame');
+ let pending=null,frameTimer=null;
+ frame.addEventListener('load',()=>{if(!pending)return;const job=pending;pending=null;clearTimeout(frameTimer);showBookingLookup(job.bookingId,job.mobile,data=>{
+  submit.disabled=false;submit.textContent='अपॉइंटमेंट Submit करें →';
+  if(data&&data.ok&&data.found){status.className='appt-status show success';status.textContent='बुकिंग अनुरोध सफलतापूर्वक दर्ज हो गया। आपकी Booking ID: '+job.bookingId+' । नीचे से रसीद Print या PDF में सेव करें।';const receipt={bookingId:job.bookingId,name:job.name,mobile:job.mobile,service:job.service,date:job.date,time:job.time,message:job.message,status:data.booking.status||'Pending',appointmentNumber:data.booking.appointmentNumber||'',approvalDate:data.booking.approvalDate||''};addReceiptButtons(status,receipt);document.getElementById('trackBookingId').value=job.bookingId;document.getElementById('trackMobile').value=job.mobile;form.reset();}
+  else{status.className='appt-status show error';status.textContent=(data&&data.message)||'बुकिंग की पुष्टि नहीं हो सकी। कृपया कुछ देर बाद Booking ID और मोबाइल से स्थिति जाँचें: '+job.bookingId;}
+ });});
+ form.addEventListener('submit',e=>{e.preventDefault();if(updateSundayWarning()){status.className='appt-status show error';status.textContent='⚠️ Shop Closed: रविवार को Gramkendra Computers बंद रहता है।';document.getElementById('apptDate').focus();return;}if(!form.reportValidity())return;
+ if(!APPOINTMENT_SCRIPT_URL.startsWith('https://script.google.com/macros/s/')){status.className='appt-status show error';status.textContent='Google Apps Script Web App URL सही से सेट नहीं है।';return;}
+ const bookingId='BK-'+crypto.randomUUID().replace(/-/g,'').toUpperCase();const payload=new FormData(form);payload.append('bookingId',bookingId);const mobile=String(payload.get('mobile')).trim();
+ const postForm=document.createElement('form');postForm.method='POST';postForm.action=APPOINTMENT_SCRIPT_URL;postForm.target='appointmentResponseFrame';postForm.style.display='none';for(const [k,v] of payload.entries()){const i=document.createElement('input');i.type='hidden';i.name=k;i.value=v;postForm.appendChild(i);}document.body.appendChild(postForm);
+ pending={bookingId,mobile,name:String(payload.get('name')||''),service:String(payload.get('service')||''),date:String(payload.get('date')||''),time:String(payload.get('time')||''),message:String(payload.get('message')||'')};submit.disabled=true;submit.textContent='भेजा जा रहा है…';status.className='appt-status show info';status.textContent='आपकी बुकिंग सुरक्षित रूप से भेजी जा रही है…';postForm.submit();setTimeout(()=>postForm.remove(),1500);
+ frameTimer=setTimeout(()=>{if(pending){pending=null;submit.disabled=false;submit.textContent='अपॉइंटमेंट Submit करें →';status.className='appt-status show error';status.textContent='सर्वर से पुष्टि नहीं मिली। कृपया दोबारा स्थिति जाँचें या केंद्र से संपर्क करें।';}},18000);
+ });
+})();
+(function(){
+ const f=document.getElementById('trackingForm'),out=document.getElementById('trackResult'),btn=document.getElementById('trackButton');
+ f.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;const id=document.getElementById('trackBookingId').value.trim().toUpperCase(),mobile=document.getElementById('trackMobile').value.trim();if(!/^BK-[A-F0-9]{32}$/.test(id)){out.className='track-result show error';out.textContent='कृपया सही Booking ID डालें।';return;}btn.disabled=true;btn.textContent='जाँच हो रही है…';out.className='track-result show info';out.textContent='आपकी बुकिंग खोजी जा रही है…';showBookingLookup(id,mobile,data=>{btn.disabled=false;btn.textContent='स्थिति देखें →';if(!data||!data.ok||!data.found){out.className='track-result show error';out.textContent=(data&&data.message)||'इस Booking ID और मोबाइल नंबर से कोई बुकिंग नहीं मिली।';return;}const d=data.booking;out.className='track-result show success';out.replaceChildren();const lines=[['Booking ID',d.bookingId],['सेवा',d.service],['Appointment Date',d.date],['समय',d.time],['स्थिति',d.status],['Appointment Number',d.appointmentNumber||'बुकिंग पर जारी होगा'],['Approval Date',d.approvalDate||'—']];lines.forEach(([k,v])=>{const div=document.createElement('div'),b=document.createElement('b');b.textContent=k+': ';div.append(b,document.createTextNode(v));out.appendChild(div);});addReceiptButtons(out,{bookingId:d.bookingId,name:'—',mobile:mobile,service:d.service,date:d.date,time:d.time,status:d.status,appointmentNumber:d.appointmentNumber||'',approvalDate:d.approvalDate||'',message:'—'});});});
+})();
+</script>
+</main>
+<footer><strong>GRAMKENDRA COMPUTERS</strong><br>Pakribarawan, Nawada, Bihar • Voter Card एवं डिजिटल सेवा सहायता<br><span>यह एक निजी सूचना/सहायता पेज है। सरकारी विभाग या ServicePlus से संबद्ध होने का दावा नहीं करता। आवेदन का निर्णय और प्रमाण-पत्र जारी करना संबंधित सरकारी विभाग के अधिकार में है।</span></footer>
+</body>
+</html>
