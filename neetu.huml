@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10051e">
+<title>Neetu ❤️ Rahul | Happy New Year 2027</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  min-height:100vh;overflow:hidden;color:white;
+  font-family:"Noto Sans Devanagari",Arial,sans-serif;
+  background:radial-gradient(ellipse at top,#471044,#160522 55%,#05020d);
+}
+#stars,.fireworks{position:fixed;inset:0;pointer-events:none}
+#stars{background-image:radial-gradient(white 1px,transparent 1px);
+ background-size:45px 45px;opacity:.25;animation:twinkle 3s infinite alternate}
+@keyframes twinkle{to{opacity:.6}}
+.screen{
+ position:relative;z-index:2;min-height:100vh;width:100%;
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;padding:25px;
+}
+.panel{width:min(100%,520px);padding:30px 20px}
+.welcome h1{font-size:clamp(30px,8vw,48px);color:#ffd77a;
+ text-shadow:0 0 25px #ff5ebc;margin-bottom:18px}
+.welcome p{font-size:17px;line-height:1.8;color:#f8dff4}
+button{
+ border:1px solid #ffd77a;border-radius:40px;padding:15px 30px;
+ background:linear-gradient(120deg,#ff4d9d,#a42baf);
+ color:white;font-size:17px;font-weight:bold;margin-top:28px;
+ box-shadow:0 0 25px #ff4d9d;cursor:pointer;
+}
+button:active{transform:scale(.96)}
+#main{display:none}
+.reveal{animation:reveal 1.4s both}
+@keyframes reveal{
+ from{opacity:0;transform:translateY(35px) scale(.85);filter:blur(8px)}
+ to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
+}
+.name{
+ font-size:clamp(38px,11vw,65px);font-weight:900;
+ background:linear-gradient(90deg,#fff0a6,#ff65c6,#fff);
+ background-size:200%;background-clip:text;color:transparent;
+ animation:shine 3s linear infinite;
+ text-shadow:0 0 25px #ff4fa8;
+}
+@keyframes shine{to{background-position:200%}}
+.heart{
+ font-size:65px;display:block;margin:12px;
+ animation:heartbeat 1s infinite;
+ filter:drop-shadow(0 0 15px #ff176a)
+}
+@keyframes heartbeat{50%{transform:scale(1.3)}}
+.heading{
+ font-size:clamp(32px,9vw,52px);color:#ffdc83;
+ margin:25px 0 10px;text-shadow:0 0 20px #ff8d38;
+}
+.year{font-size:clamp(55px,15vw,85px);font-weight:900;
+ color:#fff;text-shadow:0 0 25px #ff65bd,0 0 55px #ff168e}
+.poem{
+ margin:25px auto 0;max-width:450px;min-height:145px;
+ font-size:clamp(17px,4.5vw,21px);line-height:2;
+ color:#ffe5f5;white-space:pre-line;
+}
+.signature{margin-top:20px;color:#ffd77a;font-size:20px;
+ font-style:italic;opacity:0}
+.signature.show{animation:reveal 2s forwards}
+.social{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:25px}
+.social a{
+ color:white;text-decoration:none;border:1px solid #ffffff55;
+ padding:10px 15px;border-radius:25px;background:#ffffff12;font-size:14px
+}
+.music{
+ position:fixed;right:14px;top:14px;z-index:10;
+ margin:0;padding:10px 14px;font-size:13px
+}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#continue{display:none}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<canvas id="fireworks"></canvas>
+
+<button class="music" id="musicBtn" onclick="toggleMusic()">♫ Music: OFF</button>
+
+<section class="screen welcome" id="welcome">
+ <div class="panel">
+  <div style="font-size:55px">💌</div>
+  <h1>A Special Surprise</h1>
+  <p>एक प्यारा सा संदेश…<br>एक खास इंसान के नाम…<br>मेरी प्यारी Neetu के लिए ❤️</p>
+  <button onclick="startExperience()">Open Your Surprise ✨</button>
+ </div>
+</section>
+
+<section class="screen" id="main">
+ <div class="panel">
+  <div id="intro" class="reveal">
+   <div style="color:#ffd77a;font-size:17px;letter-spacing:3px">THIS NEW YEAR IS FOR YOU</div>
+   <div class="name" style="margin-top:20px">NEETU</div>
+   <span class="heart">❤️</span>
+   <div class="name" style="font-size:clamp(32px,9vw,49px)">RAHUL</div>
+  </div>
+
+  <div id="greeting" style="display:none">
+   <div class="heading reveal">Happy New Year</div>
+   <div class="year reveal">2027</div>
+   <div style="font-size:30px;margin-top:8px">🎆 ✨ 🥂 ✨ 🎆</div>
+   <div class="poem" id="poem"></div>
+   <div class="signature" id="signature">Made With Love ❤️<br>By Rahul Chouhan</div>
+   <div class="social">
+    <a href="https://wa.me/918084866606" target="_blank">💬 WhatsApp</a>
+    <a href="https://www.instagram.com/pkb.rahul/" target="_blank">📸 Instagram</a>
+    <a href="https://www.facebook.com/pkb.rahul" target="_blank">📘 Facebook</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<script>
+const welcome=document.getElementById("welcome");
+const main=document.getElementById("main");
+const intro=document.getElementById("intro");
+const greeting=document.getElementById("greeting");
+
+let audioCtx=null,oscillators=[],musicOn=false,musicTimer=null;
+
+function startExperience(){
+ welcome.style.display="none";
+ main.style.display="flex";
+ startFireworks();
+ setTimeout(()=>{
+  intro.style.display="none";
+  greeting.style.display="block";
+  greeting.classList.add("reveal");
+  typePoem();
+ },4500);
+}
+
+const lines=[
+ "नए साल की हर सुबह तुम्हारे नाम हो,",
+ "हर शाम में प्यार का पैगाम हो।",
+ "तुम्हारी मुस्कान कभी कम न हो,",
+ "हमारे रिश्ते में खुशियों का संगम हो।",
+ "हर जन्म में बस तुम्हारा साथ मिले,",
+ "Neetu, मेरी दुनिया में तुम हमेशा खास रहो। ❤️"
+];
+function typePoem(){
+ const el=document.getElementById("poem");
+ const full=lines.join("\n");
+ let i=0;
+ function next(){
+  if(i<full.length){
+   el.textContent+=full.charAt(i++);
+   setTimeout(next,65);
+  }else{
+   document.getElementById("signature").classList.add("show");
+  }
+ }
+ next();
+}
+
+// Original gentle background music using Web Audio
+function toggleMusic(){
+ if(!audioCtx){
+  audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+ }
+ if(audioCtx.state==="suspended")audioCtx.resume();
+ musicOn=!musicOn;
+ document.getElementById("musicBtn").textContent=
+  musicOn?"♫ Music: ON":"♫ Music: OFF";
+ if(musicOn)playTune();
+ else clearTimeout(musicTimer);
+}
+function playTune(){
+ if(!musicOn)return;
+ const notes=[261.63,329.63,392,329.63,293.66,349.23,440,392];
+ let index=0;
+ function note(){
+  if(!musicOn)return;
+  const osc=audioCtx.createOscillator();
+  const gain=audioCtx.createGain();
+  osc.type="sine";
+  osc.frequency.value=notes[index%notes.length];
+  gain.gain.setValueAtTime(.0001,audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(.045,audioCtx.currentTime+.08);
+  gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.65);
+  osc.connect(gain);gain.connect(audioCtx.destination);
+  osc.start();osc.stop(audioCtx.currentTime+.7);
+  index++;
+  musicTimer=setTimeout(note,550);
+ }
+ note();
+}
+
+// Animated fireworks
+const canvas=document.getElementById("fireworks");
+const ctx=canvas.getContext("2d");
+let W,H,particles=[];
+function resize(){
+ W=canvas.width=innerWidth*devicePixelRatio;
+ H=canvas.height=innerHeight*devicePixelRatio;
+}
+addEventListener("resize",resize);resize();
+function burst(){
+ const x=Math.random()*W,y=Math.random()*H*.65;
+ const hue=Math.random()*360;
+ for(let i=0;i<65;i++){
+  const a=Math.PI*2*i/65;
+  const speed=(Math.random()*3+1)*devicePixelRatio;
+  particles.push({x,y,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed,
+   life:1,hue});
+ }
+}
+function animate(){
+ ctx.clearRect(0,0,W,H);
+ if(Math.random()<.045)burst();
+ particles=particles.filter(p=>p.life>0);
+ for(const p of particles){
+  p.x+=p.vx;p.y+=p.vy;p.vy+=.025*devicePixelRatio;
+  p.life-=.012;
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,2.2*devicePixelRatio,0,Math.PI*2);
+  ctx.fillStyle=`hsla(${p.hue},100%,65%,${p.life})`;
+  ctx.fill();
+ }
+ requestAnimationFrame(animate);
+}
+animate();
+function startFireworks(){
+ for(let i=0;i<5;i++)setTimeout(burst,i*400);
+}
+</script>
+</body>
+</html>
